@@ -729,7 +729,59 @@
           "status": "verified"
         }
       ]
+    },
+    "2027-12": {
+      "jpMonth": "2026-11",
+      "krMonth": "2027-12",
+      "clanBattleId": 1106,
+      "bosses": [
+        {
+          "slot": 1,
+          "prefabId": 326400,
+          "sourceName": "マウントペンギン",
+          "name": "マウントペンギン",
+          "referenceKey": null,
+          "portrait": null,
+          "status": "unmatched"
+        },
+        {
+          "slot": 2,
+          "prefabId": 316600,
+          "sourceName": "ゴブリンライダー",
+          "name": "고블린 라이더",
+          "referenceKey": "2.3",
+          "portrait": "https://purikonekrsemi.github.io/PurikoneKrSheet/images/Boss/2.3.png",
+          "status": "verified"
+        },
+        {
+          "slot": 3,
+          "prefabId": 307201,
+          "sourceName": "バジリスク",
+          "name": "바실리스크",
+          "referenceKey": "3.8",
+          "portrait": "https://purikonekrsemi.github.io/PurikoneKrSheet/images/Boss/3.8.png",
+          "status": "verified"
+        },
+        {
+          "slot": 4,
+          "prefabId": 301101,
+          "sourceName": "マッドベア",
+          "name": "マッドベア",
+          "referenceKey": null,
+          "portrait": null,
+          "status": "unmatched"
+        },
+        {
+          "slot": 5,
+          "prefabId": 301801,
+          "sourceName": "サジタリウス",
+          "name": "사지타리우스",
+          "referenceKey": "5.12",
+          "portrait": "https://purikonekrsemi.github.io/PurikoneKrSheet/images/Boss/5.12.png",
+          "status": "verified"
+        }
+      ]
     }
   },
-  "updatedAt": "2026-10-30T18:54:56.447Z"
+  "updatedAt": "2026-11-29T21:29:13.777Z"
 }
