@@ -1,0 +1,5057 @@
+{
+  "month": "2026-12",
+  "status": "staging-only; not a month backup; never restore as-is",
+  "source": "https://purikonekrsemi.github.io/PurikoneKrSheet/",
+  "sourceShas": {
+    "semi": "ea3ecbf4c9b20fafdf0e1a47c1a829a0ae9858b7",
+    "full": "b19c2922d9e051671bc59eb0ec359b4652620d04"
+  },
+  "notes": "AUTO null indicates omitted from source; review before saving. Original SET snapshots preserved. Source boss codes used as slot. Source sheet full entries with midbattle actions classified semi-auto.",
+  "tactics": [
+    {
+      "id": "purikone-2026-12-semi-1",
+      "boss": 1,
+      "party": [
+        "사요리",
+        "그레이스",
+        "알리스",
+        "마코토",
+        "바이올렛"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        6,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.48,
+      "sourceExpectedDamage": "3.48",
+      "video": "https://youtu.be/p2U--8R14sU?t=600",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "사요리 그레이스 알리스 마코토 바이올렛",
+      "sourceSheet": "semi",
+      "type": "세미오토",
+      "tp": "5.2",
+      "note": "전원 R38",
+      "rows": [
+        {
+          "id": "purikone-2026-12-semi-1-r0",
+          "text": "사요리, 알리스, 바이올렛 SET, AUTO 온",
+          "checked": [
+            true,
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:30 OXOXO 오토O"
+        },
+        {
+          "id": "purikone-2026-12-semi-1-r1",
+          "text": "1:08 알리스 후 마코토 ON 알리스 OFF",
+          "checked": [
+            true,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:08 알리스 → 마코토 SET 알리스 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-1-r2",
+          "text": "0:57 그레이스 후 그레이스 ON",
+          "checked": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:57 그레이스 → 그레이스 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-1-r3",
+          "text": "0:46 알리스 후 알리스 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:46 알리스 → 알리스 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-1-r4",
+          "text": "0:24 마코토 후 그레이스 마코토 OFF",
+          "checked": [
+            true,
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:24 마코토 → 그레이스 마코토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-1-r5",
+          "text": "0:19 알리스 후 그레이스 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:19 알리스 → 그레이스 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-1-r6",
+          "text": "0:15 사요리 후 마코토 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:15 사요리 → 마코토 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-1-r7",
+          "text": "0:08 알리스 후 알리스 OFF",
+          "checked": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:08 알리스 → 알리스 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-1-r8",
+          "text": "0:01 사요리 후 알리스 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:01 사요리 → 알리스 SET"
+        }
+      ],
+      "text": "사요리, 알리스, 바이올렛 SET, AUTO 온\n1:08 알리스 후 마코토 ON 알리스 OFF\n0:57 그레이스 후 그레이스 ON\n0:46 알리스 후 알리스 ON\n0:24 마코토 후 그레이스 마코토 OFF\n0:19 알리스 후 그레이스 ON\n0:15 사요리 후 마코토 ON\n0:08 알리스 후 알리스 OFF\n0:01 사요리 후 알리스 ON"
+    },
+    {
+      "id": "purikone-2026-12-semi-2",
+      "boss": 1,
+      "party": [
+        "커리코",
+        "윈에루",
+        "그레이스",
+        "마코토",
+        "바이올렛"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        6,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.52,
+      "sourceExpectedDamage": "3.52",
+      "video": "https://youtu.be/p2U--8R14sU?t=754",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "커리코 윈에루 그레이스 마코토 바이올렛",
+      "sourceSheet": "semi",
+      "type": "세미오토",
+      "tp": "5.2",
+      "note": "전원 R38",
+      "rows": [
+        {
+          "id": "purikone-2026-12-semi-2-r0",
+          "text": "커리코, 그레이스, 마코토, 바이올렛 SET, AUTO 오프",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "1:30 OXOOO 오토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-2-r1",
+          "text": "1:08 바이올렛 후 커리코 OFF AUTO 온",
+          "checked": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:08 바이올렛 → 커리코 OFF 오토 ON"
+        },
+        {
+          "id": "purikone-2026-12-semi-2-r2",
+          "text": "1:05 마코토 후 커리코 ON",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:05 마코토 → 커리코 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-2-r3",
+          "text": "0:56 윈에루 후 AUTO 오프",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:56 윈에루 → 오토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-2-r4",
+          "text": "0:52 마코토 후 AUTO 온",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:52 마코토 → 오토 ON"
+        },
+        {
+          "id": "purikone-2026-12-semi-2-r5",
+          "text": "0:41 바이올렛 후 윈에루 ON 바이올렛 OFF",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:41 바이올렛 → 윈에루 SET 바이올렛 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-2-r6",
+          "text": "0:37 보스 후 바이올렛 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:37 보스 → 바이올렛 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-2-r7",
+          "text": "0:25 윈에루 후 윈에루 OFF",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:25 윈에루 → 윈에루 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-2-r8",
+          "text": "0:17 윈에루 후 윈에루 ON 그레이스 OFF",
+          "checked": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:17 윈에루 → 윈에루 SET 그레이스 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-2-r9",
+          "text": "0:13 그레이스 후 그레이스 ON 커리코 마코토 OFF",
+          "checked": [
+            false,
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:13 그레이스 → 그레이스 SET 커리코 마코토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-2-r10",
+          "text": "0:03 윈에루 후 마코토 ON",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:03 윈에루 → 마코토 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-2-r11",
+          "text": "0:02 커리코 후 커리코 ON 마코토 OFF AUTO 오프",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:02 커리코 → 커리코 SET 마코토 OFF 오토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-2-r12",
+          "text": "0:01 그레이스 후 마코토 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:01 그레이스 → 마코토 SET"
+        }
+      ],
+      "text": "커리코, 그레이스, 마코토, 바이올렛 SET, AUTO 오프\n1:08 바이올렛 후 커리코 OFF AUTO 온\n1:05 마코토 후 커리코 ON\n0:56 윈에루 후 AUTO 오프\n0:52 마코토 후 AUTO 온\n0:41 바이올렛 후 윈에루 ON 바이올렛 OFF\n0:37 보스 후 바이올렛 ON\n0:25 윈에루 후 윈에루 OFF\n0:17 윈에루 후 윈에루 ON 그레이스 OFF\n0:13 그레이스 후 그레이스 ON 커리코 마코토 OFF\n0:03 윈에루 후 마코토 ON\n0:02 커리코 후 커리코 ON 마코토 OFF AUTO 오프\n0:01 그레이스 후 마코토 ON"
+    },
+    {
+      "id": "purikone-2026-12-semi-3",
+      "boss": 1,
+      "party": [
+        "윈유니",
+        "수리코",
+        "프셰피",
+        "윈로에",
+        "루카"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.03,
+      "sourceExpectedDamage": "3.03",
+      "video": "https://youtu.be/p2U--8R14sU?t=914",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "윈유니 수리코 프셰피 윈로에 루카",
+      "sourceSheet": "semi",
+      "type": "세미오토",
+      "tp": "5.2",
+      "note": "전원 R38",
+      "rows": [
+        {
+          "id": "purikone-2026-12-semi-3-r0",
+          "text": "윈유니, 프셰피, 루카 SET, AUTO 오프",
+          "checked": [
+            true,
+            false,
+            true,
+            false,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "1:30 OXOXO 오토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-3-r1",
+          "text": "1:04 프셰피 후 수리코 ON 프셰피 OFF",
+          "checked": [
+            true,
+            true,
+            false,
+            false,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "1:04 프셰피 → 수리코 SET 프셰피 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-3-r2",
+          "text": "0:52 루카 후 윈로에 ON",
+          "checked": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:52 루카 → 윈로에 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-3-r3",
+          "text": "0:41 윈유니 후 프셰피 ON 윈로에 OFF AUTO 온",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:41 윈유니 → 프셰피 SET 윈로에 OFF 오토 ON"
+        },
+        {
+          "id": "purikone-2026-12-semi-3-r4",
+          "text": "0:27 윈로에 후 윈로에 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:27 윈로에 → 윈로에 SET"
+        }
+      ],
+      "text": "윈유니, 프셰피, 루카 SET, AUTO 오프\n1:04 프셰피 후 수리코 ON 프셰피 OFF\n0:52 루카 후 윈로에 ON\n0:41 윈유니 후 프셰피 ON 윈로에 OFF AUTO 온\n0:27 윈로에 후 윈로에 ON"
+    },
+    {
+      "id": "purikone-2026-12-semi-4",
+      "boss": 2,
+      "party": [
+        "피오",
+        "수레시아",
+        "와카나",
+        "수리아",
+        "시나츠"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.69,
+      "sourceExpectedDamage": "3.69",
+      "video": "https://youtu.be/p2U--8R14sU?t=1003",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "피오 수레시아 와카나 수리아 시나츠",
+      "sourceSheet": "semi",
+      "type": "세미오토",
+      "tp": "5.2",
+      "note": "전원 R38",
+      "rows": [
+        {
+          "id": "purikone-2026-12-semi-4-r0",
+          "text": "피오, 수레시아, 와카나, 시나츠 SET, AUTO 오프",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "1:30 OOOXO 오토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-4-r1",
+          "text": "1:16 수레시아 후 수리아 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "1:16 수레시아 → 수리아 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-4-r2",
+          "text": "수리아 후 수리아 OFF",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "수리아 → 수리아 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-4-r3",
+          "text": "1:07 와카나 후 수리아 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "1:07 와카나 → 수리아 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-4-r4",
+          "text": "1:03 수레시아 후 수레시아 OFF",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "1:03 수레시아 → 수레시아 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-4-r5",
+          "text": "0:52 피오 후 수레시아 ON 피오 OFF AUTO 온",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:52 피오 → 수레시아 SET 피오 OFF 오토 ON"
+        },
+        {
+          "id": "purikone-2026-12-semi-4-r6",
+          "text": "0:40 피오 후 피오 ON 수레시아 OFF",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:40 피오 → 피오 SET 수레시아 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-4-r7",
+          "text": "0:32 시나츠 후 수레시아 ON 와카나 시나츠 OFF",
+          "checked": [
+            true,
+            true,
+            false,
+            true,
+            false,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:32 시나츠 → 수레시아 SET 와카나 시나츠 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-4-r8",
+          "text": "0:26 와카나 후 와카나 ON AUTO 오프",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:26 와카나 → 와카나 SET 오토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-4-r9",
+          "text": "0:18 수레시아 후 시나츠 ON AUTO 온",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:18 수레시아 →시나츠 SET 오토 ON"
+        },
+        {
+          "id": "purikone-2026-12-semi-4-r10",
+          "text": "0:11 수리아 후 피오 와카나 수리아 OFF",
+          "checked": [
+            false,
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:11 수리아 → 피오 와카나 수리아 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-4-r11",
+          "text": "0:01 수레시아 후 수리아 ON",
+          "checked": [
+            false,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:01 수레시아 → 수리아 SET"
+        }
+      ],
+      "text": "피오, 수레시아, 와카나, 시나츠 SET, AUTO 오프\n1:16 수레시아 후 수리아 ON\n수리아 후 수리아 OFF\n1:07 와카나 후 수리아 ON\n1:03 수레시아 후 수레시아 OFF\n0:52 피오 후 수레시아 ON 피오 OFF AUTO 온\n0:40 피오 후 피오 ON 수레시아 OFF\n0:32 시나츠 후 수레시아 ON 와카나 시나츠 OFF\n0:26 와카나 후 와카나 ON AUTO 오프\n0:18 수레시아 후 시나츠 ON AUTO 온\n0:11 수리아 후 피오 와카나 수리아 OFF\n0:01 수레시아 후 수리아 ON"
+    },
+    {
+      "id": "purikone-2026-12-semi-5",
+      "boss": 1,
+      "party": [
+        "라이라엘",
+        "뉴사렌",
+        "시스미",
+        "수네모네",
+        "앤카리"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.33,
+      "sourceExpectedDamage": "3.33",
+      "video": "https://youtu.be/p2U--8R14sU?t=1151",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "라이라엘 뉴사렌 시스미 수네모네 앤카리",
+      "sourceSheet": "semi",
+      "type": "세미오토",
+      "tp": "5.2",
+      "note": "전원 R38",
+      "rows": [
+        {
+          "id": "purikone-2026-12-semi-5-r0",
+          "text": "뉴사렌, 수네모네, 앤카리 SET, AUTO 온",
+          "checked": [
+            false,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:30 XOXOO 오토O"
+        },
+        {
+          "id": "purikone-2026-12-semi-5-r1",
+          "text": "1:17 시스미 후 라이라엘 시스미 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:17 시스미 → 라이라엘 시스미 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-5-r2",
+          "text": "0:48 라이라엘 후 라이라엘 OFF",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:48 라이라엘 → 라이라엘 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-5-r3",
+          "text": "0:32 앤카리 후 라이라엘 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:32 앤카리 → 라이라엘 SET"
+        }
+      ],
+      "text": "뉴사렌, 수네모네, 앤카리 SET, AUTO 온\n1:17 시스미 후 라이라엘 시스미 ON\n0:48 라이라엘 후 라이라엘 OFF\n0:32 앤카리 후 라이라엘 ON"
+    },
+    {
+      "id": "purikone-2026-12-semi-6",
+      "boss": 1,
+      "party": [
+        "피오",
+        "레오리",
+        "와카나",
+        "수리아",
+        "시나츠"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.4,
+      "sourceExpectedDamage": "3.4",
+      "video": "https://www.youtube.com/watch?v=aJ_E8wEQvVs",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "피오 레오리 와카나 수리아 시나츠",
+      "sourceSheet": "semi",
+      "type": "세미오토",
+      "tp": "5.3",
+      "note": "전원 R38",
+      "rows": [
+        {
+          "id": "purikone-2026-12-semi-6-r0",
+          "text": "전원 SET, AUTO 오프",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "1:30 OOOOO 오토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-6-r1",
+          "text": "0:41 피오 후 피오 수리아 OFF",
+          "checked": [
+            false,
+            true,
+            true,
+            false,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:41 피오 → 피오 수리아 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-6-r2",
+          "text": "0:38 레오리 후 수리아 ON",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:38 레오리 → 수리아 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-6-r3",
+          "text": "0:30 레오리 후 피오 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:30 레오리 → 피오 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-6-r4",
+          "text": "0:19 시나츠 후 시나츠 OFF",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:19 시나츠 → 시나츠 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-6-r5",
+          "text": "0:06 레오리 후 시나츠 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:06 레오리 → 시나츠 SET"
+        }
+      ],
+      "text": "전원 SET, AUTO 오프\n0:41 피오 후 피오 수리아 OFF\n0:38 레오리 후 수리아 ON\n0:30 레오리 후 피오 ON\n0:19 시나츠 후 시나츠 OFF\n0:06 레오리 후 시나츠 ON"
+    },
+    {
+      "id": "purikone-2026-12-semi-7",
+      "boss": 3,
+      "party": [
+        "아라크네",
+        "네피",
+        "후부키",
+        "아이라",
+        "수네아"
+      ],
+      "stars": [
+        5,
+        3,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.88,
+      "sourceExpectedDamage": "3.88",
+      "video": "https://youtu.be/p2U--8R14sU?t=1254",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "아라크네 네피 후부키 아이라 수네아",
+      "sourceSheet": "semi",
+      "type": "세미오토",
+      "tp": "5.2",
+      "note": "전원 R38\n네피 R38 은 3성 R39는 4성",
+      "rows": [
+        {
+          "id": "purikone-2026-12-semi-7-r0",
+          "text": "네피, 수네아 SET, AUTO 온",
+          "checked": [
+            false,
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:30 XOXXO 오토O"
+        },
+        {
+          "id": "purikone-2026-12-semi-7-r1",
+          "text": "1:12 후부키 후 AUTO 오프",
+          "checked": [
+            false,
+            true,
+            false,
+            false,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "1:12 후부키 → 오토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-7-r2",
+          "text": "1:07 수네아 후 후부키 아이라 ON",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "1:07 수네아 → 후부키 아이라 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-7-r3",
+          "text": "0:47 수네아 후 AUTO 온",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:47 수네아 → 오토 ON"
+        },
+        {
+          "id": "purikone-2026-12-semi-7-r4",
+          "text": "0:45 아라크네 후 아라크네 ON 아이라 OFF",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:45 아라크네 → 아라크네 SET 아이라 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-7-r5",
+          "text": "0:25 아라크네 후 아이라 ON 아라크네 OFF",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:25 아라크네 → 아이라 SET 아라크네 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-7-r6",
+          "text": "0:15 아이라 후 아이라 OFF\n※0:15에 아이라 UB 2번 씀. 2번째 UB  이후에 OFF",
+          "checked": [
+            false,
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:15 아이라 → 아이라 OFF\n※0:15에 아이라 UB 2번 씀. 2번째 UB  이후에 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-7-r7",
+          "text": "0:01 아라크네 후 아이라 ON",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:01 아라크네 → 아이라 SET"
+        }
+      ],
+      "text": "네피, 수네아 SET, AUTO 온\n1:12 후부키 후 AUTO 오프\n1:07 수네아 후 후부키 아이라 ON\n0:47 수네아 후 AUTO 온\n0:45 아라크네 후 아라크네 ON 아이라 OFF\n0:25 아라크네 후 아이라 ON 아라크네 OFF\n0:15 아이라 후 아이라 OFF\n※0:15에 아이라 UB 2번 씀. 2번째 UB  이후에 OFF\n0:01 아라크네 후 아이라 ON"
+    },
+    {
+      "id": "purikone-2026-12-semi-8",
+      "boss": 3,
+      "party": [
+        "네피",
+        "봉황",
+        "후부키",
+        "아이라",
+        "수네아"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.58,
+      "sourceExpectedDamage": "3.58",
+      "video": "https://youtu.be/p2U--8R14sU?t=1400",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "네피 봉황 후부키 아이라 수네아",
+      "sourceSheet": "semi",
+      "type": "세미오토",
+      "tp": "5.2",
+      "note": "전원 R38",
+      "rows": [
+        {
+          "id": "purikone-2026-12-semi-8-r0",
+          "text": "네피, 후부키, 아이라 SET, AUTO 온",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            false,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:30 OXOOX 오토O"
+        },
+        {
+          "id": "purikone-2026-12-semi-8-r1",
+          "text": "1:06 봉황 후 봉황 수네아 ON 네피 아이라 OFF",
+          "checked": [
+            false,
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:06 봉황 → 봉황 수네아 SET 네피 아이라 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-8-r2",
+          "text": "0:49 아이라 후 AUTO 오프",
+          "checked": [
+            false,
+            true,
+            true,
+            false,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:49 아이라 → 오토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-8-r3",
+          "text": "0:42 보스 후 네피 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:42 보스 → 네피 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-8-r4",
+          "text": "0:39 네피 후 아이라 ON AUTO 온",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:39 네피 → 아이라 SET 오토 ON"
+        },
+        {
+          "id": "purikone-2026-12-semi-8-r5",
+          "text": "아이라 후 아이라 OFF",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "아이라 → 아이라 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-8-r6",
+          "text": "0:29 아이라 후 아이라 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:29 아이라 → 아이라 SET"
+        }
+      ],
+      "text": "네피, 후부키, 아이라 SET, AUTO 온\n1:06 봉황 후 봉황 수네아 ON 네피 아이라 OFF\n0:49 아이라 후 AUTO 오프\n0:42 보스 후 네피 ON\n0:39 네피 후 아이라 ON AUTO 온\n아이라 후 아이라 OFF\n0:29 아이라 후 아이라 ON"
+    },
+    {
+      "id": "purikone-2026-12-semi-9",
+      "boss": 3,
+      "party": [
+        "유키노",
+        "수메스",
+        "소노",
+        "수니논",
+        "수유이"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.95,
+      "sourceExpectedDamage": "2.95",
+      "video": "https://youtu.be/p2U--8R14sU?t=1515",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "유키노 수메스 소노 수니논 수유이",
+      "sourceSheet": "semi",
+      "type": "세미오토",
+      "tp": "5.2",
+      "note": "전원 R38\n소노 R39는 4성",
+      "rows": [
+        {
+          "id": "purikone-2026-12-semi-9-r0",
+          "text": "유키노, 소노, 수니논, 수유이 SET, AUTO 온",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:30 OXOOO 오토O"
+        },
+        {
+          "id": "purikone-2026-12-semi-9-r1",
+          "text": "1:07 소노 후 소노 OFF",
+          "checked": [
+            true,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:07 소노 → 소노 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-9-r2",
+          "text": "0:50 수유이 후 소노 ON",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:50 수유이 → 소노 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-9-r3",
+          "text": "0:37 소노 후 소노 OFF",
+          "checked": [
+            true,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:37 소노 → 소노 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-9-r4",
+          "text": "0:24 수유이 후 소노 ON 수유이 OFF",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            false,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:24 수유이 → 소노 SET 수유이 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-9-r5",
+          "text": "0:12 수유이 후 수유이 ON",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:12 수유이 → 수유이 SET"
+        }
+      ],
+      "text": "유키노, 소노, 수니논, 수유이 SET, AUTO 온\n1:07 소노 후 소노 OFF\n0:50 수유이 후 소노 ON\n0:37 소노 후 소노 OFF\n0:24 수유이 후 소노 ON 수유이 OFF\n0:12 수유이 후 수유이 ON"
+    },
+    {
+      "id": "purikone-2026-12-semi-10",
+      "boss": 4,
+      "party": [
+        "아라크네",
+        "네피",
+        "아요리",
+        "나나",
+        "카논"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.1,
+      "sourceExpectedDamage": "3.1",
+      "video": "https://youtu.be/p2U--8R14sU?t=1629",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "아라크네 네피 아요리 나나 카논",
+      "sourceSheet": "semi",
+      "type": "세미오토",
+      "tp": "5.0",
+      "note": "전원 R38\n1:03 0:39 0:28은 카논 UB 2회 오는데 조작은 어느 타이밍에서도 OK\n불안하면 2번째 카논 UB 이후 조작",
+      "rows": [
+        {
+          "id": "purikone-2026-12-semi-10-r0",
+          "text": "카논 SET, AUTO 온",
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:30 XXXXO 오토O"
+        },
+        {
+          "id": "purikone-2026-12-semi-10-r1",
+          "text": "1:08 나나 후 AUTO 오프",
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "1:08 나나 → 오토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-10-r2",
+          "text": "1:03 카논 후 AUTO 온",
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:03 카논 → 오토 ON"
+        },
+        {
+          "id": "purikone-2026-12-semi-10-r3",
+          "text": "0:59 네피 후 아라크네 ON",
+          "checked": [
+            true,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:59 네피 → 아라크네 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-10-r4",
+          "text": "0:52 아요리 후 아요리 나나 ON",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:52 아요리 → 아요리 나나 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-10-r5",
+          "text": "0:45 아라크네 후 네피 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:45 아라크네 → 네피 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-10-r6",
+          "text": "0:39 카논 후 네피 나나 카논 OFF",
+          "checked": [
+            true,
+            false,
+            true,
+            false,
+            false,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:39 카논 → 네피 나나 카논 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-10-r7",
+          "text": "0:28 카논 후 네피 나나 카논 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:28 카논 → 네피 나나 카논 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-10-r8",
+          "text": "0:18 아라크네 후 아라크네 네피 나나 OFF",
+          "checked": [
+            false,
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:18 아라크네 → 아라크네 네피 나나 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-10-r9",
+          "text": "0:04 네피 후 아라크네 OFF",
+          "checked": [
+            true,
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:04 네피 → 아라크네 OFF"
+        }
+      ],
+      "text": "카논 SET, AUTO 온\n1:08 나나 후 AUTO 오프\n1:03 카논 후 AUTO 온\n0:59 네피 후 아라크네 ON\n0:52 아요리 후 아요리 나나 ON\n0:45 아라크네 후 네피 ON\n0:39 카논 후 네피 나나 카논 OFF\n0:28 카논 후 네피 나나 카논 ON\n0:18 아라크네 후 아라크네 네피 나나 OFF\n0:04 네피 후 아라크네 OFF"
+    },
+    {
+      "id": "purikone-2026-12-semi-11",
+      "boss": 4,
+      "party": [
+        "아라크네",
+        "네피",
+        "봉황",
+        "나나",
+        "카논"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.64,
+      "sourceExpectedDamage": "2.64",
+      "video": "https://youtu.be/p2U--8R14sU?t=1765",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "아라크네 네피 봉황 나나 카논",
+      "sourceSheet": "semi",
+      "type": "세미오토",
+      "tp": "5.2",
+      "note": "전원 R38",
+      "rows": [
+        {
+          "id": "purikone-2026-12-semi-11-r0",
+          "text": "봉황, 나나 SET, AUTO 온",
+          "checked": [
+            false,
+            false,
+            true,
+            true,
+            false,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:30 XXOOX 오토O"
+        },
+        {
+          "id": "purikone-2026-12-semi-11-r1",
+          "text": "1:13 아라크네 후 카논 ON AUTO 오프",
+          "checked": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "1:13 아라크네 → 카논 SET 오토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-11-r2",
+          "text": "카논 후 카논 OFF\n※ 카논 UB 1회째에 조작. 2번째 UB 나가면 안됨",
+          "checked": [
+            false,
+            false,
+            true,
+            true,
+            false,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "카논 → 카논 OFF\n※ 카논 UB 1회째에 조작. 2번째 UB 나가면 안됨"
+        },
+        {
+          "id": "purikone-2026-12-semi-11-r3",
+          "text": "1:10 봉황 후 아라크네 카논 ON AUTO 온",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:10 봉황 → 아라크네 카논 SET 오토 ON"
+        },
+        {
+          "id": "purikone-2026-12-semi-11-r4",
+          "text": "0:42 봉황 후 네피 ON AUTO 오프",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:42 봉황 → 네피 SET 오토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-11-r5",
+          "text": "0:39 카논 후 카논 OFF",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:39 카논 → 카논 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-11-r6",
+          "text": "0:30 아라크네 후 카논 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:30 아라크네 → 카논 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-11-r7",
+          "text": "0:08 카논 후 카논 OFF\n※ 카논 UB 2회째에 조작",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:08 카논 → 카논 OFF\n※ 카논 UB 2회째에 조작"
+        },
+        {
+          "id": "purikone-2026-12-semi-11-r8",
+          "text": "0:02 아라크네 후 카논 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:02 아라크네 →카논 SET"
+        }
+      ],
+      "text": "봉황, 나나 SET, AUTO 온\n1:13 아라크네 후 카논 ON AUTO 오프\n카논 후 카논 OFF\n※ 카논 UB 1회째에 조작. 2번째 UB 나가면 안됨\n1:10 봉황 후 아라크네 카논 ON AUTO 온\n0:42 봉황 후 네피 ON AUTO 오프\n0:39 카논 후 카논 OFF\n0:30 아라크네 후 카논 ON\n0:08 카논 후 카논 OFF\n※ 카논 UB 2회째에 조작\n0:02 아라크네 후 카논 ON"
+    },
+    {
+      "id": "purikone-2026-12-semi-12",
+      "boss": 4,
+      "party": [
+        "아라크네",
+        "네피",
+        "봉황",
+        "크리스",
+        "나나"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        6,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.44,
+      "sourceExpectedDamage": "2.44",
+      "video": "https://youtu.be/p2U--8R14sU?t=1897",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "아라크네 네피 봉황 크리스 나나",
+      "sourceSheet": "semi",
+      "type": "세미오토",
+      "tp": "5.2",
+      "note": "전원 R38",
+      "rows": [
+        {
+          "id": "purikone-2026-12-semi-12-r0",
+          "text": "봉황, 크리스, 나나 SET, AUTO 온",
+          "checked": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:30 XXOOO 오토O"
+        },
+        {
+          "id": "purikone-2026-12-semi-12-r1",
+          "text": "0:32 크리스 후 크리스 OFF",
+          "checked": [
+            false,
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:32 크리스 → 크리스 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-12-r2",
+          "text": "0:27 네피 후 크리스 ON",
+          "checked": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:27 네피 → 크리스 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-12-r3",
+          "text": "0:19 크리스 후 크리스 OFF",
+          "checked": [
+            false,
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:19 크리스 → 크리스 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-12-r4",
+          "text": "0:13 아라크네 후 크리스 ON",
+          "checked": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:13 아라크네 → 크리스 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-12-r5",
+          "text": "0:09 크리스 후 아라크네 ON 봉황 크리스 나나 OFF AUTO 오프",
+          "checked": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:09 크리스 → 아라크네 SET 봉황 크리스 나나 OFF 오토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-12-r6",
+          "text": "0:02 아라크네 후 네피 봉황 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:02 아라크네 → 네피 봉황 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-12-r7",
+          "text": "네피 후 크리스 나나 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "네피 → 크리스 나나 SET"
+        }
+      ],
+      "text": "봉황, 크리스, 나나 SET, AUTO 온\n0:32 크리스 후 크리스 OFF\n0:27 네피 후 크리스 ON\n0:19 크리스 후 크리스 OFF\n0:13 아라크네 후 크리스 ON\n0:09 크리스 후 아라크네 ON 봉황 크리스 나나 OFF AUTO 오프\n0:02 아라크네 후 네피 봉황 ON\n네피 후 크리스 나나 ON"
+    },
+    {
+      "id": "purikone-2026-12-semi-13",
+      "boss": 4,
+      "party": [
+        "드마호",
+        "시스미",
+        "수네모네",
+        "앤요리",
+        "앤카리"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.64,
+      "sourceExpectedDamage": "2.64",
+      "video": "https://youtu.be/p2U--8R14sU?t=2044",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "드마호 시스미 수네모네 앤요리 앤카리",
+      "sourceSheet": "semi",
+      "type": "세미오토",
+      "tp": "5.2",
+      "note": "전원 R38\n앤요리 앤카리 전장2 확인",
+      "rows": [
+        {
+          "id": "purikone-2026-12-semi-13-r0",
+          "text": "앤요리, 앤카리 SET, AUTO 온",
+          "checked": [
+            false,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:30 XXXOO 오토O"
+        },
+        {
+          "id": "purikone-2026-12-semi-13-r1",
+          "text": "1:15 드마호 후 드마호 시스미 수네모네 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:15 드마호 → 드마호 시스미 수네모네 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-13-r2",
+          "text": "1:05 수네모네 후 시스미 수네모네 OFF",
+          "checked": [
+            true,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:05 수네모네 → 시스미 수네모네 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-13-r3",
+          "text": "0:48 수네모네 후 드마호 OFF AUTO 오프",
+          "checked": [
+            false,
+            false,
+            false,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:48 수네모네 → 드마호 OFF 오토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-13-r4",
+          "text": "0:43 앤카리 후 드마호 ON",
+          "checked": [
+            true,
+            false,
+            false,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:43 앤카리 → 드마호 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-13-r5",
+          "text": "드마호 후 시스미 수네모네 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "드마호 → 시스미 수네모네 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-13-r6",
+          "text": "0:42 앤요리 후 앤요리 OFF",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:42 앤요리 → 앤요리 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-13-r7",
+          "text": "0:31 시스미 후 앤요리 ON 시스미 OFF AUTO 온",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:31 시스미 → 앤요리 SET 시스미 OFF 오토 ON"
+        },
+        {
+          "id": "purikone-2026-12-semi-13-r8",
+          "text": "0:16 드마호 후 시스미 ON 드마호 앤카리 OFF",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:16 드마호 → 시스미 SET 드마호 앤카리 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-13-r9",
+          "text": "0:10 앤요리 후 앤카리 ON",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:10 앤요리 → 앤카리 SET"
+        }
+      ],
+      "text": "앤요리, 앤카리 SET, AUTO 온\n1:15 드마호 후 드마호 시스미 수네모네 ON\n1:05 수네모네 후 시스미 수네모네 OFF\n0:48 수네모네 후 드마호 OFF AUTO 오프\n0:43 앤카리 후 드마호 ON\n드마호 후 시스미 수네모네 ON\n0:42 앤요리 후 앤요리 OFF\n0:31 시스미 후 앤요리 ON 시스미 OFF AUTO 온\n0:16 드마호 후 시스미 ON 드마호 앤카리 OFF\n0:10 앤요리 후 앤카리 ON"
+    },
+    {
+      "id": "purikone-2026-12-semi-14",
+      "boss": 5,
+      "party": [
+        "에리스",
+        "알네카",
+        "수마레",
+        "밤피",
+        "바이올렛"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        6,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.21,
+      "sourceExpectedDamage": "3.21",
+      "video": "https://youtu.be/p2U--8R14sU?t=2182",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "에리스 알네카 수마레 밤피 바이올렛",
+      "sourceSheet": "semi",
+      "type": "세미오토",
+      "tp": "5.2",
+      "note": "TP 5.5 이상 안됨\n전원 R38",
+      "rows": [
+        {
+          "id": "purikone-2026-12-semi-14-r0",
+          "text": "에리스, 알네카, 밤피, 바이올렛 SET, AUTO 오프",
+          "checked": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "1:30 OOXOO 오토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-14-r1",
+          "text": "1:06 바이올렛 후 AUTO 온",
+          "checked": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:06 바이올렛 → 오토 ON"
+        },
+        {
+          "id": "purikone-2026-12-semi-14-r2",
+          "text": "1:03 에리스 후 수마레 ON 에리스 바이올렛 OFF AUTO 오프",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "1:03 에리스 → 수마레 SET 에리스 바이올렛 OFF 오토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-14-r3",
+          "text": "0:52 밤피 후 바이올렛 ON",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:52 밤피 → 바이올렛 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-14-r4",
+          "text": "0:51 수마레 후 에리스 ON 바이올렛 OFF AUTO 온",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:51 수마레 → 에리스 SET 바이올렛 OFF 오토 ON"
+        },
+        {
+          "id": "purikone-2026-12-semi-14-r5",
+          "text": "0:39 바이올렛 후 바이올렛 ON AUTO 오프",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:39 바이올렛 → 바이올렛 SET 오토 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-14-r6",
+          "text": "0:17 바이올렛 후 에리스 바이올렛 OFF",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:17 바이올렛 → 에리스 바이올렛 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-14-r7",
+          "text": "0:08 보스 후 에리스 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:08 보스 → 에리스 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-14-r8",
+          "text": "0:03 밤피 후 바이올렛 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "0:03 밤피 → 바이올렛 SET"
+        }
+      ],
+      "text": "에리스, 알네카, 밤피, 바이올렛 SET, AUTO 오프\n1:06 바이올렛 후 AUTO 온\n1:03 에리스 후 수마레 ON 에리스 바이올렛 OFF AUTO 오프\n0:52 밤피 후 바이올렛 ON\n0:51 수마레 후 에리스 ON 바이올렛 OFF AUTO 온\n0:39 바이올렛 후 바이올렛 ON AUTO 오프\n0:17 바이올렛 후 에리스 바이올렛 OFF\n0:08 보스 후 에리스 ON\n0:03 밤피 후 바이올렛 ON"
+    },
+    {
+      "id": "purikone-2026-12-semi-15",
+      "boss": 5,
+      "party": [
+        "에리스",
+        "란파",
+        "미소라",
+        "호마레",
+        "바이올렛"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.19,
+      "sourceExpectedDamage": "3.19",
+      "video": "https://youtu.be/p2U--8R14sU?t=2329",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "에리스 란파 미소라 호마레 바이올렛",
+      "sourceSheet": "semi",
+      "type": "세미오토",
+      "tp": "5.2",
+      "note": "전원 R38",
+      "rows": [
+        {
+          "id": "purikone-2026-12-semi-15-r0",
+          "text": "전원 SET, AUTO 온",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:30 OOOOO 오토O"
+        },
+        {
+          "id": "purikone-2026-12-semi-15-r1",
+          "text": "1:09 호마레 후 호마레 OFF",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:09 호마레 → 호마레 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-15-r2",
+          "text": "0:56 미소라 후 호마레 ON 에리스 란파 미소라 바이올렛 OFF",
+          "checked": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:56 미소라 → 호마레 SET 에리스 란파 미소라 바이올렛 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-15-r3",
+          "text": "0:52 와이번 후 란파 ON",
+          "checked": [
+            false,
+            true,
+            false,
+            true,
+            false,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:52 와이번 → 란파 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-15-r4",
+          "text": "0:49 호마레 후 바이올렛 ON",
+          "checked": [
+            false,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:49 호마레 → 바이올렛 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-15-r5",
+          "text": "0:46 에리스 후 미소라 ON",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:46 에리스 → 미소라 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-15-r6",
+          "text": "0:29 에리스 후 에리스 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:29 에리스 → 에리스 SET"
+        }
+      ],
+      "text": "전원 SET, AUTO 온\n1:09 호마레 후 호마레 OFF\n0:56 미소라 후 호마레 ON 에리스 란파 미소라 바이올렛 OFF\n0:52 와이번 후 란파 ON\n0:49 호마레 후 바이올렛 ON\n0:46 에리스 후 미소라 ON\n0:29 에리스 후 에리스 ON"
+    },
+    {
+      "id": "purikone-2026-12-semi-16",
+      "boss": 5,
+      "party": [
+        "피오",
+        "시오리",
+        "편오이",
+        "아네모네",
+        "와카나"
+      ],
+      "stars": [
+        5,
+        6,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.6,
+      "sourceExpectedDamage": "2.6",
+      "video": "https://youtu.be/p2U--8R14sU?t=2442",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "피오 시오리 편오이 아네모네 와카나",
+      "sourceSheet": "semi",
+      "type": "세미오토",
+      "tp": "5.2",
+      "note": "전원 R38",
+      "rows": [
+        {
+          "id": "purikone-2026-12-semi-16-r0",
+          "text": "피오, 아네모네, 와카나 SET, AUTO 온",
+          "checked": [
+            true,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:30 OXXOO 오토O"
+        },
+        {
+          "id": "purikone-2026-12-semi-16-r1",
+          "text": "1:18 시오리 후 시오리 편오이 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:18 시오리 → 시오리 편오이 SET"
+        },
+        {
+          "id": "purikone-2026-12-semi-16-r2",
+          "text": "0:34 피오 후 피오 OFF",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:34 피오 → 피오 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-16-r3",
+          "text": "0:22 편오이 후 편오이 OFF",
+          "checked": [
+            false,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:22 편오이 → 편오이 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-16-r4",
+          "text": "0:11 편오이 후 피오 편오이 ON 시오리 OFF",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:11 편오이 → 피오 편오이 SET 시오리 OFF"
+        },
+        {
+          "id": "purikone-2026-12-semi-16-r5",
+          "text": "0:01 와카나 후 시오리 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:01 와카나 → 시오리 SET"
+        }
+      ],
+      "text": "피오, 아네모네, 와카나 SET, AUTO 온\n1:18 시오리 후 시오리 편오이 ON\n0:34 피오 후 피오 OFF\n0:22 편오이 후 편오이 OFF\n0:11 편오이 후 피오 편오이 ON 시오리 OFF\n0:01 와카나 후 시오리 ON"
+    },
+    {
+      "id": "purikone-2026-12-full-1",
+      "boss": 1,
+      "party": [
+        "사요리",
+        "그레이스",
+        "알리스",
+        "마코토",
+        "바이올렛"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        6,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.1,
+      "sourceExpectedDamage": "3.1",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "사요리 그레이스 알리스 마코토 바이올렛",
+      "sourceSheet": "full",
+      "type": "세미오토",
+      "tp": "",
+      "note": "",
+      "needsAutoReview": false,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-1-r0",
+          "text": "사요리, 바이올렛 SET, AUTO 온",
+          "checked": [
+            true,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "OXXXO 오토O"
+        },
+        {
+          "id": "purikone-2026-12-full-1-r1",
+          "text": "0:45 알리스 후 전원 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:45 알리스 → 전원 SET"
+        }
+      ],
+      "text": "사요리, 바이올렛 SET, AUTO 온\n0:45 알리스 후 전원 ON"
+    },
+    {
+      "id": "purikone-2026-12-full-2",
+      "boss": 1,
+      "party": [
+        "커리코",
+        "사요리",
+        "그레이스",
+        "마코토",
+        "바이올렛"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        6,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.06,
+      "sourceExpectedDamage": "3.06",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "커리코 사요리 그레이스 마코토 바이올렛",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-2-r0",
+          "text": "전원 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOO"
+        }
+      ],
+      "text": "전원 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-3",
+      "boss": 1,
+      "party": [
+        "윈유니",
+        "수리코",
+        "프셰피",
+        "윈로에",
+        "루카"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.89,
+      "sourceExpectedDamage": "2.89",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "윈유니 수리코 프셰피 윈로에 루카",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-3-r0",
+          "text": "윈유니, 수리코, 프셰피, 루카 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOXO"
+        }
+      ],
+      "text": "윈유니, 수리코, 프셰피, 루카 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-4",
+      "boss": 1,
+      "party": [
+        "윈유니",
+        "수리코",
+        "프셰피",
+        "윈로에",
+        "사루카"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.86,
+      "sourceExpectedDamage": "2.86",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "윈유니 수리코 프셰피 윈로에 사루카",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-4-r0",
+          "text": "윈유니, 수리코, 프셰피, 사루카 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOXO"
+        }
+      ],
+      "text": "윈유니, 수리코, 프셰피, 사루카 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-5",
+      "boss": 1,
+      "party": [
+        "커리코",
+        "윈에루",
+        "그레이스",
+        "마코토",
+        "바이올렛"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        6,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.8,
+      "sourceExpectedDamage": "2.8",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "커리코 윈에루 그레이스 마코토 바이올렛",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-5-r0",
+          "text": "커리코, 그레이스, 마코토, 바이올렛 SET",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OXOOO"
+        }
+      ],
+      "text": "커리코, 그레이스, 마코토, 바이올렛 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-6",
+      "boss": 1,
+      "party": [
+        "윈유니",
+        "수리코",
+        "프셰피",
+        "윈에루",
+        "루카"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.73,
+      "sourceExpectedDamage": "2.73",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "윈유니 수리코 프셰피 윈에루 루카",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-6-r0",
+          "text": "전원 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOO"
+        }
+      ],
+      "text": "전원 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-7",
+      "boss": 1,
+      "party": [
+        "수리코",
+        "수리리",
+        "성리스",
+        "윈로에",
+        "루카"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.73,
+      "sourceExpectedDamage": "2.73",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "수리코 수리리 성리스 윈로에 루카",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-7-r0",
+          "text": "수리코, 수리리, 윈로에, 루카 SET",
+          "checked": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOXOO"
+        }
+      ],
+      "text": "수리코, 수리리, 윈로에, 루카 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-8",
+      "boss": 1,
+      "party": [
+        "윈유니",
+        "수리코",
+        "프셰피",
+        "성푸딩",
+        "루카"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.6,
+      "sourceExpectedDamage": "2.6",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "윈유니 수리코 프셰피 성푸딩 루카",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-8-r0",
+          "text": "전원 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOO"
+        }
+      ],
+      "text": "전원 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-9",
+      "boss": 1,
+      "party": [
+        "윈유니",
+        "프셰피",
+        "윈에루",
+        "윈로에",
+        "루카"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.43,
+      "sourceExpectedDamage": "2.43",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "윈유니 프셰피 윈에루 윈로에 루카",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-9-r0",
+          "text": "전원 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOO"
+        }
+      ],
+      "text": "전원 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-10",
+      "boss": 1,
+      "party": [
+        "수키드나",
+        "알네카",
+        "프캬루",
+        "밤피",
+        "바이올렛"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        6,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.11,
+      "sourceExpectedDamage": "2.11",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "수키드나 알네카 프캬루 밤피 바이올렛",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-10-r0",
+          "text": "알네카, 프캬루, 밤피 SET",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "XOOOX"
+        }
+      ],
+      "text": "알네카, 프캬루, 밤피 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-11",
+      "boss": 2,
+      "party": [
+        "피오",
+        "수레시아",
+        "와카나",
+        "수리아",
+        "시나츠"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.27,
+      "sourceExpectedDamage": "3.27",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "피오 수레시아 와카나 수리아 시나츠",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-11-r0",
+          "text": "전원 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOO"
+        }
+      ],
+      "text": "전원 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-12",
+      "boss": 2,
+      "party": [
+        "시오리",
+        "수레시아",
+        "와카나",
+        "수리아",
+        "시나츠"
+      ],
+      "stars": [
+        6,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.19,
+      "sourceExpectedDamage": "3.19",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "시오리 수레시아 와카나 수리아 시나츠",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-12-r0",
+          "text": "시오리, 수레시아, 와카나, 시나츠 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOXO"
+        }
+      ],
+      "text": "시오리, 수레시아, 와카나, 시나츠 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-13",
+      "boss": 2,
+      "party": [
+        "라이라엘",
+        "뉴사렌",
+        "시스미",
+        "수네모네",
+        "앤카리"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.15,
+      "sourceExpectedDamage": "3.15",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "라이라엘 뉴사렌 시스미 수네모네 앤카리",
+      "sourceSheet": "full",
+      "type": "세미오토",
+      "tp": "",
+      "note": "",
+      "needsAutoReview": false,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-13-r0",
+          "text": "라이라엘, 뉴사렌, 수네모네, 앤카리 SET, AUTO 온",
+          "checked": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "OOXOO 오토O"
+        },
+        {
+          "id": "purikone-2026-12-full-13-r1",
+          "text": "1:17 시스미 후 시스미 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:17 시스미 → 시스미 SET"
+        }
+      ],
+      "text": "라이라엘, 뉴사렌, 수네모네, 앤카리 SET, AUTO 온\n1:17 시스미 후 시스미 ON"
+    },
+    {
+      "id": "purikone-2026-12-full-14",
+      "boss": 2,
+      "party": [
+        "성이오",
+        "라이라엘",
+        "뉴사렌",
+        "수네모네",
+        "앤카리"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.06,
+      "sourceExpectedDamage": "3.06",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "성이오 라이라엘 뉴사렌 수네모네 앤카리",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-14-r0",
+          "text": "전원 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOO"
+        }
+      ],
+      "text": "전원 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-15",
+      "boss": 2,
+      "party": [
+        "피오",
+        "레오리",
+        "와카나",
+        "수리아",
+        "시나츠"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.94,
+      "sourceExpectedDamage": "2.94",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "피오 레오리 와카나 수리아 시나츠",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-15-r0",
+          "text": "전원 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOO"
+        }
+      ],
+      "text": "전원 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-16",
+      "boss": 2,
+      "party": [
+        "피오",
+        "수레시아",
+        "와카나",
+        "레이",
+        "시나츠"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        6,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.89,
+      "sourceExpectedDamage": "2.89",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "피오 수레시아 와카나 레이 시나츠",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-16-r0",
+          "text": "전원 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOO"
+        }
+      ],
+      "text": "전원 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-17",
+      "boss": 2,
+      "party": [
+        "피오",
+        "편오이",
+        "와카나",
+        "수리아",
+        "시나츠"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.84,
+      "sourceExpectedDamage": "2.84",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "피오 편오이 와카나 수리아 시나츠",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-17-r0",
+          "text": "전원 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOO"
+        }
+      ],
+      "text": "전원 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-18",
+      "boss": 2,
+      "party": [
+        "뉴사렌",
+        "드마호",
+        "시스미",
+        "네네카",
+        "수네모네"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.87,
+      "sourceExpectedDamage": "2.87",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "뉴사렌 드마호 시스미 네네카 수네모네",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-18-r0",
+          "text": "전원 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOO"
+        }
+      ],
+      "text": "전원 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-19",
+      "boss": 2,
+      "party": [
+        "라이라엘",
+        "뉴사렌",
+        "시스미",
+        "네네카",
+        "수네모네"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.59,
+      "sourceExpectedDamage": "2.59",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "라이라엘 뉴사렌 시스미 네네카 수네모네",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-19-r0",
+          "text": "전원 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOO"
+        }
+      ],
+      "text": "전원 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-20",
+      "boss": 2,
+      "party": [
+        "라이라엘",
+        "시스미",
+        "네네카",
+        "수네모네",
+        "앤카리"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.52,
+      "sourceExpectedDamage": "2.52",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "라이라엘 시스미 네네카 수네모네 앤카리",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-20-r0",
+          "text": "전원 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOO"
+        }
+      ],
+      "text": "전원 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-21",
+      "boss": 3,
+      "party": [
+        "아라크네",
+        "네피",
+        "후부키",
+        "아이라",
+        "수네아"
+      ],
+      "stars": [
+        5,
+        3,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.55,
+      "sourceExpectedDamage": "3.55",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "아라크네 네피 후부키 아이라 수네아",
+      "sourceSheet": "full",
+      "type": "세미오토",
+      "tp": "",
+      "note": "",
+      "needsAutoReview": false,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-21-r0",
+          "text": "네피, 수네아 SET, AUTO 온",
+          "checked": [
+            false,
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "XOXXO 오토O"
+        },
+        {
+          "id": "purikone-2026-12-full-21-r1",
+          "text": "1:07 아이라 후 아라크네, 후부키, 아이라 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:07 아이라 → OOOOO"
+        }
+      ],
+      "text": "네피, 수네아 SET, AUTO 온\n1:07 아이라 후 아라크네, 후부키, 아이라 ON"
+    },
+    {
+      "id": "purikone-2026-12-full-22",
+      "boss": 3,
+      "party": [
+        "네피",
+        "봉황",
+        "후부키",
+        "아이라",
+        "수네아"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 3.4,
+      "sourceExpectedDamage": "3.4",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "네피 봉황 후부키 아이라 수네아",
+      "sourceSheet": "full",
+      "type": "세미오토",
+      "tp": "",
+      "note": "",
+      "needsAutoReview": false,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-22-r0",
+          "text": "후부키, 아이라 SET, AUTO 온",
+          "checked": [
+            false,
+            false,
+            true,
+            true,
+            false,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "XXOOX 오토O"
+        },
+        {
+          "id": "purikone-2026-12-full-22-r1",
+          "text": "1:06 봉황 후 봉황, 수네아 ON",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:06 봉황 → XOOOO"
+        }
+      ],
+      "text": "후부키, 아이라 SET, AUTO 온\n1:06 봉황 후 봉황, 수네아 ON"
+    },
+    {
+      "id": "purikone-2026-12-full-23",
+      "boss": 3,
+      "party": [
+        "아라크네",
+        "네피",
+        "봉황",
+        "후부키",
+        "사사렌"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.88,
+      "sourceExpectedDamage": "2.88",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "아라크네 네피 봉황 후부키 사사렌",
+      "sourceSheet": "full",
+      "type": "세미오토",
+      "tp": "",
+      "note": "",
+      "needsAutoReview": false,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-23-r0",
+          "text": "아라크네, 네피, 봉황, 사사렌 SET, AUTO 오프",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOXO 오토X"
+        },
+        {
+          "id": "purikone-2026-12-full-23-r1",
+          "text": "1:16 아라크네 후 후부키 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "manualChecks": true,
+          "sourceText": "1:16 아라크네 → OOOOO"
+        }
+      ],
+      "text": "아라크네, 네피, 봉황, 사사렌 SET, AUTO 오프\n1:16 아라크네 후 후부키 ON"
+    },
+    {
+      "id": "purikone-2026-12-full-24",
+      "boss": 3,
+      "party": [
+        "유키노",
+        "수메스",
+        "소노",
+        "수니논",
+        "수유이"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.81,
+      "sourceExpectedDamage": "2.81",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "유키노 수메스 소노 수니논 수유이",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-24-r0",
+          "text": "유키노, 소노, 수니논, 수유이 SET",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OXOOO"
+        }
+      ],
+      "text": "유키노, 소노, 수니논, 수유이 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-25",
+      "boss": 3,
+      "party": [
+        "네피",
+        "봉황",
+        "후부키",
+        "아이라",
+        "수네아"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.8,
+      "sourceExpectedDamage": "2.8",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "네피 봉황 후부키 아이라 수네아",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-25-r0",
+          "text": "봉황, 후부키, 아이라, 수네아 SET",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "XOOOO"
+        }
+      ],
+      "text": "봉황, 후부키, 아이라, 수네아 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-26",
+      "boss": 3,
+      "party": [
+        "네피",
+        "봉황",
+        "후부키",
+        "아이라",
+        "수쥰"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.6,
+      "sourceExpectedDamage": "2.6",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "네피 봉황 후부키 아이라 수쥰",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-26-r0",
+          "text": "후부키, 아이라 SET",
+          "checked": [
+            false,
+            false,
+            true,
+            true,
+            false,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "XXOOX"
+        }
+      ],
+      "text": "후부키, 아이라 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-27",
+      "boss": 3,
+      "party": [
+        "유키노",
+        "수메스",
+        "수니논",
+        "수나카",
+        "수즈루"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.41,
+      "sourceExpectedDamage": "2.41",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "유키노 수메스 수니논 수나카 수즈루",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-27-r0",
+          "text": "유키노, 수니논, 수나카, 수즈루 SET",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OXOOO"
+        }
+      ],
+      "text": "유키노, 수니논, 수나카, 수즈루 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-28",
+      "boss": 3,
+      "party": [
+        "네피",
+        "작오이",
+        "봉황",
+        "아이라",
+        "수네아"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.31,
+      "sourceExpectedDamage": "2.31",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "네피 작오이 봉황 아이라 수네아",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-28-r0",
+          "text": "작오이, 봉황, 아이라, 수네아 SET",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "XOOOO"
+        }
+      ],
+      "text": "작오이, 봉황, 아이라, 수네아 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-29",
+      "boss": 3,
+      "party": [
+        "유키노",
+        "수메스",
+        "소노",
+        "수나카",
+        "성페코"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 1.6,
+      "sourceExpectedDamage": "1.6",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "유키노 수메스 소노 수나카 성페코",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-29-r0",
+          "text": "유키노, 소노, 수나카, 성페코 SET",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OXOOO"
+        }
+      ],
+      "text": "유키노, 소노, 수나카, 성페코 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-30",
+      "boss": 4,
+      "party": [
+        "아라크네",
+        "네피",
+        "아요리",
+        "나나",
+        "카논"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.63,
+      "sourceExpectedDamage": "2.63",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "아라크네 네피 아요리 나나 카논",
+      "sourceSheet": "full",
+      "type": "세미오토",
+      "tp": "",
+      "note": "",
+      "needsAutoReview": false,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-30-r0",
+          "text": "카논 SET, AUTO 온",
+          "checked": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "XXXXO 오토O"
+        },
+        {
+          "id": "purikone-2026-12-full-30-r1",
+          "text": "0:59 네피 후 아라크네 ON",
+          "checked": [
+            true,
+            false,
+            false,
+            false,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:59 네피 → OXXXO"
+        }
+      ],
+      "text": "카논 SET, AUTO 온\n0:59 네피 후 아라크네 ON"
+    },
+    {
+      "id": "purikone-2026-12-full-31",
+      "boss": 4,
+      "party": [
+        "드마호",
+        "시스미",
+        "수네모네",
+        "앤요리",
+        "앤카리"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.44,
+      "sourceExpectedDamage": "2.44",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "드마호 시스미 수네모네 앤요리 앤카리",
+      "sourceSheet": "full",
+      "type": "세미오토",
+      "tp": "",
+      "note": "",
+      "needsAutoReview": false,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-31-r0",
+          "text": "드마호, 시스미, 앤요리, 앤카리 SET, AUTO 온",
+          "checked": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "OOXOO 오토O"
+        },
+        {
+          "id": "purikone-2026-12-full-31-r1",
+          "text": "1:01 수네모네 후 수네모네 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:01 수네모네 → OOOOO"
+        }
+      ],
+      "text": "드마호, 시스미, 앤요리, 앤카리 SET, AUTO 온\n1:01 수네모네 후 수네모네 ON"
+    },
+    {
+      "id": "purikone-2026-12-full-32",
+      "boss": 4,
+      "party": [
+        "아라크네",
+        "네피",
+        "봉황",
+        "아요리",
+        "카논"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.39,
+      "sourceExpectedDamage": "2.39",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "아라크네 네피 봉황 아요리 카논",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-32-r0",
+          "text": "아라크네, 봉황, 카논 SET",
+          "checked": [
+            true,
+            false,
+            true,
+            false,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OXOXO"
+        }
+      ],
+      "text": "아라크네, 봉황, 카논 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-33",
+      "boss": 4,
+      "party": [
+        "아라크네",
+        "네피",
+        "봉황",
+        "크리스",
+        "나나"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        6,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.32,
+      "sourceExpectedDamage": "2.32",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "아라크네 네피 봉황 크리스 나나",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-33-r0",
+          "text": "봉황, 크리스, 나나 SET",
+          "checked": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "XXOOO"
+        }
+      ],
+      "text": "봉황, 크리스, 나나 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-34",
+      "boss": 4,
+      "party": [
+        "수네모네",
+        "앤요리",
+        "파오이",
+        "수렘",
+        "수셰피"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.3,
+      "sourceExpectedDamage": "2.3",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "수네모네 앤요리 파오이 수렘 수셰피",
+      "sourceSheet": "full",
+      "type": "세미오토",
+      "tp": "",
+      "note": "",
+      "needsAutoReview": false,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-34-r0",
+          "text": "수네모네, 앤요리, 파오이, 수렘 SET, AUTO 온",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOX 오토O"
+        },
+        {
+          "id": "purikone-2026-12-full-34-r1",
+          "text": "1:14 수셰피 후 수셰피 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:14 수셰피 → OOOOO"
+        }
+      ],
+      "text": "수네모네, 앤요리, 파오이, 수렘 SET, AUTO 온\n1:14 수셰피 후 수셰피 ON"
+    },
+    {
+      "id": "purikone-2026-12-full-35",
+      "boss": 4,
+      "party": [
+        "뉴사렌",
+        "드마호",
+        "시스미",
+        "수네모네",
+        "앤요리"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.28,
+      "sourceExpectedDamage": "2.28",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "뉴사렌 드마호 시스미 수네모네 앤요리",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-35-r0",
+          "text": "뉴사렌, 드마호, 시스미, 앤요리 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOXO"
+        }
+      ],
+      "text": "뉴사렌, 드마호, 시스미, 앤요리 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-36",
+      "boss": 4,
+      "party": [
+        "아라크네",
+        "네피",
+        "봉황",
+        "나나",
+        "카논"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.27,
+      "sourceExpectedDamage": "2.27",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "아라크네 네피 봉황 나나 카논",
+      "sourceSheet": "full",
+      "type": "세미오토",
+      "tp": "",
+      "note": "",
+      "needsAutoReview": false,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-36-r0",
+          "text": "아라크네, 봉황, 나나, 카논 SET, AUTO 온",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "OXOOO 오토O"
+        },
+        {
+          "id": "purikone-2026-12-full-36-r1",
+          "text": "0:01 아라크네 후 네피 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "0:01 아라크네 → OOOOO"
+        }
+      ],
+      "text": "아라크네, 봉황, 나나, 카논 SET, AUTO 온\n0:01 아라크네 후 네피 ON"
+    },
+    {
+      "id": "purikone-2026-12-full-37",
+      "boss": 4,
+      "party": [
+        "아라크네",
+        "네피",
+        "봉황",
+        "사키노",
+        "크리스"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.27,
+      "sourceExpectedDamage": "2.27",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "아라크네 네피 봉황 사키노 크리스",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-37-r0",
+          "text": "아라크네, 사키노, 크리스 SET",
+          "checked": [
+            true,
+            false,
+            false,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OXXOO"
+        }
+      ],
+      "text": "아라크네, 사키노, 크리스 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-38",
+      "boss": 4,
+      "party": [
+        "라비",
+        "게무기",
+        "리리컬",
+        "성카리",
+        "수셰피"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 1.76,
+      "sourceExpectedDamage": "1.76",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "라비 게무기 리리컬 성카리 수셰피",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-38-r0",
+          "text": "전원 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOO"
+        }
+      ],
+      "text": "전원 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-39",
+      "boss": 5,
+      "party": [
+        "에리스",
+        "란파",
+        "미소라",
+        "호마레",
+        "바이올렛"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.9,
+      "sourceExpectedDamage": "2.9",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "에리스 란파 미소라 호마레 바이올렛",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-39-r0",
+          "text": "전원 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOO"
+        }
+      ],
+      "text": "전원 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-40",
+      "boss": 5,
+      "party": [
+        "에리스",
+        "알네카",
+        "수마레",
+        "밤피",
+        "바이올렛"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        6,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.83,
+      "sourceExpectedDamage": "2.83",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "에리스 알네카 수마레 밤피 바이올렛",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-40-r0",
+          "text": "전원 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOO"
+        }
+      ],
+      "text": "전원 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-41",
+      "boss": 5,
+      "party": [
+        "에리스",
+        "알네카",
+        "수마레",
+        "뉴네카",
+        "바이올렛"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.59,
+      "sourceExpectedDamage": "2.59",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "에리스 알네카 수마레 뉴네카 바이올렛",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-41-r0",
+          "text": "전원 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOO"
+        }
+      ],
+      "text": "전원 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-42",
+      "boss": 5,
+      "party": [
+        "에리스",
+        "알네카",
+        "미소라",
+        "밤피",
+        "바이올렛"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        6,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.53,
+      "sourceExpectedDamage": "2.53",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "에리스 알네카 미소라 밤피 바이올렛",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-42-r0",
+          "text": "전원 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOO"
+        }
+      ],
+      "text": "전원 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-43",
+      "boss": 5,
+      "party": [
+        "수리스",
+        "의란파",
+        "의치카",
+        "피오",
+        "와카나"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.37,
+      "sourceExpectedDamage": "2.37",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "수리스 의란파 의치카 피오 와카나",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-43-r0",
+          "text": "수리스, 의란파, 의치카, 와카나 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOXO"
+        }
+      ],
+      "text": "수리스, 의란파, 의치카, 와카나 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-44",
+      "boss": 5,
+      "party": [
+        "피오",
+        "시오리",
+        "편오이",
+        "아네모네",
+        "와카나"
+      ],
+      "stars": [
+        5,
+        6,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.33,
+      "sourceExpectedDamage": "2.33",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "피오 시오리 편오이 아네모네 와카나",
+      "sourceSheet": "full",
+      "type": "세미오토",
+      "tp": "",
+      "note": "",
+      "needsAutoReview": false,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-44-r0",
+          "text": "피오, 아네모네, 와카나 SET, AUTO 온",
+          "checked": [
+            true,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "OXXOO 오토O"
+        },
+        {
+          "id": "purikone-2026-12-full-44-r1",
+          "text": "1:18 시오리 후 시오리, 편오이 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "manualChecks": true,
+          "sourceText": "1:18 시오리 → OOOOO"
+        }
+      ],
+      "text": "피오, 아네모네, 와카나 SET, AUTO 온\n1:18 시오리 후 시오리, 편오이 ON"
+    },
+    {
+      "id": "purikone-2026-12-full-45",
+      "boss": 5,
+      "party": [
+        "수리스",
+        "의란파",
+        "의치카",
+        "피오",
+        "클요리"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.31,
+      "sourceExpectedDamage": "2.31",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "수리스 의란파 의치카 피오 클요리",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-45-r0",
+          "text": "수리스, 의란파, 의치카, 클요리 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOXO"
+        }
+      ],
+      "text": "수리스, 의란파, 의치카, 클요리 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-46",
+      "boss": 5,
+      "party": [
+        "수리스",
+        "의란파",
+        "피오",
+        "봄즈메",
+        "와카나"
+      ],
+      "stars": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.22,
+      "sourceExpectedDamage": "2.22",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "수리스 의란파 피오 봄즈메 와카나",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-46-r0",
+          "text": "수리스, 의란파, 봄즈메, 와카나 SET",
+          "checked": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOXOO"
+        }
+      ],
+      "text": "수리스, 의란파, 봄즈메, 와카나 SET"
+    },
+    {
+      "id": "purikone-2026-12-full-47",
+      "boss": 5,
+      "party": [
+        "피오",
+        "스즈메",
+        "시오리",
+        "아네모네",
+        "와카나"
+      ],
+      "stars": [
+        5,
+        6,
+        6,
+        5,
+        5
+      ],
+      "stage": 4,
+      "category": "main",
+      "duration": 90,
+      "hands": 0,
+      "support": -1,
+      "damage": 2.06,
+      "sourceExpectedDamage": "2.06",
+      "video": "https://www.youtube.com/watch?v=p2U--8R14sU",
+      "hidden": false,
+      "deletedAt": null,
+      "links": [],
+      "recommendationOnly": false,
+      "title": "피오 스즈메 시오리 아네모네 와카나",
+      "sourceSheet": "full",
+      "type": "풀오토",
+      "tp": "",
+      "note": "원본 AUTO 미표기: 등록 전 확인 필요",
+      "needsAutoReview": true,
+      "rows": [
+        {
+          "id": "purikone-2026-12-full-47-r0",
+          "text": "전원 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            null
+          ],
+          "manualChecks": true,
+          "sourceText": "OOOOO"
+        }
+      ],
+      "text": "전원 SET"
+    }
+  ]
+}
