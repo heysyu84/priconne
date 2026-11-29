@@ -51,6 +51,9 @@ export function buildReviewItems(snapshot,youtube,{youtubeReady=true,now=Date.no
  for(const boss of snapshot.bosses||[])for(const task of boss.tasks||[]){
   const links=task.links?.length?task.links:[{index:0,name:'출처 미표기',remarks:''}];
   for(const [ordinal,link]of links.entries()){
+   const type=classifySourceTactic(task,link);
+   // Never import manual or easy-manual tactics, including old stored snapshots.
+   if(!['full-auto','semi-auto'].includes(type.operation))continue;
    const key=candidateKey({stage:snapshot.stage,boss:boss.index,taskId:task.id,linkIndex:link.index,linkOrdinal:ordinal});
    const preview=previewAikurumiTactic(task,link,{unitMap:snapshot.characterData?.names,
     positionUnits:snapshot.characterData?.positionUnits,stage:snapshot.stage,bossSlot:boss.index,
@@ -63,7 +66,7 @@ export function buildReviewItems(snapshot,youtube,{youtubeReady=true,now=Date.no
    // only *within the selected source*, never over a confirmed YouTube TL.
    const dangoPriority=policy.source==='aikurumi'&&preview.preferredDango===true&&preview.rows.length>0;
    const rows=policy.source==='aikurumi'?preview.rows:policy.source==='youtube'?candidate?.rows||[]:[];
-   const type=classifySourceTactic(task,link),conditions=extractTacticConditions(task,link,preview);
+   const conditions=extractTacticConditions(task,link,preview);
    const carry=parseStage3CarryTime(link.name);
    const source=policy.source==='aikurumi'?'aikurumi':'youtube';
    const problems=[];

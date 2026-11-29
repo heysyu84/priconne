@@ -1,4 +1,4 @@
-import {buildReviewItems,reviewDraft,stage3LineupDraft,validateReviewDraft,damageLabel,floorDamage,findImportedTactic,safeUrl,isYouTube} from './aikurumi-review-model.mjs?v=20261107-record-controls01';
+import {buildReviewItems,reviewDraft,stage3LineupDraft,validateReviewDraft,damageLabel,floorDamage,findImportedTactic,safeUrl,isYouTube} from './aikurumi-review-model.mjs?v=20261130-external-next-month01';
 import {findNonOverlappingStage3} from './aikurumi-stage3-composer.mjs';
 import {recalculateSetRows} from './tactic-set-state.mjs?v=20261030-except02';
 import {previewAikurumiTactic} from './aikurumi-tactic-review.mjs?v=20261030-except01';
@@ -6,8 +6,8 @@ import {previewAikurumiTactic} from './aikurumi-tactic-review.mjs?v=20261030-exc
 const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const time=value=>value===null||value===''||value===undefined?'—':Math.floor(Number(value)/60)+':'+String(Number(value)%60).padStart(2,'0');
 const date=value=>{const d=new Date(value);return Number.isFinite(d.getTime())?d.toLocaleString('ko-KR',{timeZone:'Asia/Seoul',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'}):'확인 중';};
-const opOptions=[['all','전체 유형'],['full-auto','풀오토'],['semi-auto','세미오토'],['easy-manual','간단손컨'],['manual','손컨'],['carry','이월용']];
-const select=(field,value,options,label)=>'<label class="review-filter"><span>'+label+'</span><select data-review-filter="'+field+'" aria-label="'+label+'">'+options.map(([k,v])=>'<option value="'+k+'" '+(String(value)===String(k)?'selected':'')+'>'+escape(v)+'</option>').join('')+'</select></label>';
+const opOptions=[['all','전체 유형'],['full-auto','풀오토'],['semi-auto','세미오토'],['carry','이월용']];
+const select=(field,value,options,label,extra='')=>'<label class="review-filter"><span>'+label+'</span><select data-review-filter="'+field+'" aria-label="'+label+'" '+extra+'>'+options.map(([k,v])=>'<option value="'+k+'" '+(String(value)===String(k)?'selected':'')+'>'+escape(v)+'</option>').join('')+'</select></label>';
 const button=(label,action,more='')=>'<button type="button" class="review-button" data-review-action="'+action+'" '+more+'>'+label+'</button>';
 const field=(label,key,value,extra='')=>'<label class="review-field"><span>'+label+'</span><input data-review-field="'+key+'" value="'+escape(value)+'" '+extra+'></label>';
 
@@ -15,7 +15,7 @@ export function createExternalReview(options={}){return new ReviewWorkspace(opti
 class ReviewWorkspace{
  constructor({getContext=()=>({}),onApply=null,onOpen=null,onCreateMonth=null,renderPortrait=null,fetcher=(...args)=>fetch(...args)}={}){
   Object.assign(this,{getContext,onApply,onOpen,onCreateMonth,renderPortrait,fetcher});
-  this.snapshots=[];this.youtube=null;this.items=[];this.drafts=new Map();this.editing=new Set();
+  this.snapshots=[];this.youtube=null;this.items=[];this.drafts=new Map();this.editing=new Set();this.month='';this.availableMonths=[];this.manifest=null;
   this.stage=4;this.boss='all';this.operation='all';this.status='all';this.query='';this.view='tactics';
   this.selected='';this.listOpen=true;this.message='';this.error='';this.pending=false;this.ready=false;this.loading=null;
  }
@@ -25,28 +25,55 @@ class ReviewWorkspace{
   for(const kind of ['click','change','input'])root.addEventListener(kind,event=>this.event(event),{signal:this.abort.signal});
   this.draw();if(!this.ready)this.load();
  }
- async load(){
+ async load(month=this.month,{refreshIndex=false}={}){
+  if(this.pending)return;
   if(this.loading)return this.loading;
-  this.error='';this.loading=(async()=>{
+  const wasReady=this.ready;
+  this.error='';this.message='';this.ready=false;this.loading=(async()=>{
    try{
-    const values=await Promise.all(['aikurumi-snapshot-stage3.json','aikurumi-snapshot.json','aikurumi-youtube-candidates.json'].map(async file=>{
+    if(!this.manifest||refreshIndex){
+     const response=await this.fetcher(new URL('./aikurumi-months/index.json',import.meta.url),{cache:'no-store'});
+     if(!response.ok)throw Error('월별 택틱 목록을 불러오지 못했습니다.');
+     const index=await response.json();
+     if(index.schema!=='nyang-external-months-v1'||!Array.isArray(index.months)||!index.months.length)throw Error('월별 택틱 목록 형식을 확인해 주세요.');
+     this.manifest=index;
+    }
+    this.availableMonths=this.manifest.months.map(m=>m.month).sort().reverse();
+    const current=this.context().currentMonth;
+    const chosen=month||(this.availableMonths.includes(current)?current:this.availableMonths[0]);
+    if(!this.availableMonths.includes(chosen))throw Error(chosen.replace('-','.')+' 자료가 아직 준비되지 않았습니다.');
+    const entry=this.manifest.months.find(m=>m.month===chosen);
+    const filePaths=[entry.stage3,entry.stage4,entry.youtube];
+    if(filePaths.some(f=>typeof f!=='string'||! /^(?:aikurumi-months\/\d{4}-\d{2}\/|aikurumi-)[\w./-]+\.json$/.test(f)||f.includes('..')))
+     throw Error('월별 자료 경로를 확인해 주세요.');
+    const values=await Promise.all(filePaths.map(async file=>{
      const response=await this.fetcher(new URL('./'+file,import.meta.url),{cache:'no-store'});
-     if(!response.ok)throw Error(file.includes('candidates')?'유튜브 수집 자료를 불러오지 못했습니다.':'택틱 자료를 불러오지 못했습니다.');
+     if(!response.ok)throw Error(chosen.replace('-','.')+' 자료가 아직 배포되지 않았습니다.');
      return response.json();
     }));
-    if(values.slice(0,2).some(s=>s.readOnly!==true||!Array.isArray(s.bosses)||!s.characterData)||values[0].stage!==3||values[1].stage!==6)
-     throw Error('택틱 자료를 확인하지 못했습니다.');
+    if(values.slice(0,2).some(s=>s.readOnly!==true||!Array.isArray(s.bosses)||!s.characterData||s.krMonth!==chosen)
+      ||values[0].stage!==3||values[1].stage!==6)throw Error('월별 택틱의 단계와 대상 월이 일치하지 않습니다.');
     if(values[2].schema!=='nyang-youtube-tactic-candidates-v1'||!Array.isArray(values[2].references))throw Error('유튜브 수집 자료를 확인하지 못했습니다.');
-    this.snapshots=values.slice(0,2);this.youtube=values[2];
-    this.items=this.snapshots.flatMap(s=>buildReviewItems(s,this.youtube));this.ready=true;
-    for(const [key,draft]of this.drafts){
-     if(draft.edited)draft.confirmed=false;
-     else this.drafts.delete(key);
-    }
+    const snapshots=values.slice(0,2),youtube=values[2];
+    const items=snapshots.flatMap(s=>buildReviewItems(s,youtube));
+    if(this.month!==chosen){this.drafts.clear();this.editing.clear();this.selected='';this.solutions=null;}
+    this.month=chosen;this.snapshots=snapshots;this.youtube=youtube;this.items=items;this.ready=true;
+    for(const [key,draft]of this.drafts){if(draft.edited)draft.confirmed=false;else this.drafts.delete(key);}
     if(!this.items.some(i=>i.key===this.selected))this.selected=this.visible()[0]?.key||'';
-   }catch(error){this.error=error.message;}
+   }catch(error){this.error=error.message;this.ready=wasReady;}
    finally{this.loading=null;this.draw();}
-  })();return this.loading;
+  })();this.draw();return this.loading;
+ }
+ nextMonth(){
+  const current=this.month||this.context().currentMonth||'';
+  if(!/^20\d{2}-(0[1-9]|1[0-2])$/.test(current))return '';
+  const [year,month]=current.split('-').map(Number);
+  return month===12?(year+1)+'-01':year+'-'+String(month+1).padStart(2,'0');
+ }
+ loadNextMonth(){
+  const month=this.nextMonth();
+  if(!month||this.pending||this.loading)return;
+  return this.load(month,{refreshIndex:true});
  }
  context(){return this.getContext()||{};}
  canApply(){return !!this.onApply&&this.context().canEdit===true;}
@@ -79,12 +106,15 @@ class ReviewWorkspace{
   if(!this.root?.isConnected)return;
   const listScroll=this.root.querySelector('.review-list')?.scrollTop||0;
   const displayedStage=this.view==='compose'?3:this.stage;
-  const source=this.snapshots.find(s=>(s.stage===3?3:4)===displayedStage),month=source?.krMonth?.replace('-','.')||'2026.11';
+  const source=this.snapshots.find(s=>(s.stage===3?3:4)===displayedStage),month=source?.krMonth?.replace('-','.')||this.month.replace('-','.');
   const fetched=this.youtube?.videoCount??0,requested=this.youtube?.requestedVideoCount??new Set(this.items.map(i=>i.candidate?.videoId).filter(Boolean)).size;
   const references=this.youtube?.references||[],withTimeline=references.filter(r=>r.rows?.length).length;
+  const nextMonth=this.nextMonth(),busy=!!(this.pending||this.loading);
   this.root.innerHTML='<div class="external-review">'
-   +'<div class="review-heading"><div><h2>외부 택틱</h2><p>'+escape(month)+' · '+displayedStage+'단계</p></div><div class="review-heading-actions">'
-   +button('자료 새로고침','refresh',this.loading?'disabled':'')+'</div></div>'
+   +'<div class="review-heading"><div><h2>외부 택틱</h2><p>'+escape(month)+' · '+displayedStage+'단계 · 손컨 제외</p></div><div class="review-heading-actions">'
+   +select('month',this.month,this.availableMonths.map(m=>[m,m.replace('-','.')+'월']),'대상 월',busy?'disabled':'')
+   +button('다음 달 불러오기','next-month',(busy||!nextMonth?'disabled ':'')+'aria-label="다음 달 '+escape(nextMonth.replace('-','.'))+' 자료 불러오기"')
+   +button('자료 새로고침','refresh',busy?'disabled':'')+'</div></div>'
    +'<div class="review-views" role="group" aria-label="외부 택틱 보기">'+[['tactics','택틱 검수'],['videos','유튜브 모음'],['compose','3단계 조합']].map(([key,label])=>
     '<button type="button" data-review-action="view" data-value="'+key+'" class="'+(this.view===key?'active':'')+'" aria-pressed="'+(this.view===key)+'">'+label+'</button>').join('')+'</div>'
    +(this.error?'<p class="review-error" role="alert">'+escape(this.error)+'</p>':'')
@@ -231,6 +261,7 @@ class ReviewWorkspace{
   if(event.type==='input'&&target.matches('[data-review-search]')){
    const pos=target.selectionStart;this.query=target.value;this.draw();const search=this.root.querySelector('[data-review-search]');search?.focus();search?.setSelectionRange(pos,pos);return;
   }
+  if(event.type==='change'&&target.dataset.reviewFilter==='month'){if(!this.pending&&!this.loading&&target.value!==this.month)this.load(target.value);return;}
   if(event.type==='change'&&target.dataset.reviewFilter){
    this[target.dataset.reviewFilter]=target.dataset.reviewFilter==='stage'?Number(target.value):target.value;this.listOpen=true;this.draw();return;
   }
@@ -254,7 +285,8 @@ class ReviewWorkspace{
   if(event.type!=='click')return;
   const action=target.closest('[data-review-action]');if(!action||action.disabled)return;
   const kind=action.dataset.reviewAction;event.preventDefault();
-  if(kind==='refresh'){this.load();return;}
+  if(kind==='next-month'){this.loadNextMonth();return;}
+  if(kind==='refresh'){this.load(this.month,{refreshIndex:true});return;}
   if(kind==='view'){this.view=action.dataset.value;this.draw();return;}
   if(kind==='select'){
    const next=this.items.find(i=>i.key===action.dataset.key);if(!next)return;
