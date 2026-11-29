@@ -1,4 +1,3 @@
-function visibleTactics(){const source=ext.stage===3?[...new Map([...data.tactics.filter(t=>t.stage===3),...(data.recommendations||[])].map(t=>[t.id,t])).values()]:data.tactics;return source.filter(t=>!t.deletedAt&&!t.hidden&&t.boss>0&&t.category!=='carry'&&t.stage===ext.stage&&(!ui.boss||t.boss===ui.boss)).sort((a,b)=>a.boss-b.boss||b.damage-a.damage);}
 function completeBossFilter(){const values=[0,1,2,3,4,5,...(ui.section==='tactics'&&['workspace','accordion'].includes(ui.tabs.tactics)&&ext.stage===4?[-1]:[])];return `<div class="filter-group boss-filter" role="group" aria-label="보스 필터">${values.map(n=>`<button data-action="boss-filter" data-value="${n}" class="${ui.boss===n?'active':''}" style="${n>0?bossStyle(n):''}" aria-pressed="${ui.boss===n}">${n===0?'전체':n===-1?'미분류':n+'넴'}</button>`).join('')}</div>`;}
 function parseDelimited(text,delimiter=','){const rows=[],row=[];let cell='',quoted=false;for(let i=0;i<text.length;i++){const c=text[i];if(c==='"'){if(quoted&&text[i+1]==='"'){cell+='"';i++;}else quoted=!quoted;}else if(c===delimiter&&!quoted){row.push(cell);cell='';}else if((c==='\n'||c==='\r')&&!quoted){if(c==='\r'&&text[i+1]==='\n')i++;row.push(cell);if(row.some(v=>String(v).trim()))rows.push([...row]);row.length=0;cell='';}else cell+=c;}row.push(cell);if(row.some(v=>String(v).trim()))rows.push(row);return rows;}
 function tacticStarString(t){return t.stars.map(n=>`<span class="${rarityClass(n)}">${n||'?'}</span>`).join('');}
@@ -17,11 +16,11 @@ function carryTimeFilter(){
 }
 function normalizeWorkspace(){
   if(ext.stage===3&&!thirdStageVisible()){ext.stage=4;ext.workGroup='main';ext.workEditing=false;}
-  if((ext.workGroup==='hidden'&&!adminMode())||(ext.workGroup==='carry'&&!data.rules.carryVisible))ext.workGroup='main';
+  if((ext.workGroup==='hidden'&&!adminMode())||(ext.workGroup==='carry'&&!data.rules.carryVisible)||(ext.workGroup==='tabi'&&data.rules.tabiVisible===false))ext.workGroup='main';
 }
 function workspaceGroups(archive){
   return [['main','택틱정리'],['tabi','타비비토'],['carry','이월 택틱'],['hidden','숨김']].filter(([key])=>
-    (key!=='carry'||data.rules.carryVisible)&&(key!=='hidden'||!archive&&adminMode()));
+    (key!=='tabi'||data.rules.tabiVisible!==false)&&(key!=='carry'||data.rules.carryVisible)&&(key!=='hidden'||!archive&&adminMode()));
 }
 function workspaceTactics(group,stage=ext.stage){
   const early=stage===3;
@@ -31,6 +30,7 @@ function workspaceTactics(group,stage=ext.stage){
     if(early)return !t.hidden&&t.category!=='carry';
     if(group==='hidden')return t.stage===4&&t.hidden;
     if(t.hidden)return false;
+    if(t.category==='tabi'&&data.rules.tabiVisible===false)return false;
     if(group==='carry')return t.category==='carry';
     return t.stage===4&&(group==='all'?t.category!=='carry':t.category===group);
   });
@@ -142,7 +142,6 @@ function saveCompleteTactic(form){const fd=new FormData(form),id=fd.get('tacticI
 // Keep the number input's step base aligned with manual decimal input.
 document.addEventListener('input',event=>{const field=event.target;if(field?.id==='tactic-damage'&&field.value!==''&&Number.isFinite(Number(field.value)))field.setAttribute('value',field.value);},true);
 function completeTrash(){const trashed=data.tactics.filter(t=>t.deletedAt);return `<div class="toolbar"><h2>삭제한 택틱 ${trashed.length}</h2>${simpleButton('작업실','v2-back-workspace')}</div>`+rowTable(['보스','편성','분류','삭제일','복원'],trashed.map(t=>`<tr><td>${t.boss?t.boss+'넴':'미분류'}</td><td>${X(t.party.join(' '))}</td><td>${t.category==='carry'?'이월 택틱':t.category==='tabi'?'타비비토':'택틱정리'}</td><td>${new Date(t.deletedAt).toLocaleDateString('ko-KR')}</td><td>${simpleButton('복원','v2-restore-tactic',t.id)}</td></tr>`));}
-function completeCarry(){const b=bossBy(activeTactic()?.boss||ui.boss||1),fields=[['estimate-hp','보스 남은 HP',b.hp],['estimate-first','선통 예상 피해량',0],['estimate-second','후통 예상 피해량',300000000],['estimate-seconds','후통 전투시간 · 초',90]];return `<section class="carry-calculation "><div class="sheet-heading"><h2>선통·후통 예상 이월</h2></div><div class="estimate-fields">${fields.map(([id,label,val])=>`<div class="field"><label for="${id}">${label}</label><input id="${id}" data-input="v2-estimate" value="${nf(ext.estimatorInputs?.[id]??val)}" inputmode="numeric"></div>`).join('')}</div><div class="estimate-result carry-estimate-summary"><div class="carry-estimate-metric" title="후통에서 보스 HP보다 초과한 피해량"><span>이월 보전 필요딜</span><strong id="estimate-break-even" class="mono">—</strong></div><div class="carry-estimate-metric"><span>예상 이월 시간</span><strong id="estimate-result" class="mono">—</strong></div>${simpleButton('택틱에 적용','v2-apply-estimate','','primary')}<span id="estimate-error" role="status"></span></div></section><section class="carry-calculation"><h2>격파 순간 남은 시간으로 계산</h2><div class="remaining-calculation"><label for="carry-remaining">남은 시간</label><input id="carry-remaining" data-input="v2-remaining-calculator" value="0:36" inputmode="numeric"><span>+ 20초 =</span><strong class="mono" id="carry-result">0:56</strong>${simpleButton('적용','v2-apply-remaining')}</div></section>`;}
 function estimateResult(){const values=Object.fromEntries(['hp','first','second','seconds'].map(key=>[key,numberValue(document.getElementById('estimate-'+key)?.value)]));return engineEstimate(values);}
 function carryDamageLabel(value){if(value>=100000000)return Number((value/100000000).toFixed(3)).toLocaleString('ko-KR')+'억';if(value>=10000)return Number((value/10000).toFixed(2)).toLocaleString('ko-KR')+'만';return nf(value);}
 function updateEstimator(){const resultEl=document.getElementById('estimate-result');if(!resultEl)return;const result=estimateResult();resultEl.textContent=result.error?'—':fmtTime(result.seconds);document.getElementById('estimate-error').textContent=result.error||'';

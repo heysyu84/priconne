@@ -20,7 +20,8 @@ await check('the new menu is between stage 3 and the original workspace, with it
   const {app,view}=setup(),html=view();
   assert.ok(html.indexOf('data-value="stage3"')<html.indexOf('data-value="accordion"'));
   assert.ok(html.indexOf('data-value="accordion"')<html.indexOf('data-value="workspace"'));
-  assert.match(html,/data-value="accordion">택틱 목록<\/button>/);
+  assert.match(html,/data-value="accordion">택틱 목록 <small>6<\/small><\/button>/);
+  assert.match(html,/data-value="workspace">택틱 작업실<\/button>/);
   assert.equal(app.evaluate("tacticTab('accordion')"),'accordion');
   assert.doesNotMatch(html,/id="recommendation-distribution"/);
   assert.doesNotMatch(html,/class="set-grid"/);

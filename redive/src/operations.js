@@ -101,30 +101,22 @@ async function downloadCurrentProfile(target,preview=false){
 function expectedDamageValue(value){return Number.isFinite(Number(value))?(Math.floor(Number(value)*10+1e-9)/10).toLocaleString('ko-KR',{minimumFractionDigits:1,maximumFractionDigits:1}):'—';}
 tacticDamageLabel=t=>t.recommendationOnly&&t.sourceExpectedDamage===''?'—':expectedDamageValue(t.damage||0);
 function thirdStageVisible(){return data.rules.stage3Mode==='show'||data.rules.stage3Mode!=='hide'&&!data.bosses.some(b=>b.stage===4&&!b.locked);}
-function tacticTab(tab){
+function tacticTab(tab=ui.tabs.tactics){
   if(tab==='planner')ext.stage=4;
   if(tab==='tools')return 'external';
   return !tab||tab==='combos'||tab==='planner'?'workspace':tab;
 }
-function stageButtons(){
-  const stages=thirdStageVisible()?[3,4]:[4];
-  return `<div class="filter-group" role="group" aria-label="택틱 단계">${stages.map(stage=>`<button type="button" data-action="v2-combo-stage" data-value="${stage}" class="${ext.stage===stage?'active':''}" aria-pressed="${ext.stage===stage}">${stage}단계</button>`).join('')}</div>`;
-}
-const DEFAULT_TACTIC_GUIDE=`【덱 편성 및 서포트】
-• 다른 보스를 관통하는 경우 상황에 맞게 덱을 변경하셔도 됩니다.
-• 캐릭터 중복을 최소화했으며, 불가피하게 겹치는 경우 추천 서포트를 파란색으로 표시했습니다.
-• 보유 캐릭터와 육성 상태에 따라 더 효율적인 조합이 있을 수 있습니다.
-• 타수를 남기고 4단계에 진입할 때를 대비해, 4단계에서 자주 쓰는 캐릭터는 서포트로 빌리는 것을 권장합니다.
+const DEFAULT_TACTIC_GUIDE=`【편성·서포트】
+• 추천 서포트를 파란색으로 표시합니다.
+• 빨간색 이름 = 부스터 캐릭터
 
-【택틱 및 기대 대미지】
-• 이월 시간은 레벨·전용장비·EX장비 등 최상위 육성 상태를 기준으로 산정했습니다.
-• 기대 대미지는 원본 영상 기준이며, 대부분 풀초기화 스펙으로 작성되었습니다.
-• 요구 스펙이 다르므로 기대 대미지만으로 조합 성능을 비교하기 어렵습니다. 동일한 조건에서는 표기된 기대 대미지가 낮은 조합이 더 높은 대미지를 기록할 수도 있습니다.
+【택틱】
+• 기대딜과 육성 조건은 원본 영상을 확인하세요.
+• 랭크·장비·TP에 따라 진행이 달라질 수 있습니다. 실전 전 모의전으로 확인하세요.
 
-【택틱 수행 시 주의사항】
-• 택틱이 정상적으로 진행되지 않으면 전용장비 유무·레벨, 인연 레벨, EX장비 착용 여부, 노드 개방 상태 등을 확인해 주세요.
-• 심역 스펙에 따라 택틱 수행이 불가능할 수 있으며, 영상의 TP는 필수 조건이 아닌 참고 수치입니다. 실전 전에 반드시 모의전을 진행해 주세요.
-• 파티에 부스터 캐릭터가 없다면 TP 레벨의 영향을 받지 않습니다. (빨간색 이름 = 부스터 캐릭터)`;
+【SET·AUTO】
+• 체크된 캐릭터는 SET, A는 AUTO입니다.
+• ON·SET은 켜기, OFF는 해제, 한번만은 수동 UB 1회입니다.`;
 function tacticGuideText(){
  const notices=data.notices||{};
  return typeof notices[3]==='string'&&notices[3]===notices[4]&&notices[3].trim()?notices[3]:DEFAULT_TACTIC_GUIDE;
@@ -136,7 +128,7 @@ function tacticGuidePanel(){
 }
 function workspaceTools(archive){
  const actions=ext.stage===3&&!archive?stage3RecommendationActions():'';
- const settings=!archive&&adminMode()?simpleButton('단계 설정','ops-stage-settings','','quiet'):'';
+ const settings=!archive&&adminMode()?simpleButton('메뉴·단계 설정','ops-stage-settings','','quiet'):'';
  return settings||actions?`<div class="toolbar tactic-stage-toolbar"><div class="toolbar-left">${settings}</div><div class="toolbar-right">${actions}</div></div>`:'';
 }
 function minimumCarry(t){

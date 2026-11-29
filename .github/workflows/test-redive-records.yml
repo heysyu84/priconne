@@ -37,6 +37,7 @@ jobs:
           node redive/scripts/check-shared-client.mjs
           node redive/scripts/check-carry-time-filter.mjs
           node redive/scripts/check-tactic-accordion.mjs
+          node redive/scripts/check-tactic-navigation.mjs
           node redive/scripts/check-historical-coefficients.mjs
           node redive/scripts/check-month-switch-rates.mjs
           node redive/scripts/check-inline-logs.mjs
