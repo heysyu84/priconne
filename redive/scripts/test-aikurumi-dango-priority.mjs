@@ -18,7 +18,17 @@ const row=(text,checked)=>({text,checked,needsReview:false});
 const candidate=(overrides={})=>({stage:source.stage,boss:1,taskId:task.id,linkIndex:link.index,linkOrdinal:ordinal,
  youtubeHasTactic:true,status:'candidate',rows:[row('1:30 AUTO 오프, 프캬루 SET',[false,false,true,false,false,false])],...overrides});
 const bundle=entry=>({expiresAt:'2099-01-01T00:00:00.000Z',references:[entry]});
-const chosen=entry=>buildReviewItems(source,bundle(entry)).find(i=>i.task.id===task.id&&i.ordinal===ordinal);
+// The historical 39000 / さんだ link is easy-manual (type 50) and is no longer importable.
+// Use a synthetic eligible auto link to exercise the YouTube-vs-dango source priority in isolation.
+const chosen=entry=>{
+ const eligible=structuredClone(source);
+ eligible.bosses[0].tasks.find(t=>t.id===task.id).links[ordinal].type=20;
+ return buildReviewItems(eligible,bundle(entry)).find(i=>i.task.id===task.id&&i.ordinal===ordinal);
+};
+test('real easy-manual source link is excluded from the external review list',()=>{
+ assert.equal(link.type,50);
+ assert.equal(buildReviewItems(source,bundle(candidate())).some(i=>i.task.id===task.id&&i.ordinal===ordinal),false);
+});
 
 test('Sanda 3.9 Chinese dango is internally valid, but is NOT selected over YouTube',()=>{
  const chinese=preview();
