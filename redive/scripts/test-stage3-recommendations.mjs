@@ -59,14 +59,15 @@ test('stage 3 soft deletion and restoration survive the original storage format'
  const saved=encodeLegacy(decoded,encoded.data,{},reference),restored=decodeLegacy(saved.data,{},reference);
  assert.equal(restored.seasons[month].recommendations[0].deletedAt,null);
 });
-test('stage 3 parties never render a tactic expander or received-carry calculator, including after opening an imported party',()=>{
+test('stage 3 parties never render a tactic expander or received-carry calculator, including after opening an imported party',async()=>{
  const f=fixture();
  let html=f.completeWorkspace();assert.match(html,/stage3-delete/);assert.match(html,/<dt>TP<\/dt>/);
  assert.doesNotMatch(html,/ops-combo-toggle|combo-expansion|ops-combo-carry|이월 받은 시간/);
  f.evaluate('openAppliedExternalTactic')({month:f.ui.month,stage:3,id:'stage3-a'});
  assert.equal(f.ext.stage,3);assert.equal(f.ui.tabs.tactics,'stage3');
  html=f.completeWorkspace();assert.doesNotMatch(html,/ops-combo-toggle|combo-expansion|ops-combo-carry/);
- const selectStage=f.listeners.click.find(fn=>String(fn).includes("action==='v2-combo-stage'"));
- selectStage({target:{closest:()=>({dataset:{action:'v2-combo-stage',value:'4'}})},preventDefault(){},stopImmediatePropagation(){}});
+ assert.match(f.fullTactics(),/data-value="workspace">택틱 작업실<\/button>/);
+ const selectTab=f.listeners.click.find(fn=>String(fn).includes("if(a==='tab')"));assert.ok(selectTab);
+ await selectTab({target:{closest:()=>({dataset:{action:'tab',group:'tactics',value:'workspace'}})},preventDefault(){},stopImmediatePropagation(){}});
  assert.equal(f.ext.stage,4);assert.match(f.completeWorkspace(),/data-action="v2-select-tactic"/);
 });

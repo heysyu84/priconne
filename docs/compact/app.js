@@ -474,6 +474,7 @@ function carryTimeFilter(){
  return `<select id="carry-time-range" class="carry-time-filter" data-input="v2-carry-time-range" aria-label="필요 이월시간으로 택틱 찾기">${CARRY_TIME_RANGES.map(([key,label])=>`<option value="${key}" ${carryTimeRange()===key?'selected':''}>${label}</option>`).join('')}</select>`;
 }
 function normalizeWorkspace(){
+  if(!['main','tabi','carry','hidden'].includes(ext.workGroup))ext.workGroup='main';
   if(ext.stage===3&&!thirdStageVisible()){ext.stage=4;ext.workGroup='main';ext.workEditing=false;}
   if((ext.workGroup==='hidden'&&!adminMode())||(ext.workGroup==='carry'&&!data.rules.carryVisible)||(ext.workGroup==='tabi'&&data.rules.tabiVisible===false))ext.workGroup='main';
 }

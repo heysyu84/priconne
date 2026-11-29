@@ -12,6 +12,7 @@ on:
       - redive/src/external-review.js
       - redive/src/usability.js
       - redive/scripts/test-aikurumi-*
+      - redive/scripts/test-stage3-recommendations.mjs
       - redive/scripts/test-tactic-set-state.mjs
       - redive/public/tactic-set-state.mjs
       - redive/public/compat/tactics-model.mjs
