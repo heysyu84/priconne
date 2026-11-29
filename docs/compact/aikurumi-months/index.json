@@ -5,10 +5,19 @@
   "months": [
     {
       "month": "2026-11",
-      "stage3": "aikurumi-snapshot-stage3.json",
-      "stage4": "aikurumi-snapshot.json",
-      "youtube": "aikurumi-youtube-candidates.json",
-      "source": "legacy"
+      "stage3": "aikurumi-months/2026-11/stage3.json",
+      "stage4": "aikurumi-months/2026-11/stage4.json",
+      "youtube": "aikurumi-months/2026-11/youtube.json",
+      "source": "aikurumi.cn",
+      "collectedAt": "2026-11-29T14:55:02.666Z"
+    },
+    {
+      "month": "2026-12",
+      "stage3": "aikurumi-months/2026-12/stage3.json",
+      "stage4": "aikurumi-months/2026-12/stage4.json",
+      "youtube": "aikurumi-months/2026-12/youtube.json",
+      "source": "aikurumi.cn",
+      "collectedAt": "2026-11-29T14:55:07.208Z"
     }
   ]
 }

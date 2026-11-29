@@ -1,0 +1,6606 @@
+{
+  "source": "aikurumi.cn",
+  "readOnly": true,
+  "jpMonth": "2025-11",
+  "krMonth": "2026-12",
+  "stage": 6,
+  "clanBattleId": 1094,
+  "collectedAt": "2026-11-29T14:55:07.208Z",
+  "bosses": [
+    {
+      "index": 1,
+      "prefabId": 312501,
+      "unitName": "マダムエレクトラ",
+      "tasks": [
+        {
+          "id": 14493,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20,
+            40
+          ],
+          "damage": null,
+          "autoDamage": 26500,
+          "halfAutoDamage": 31600,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oooxo TP5.2",
+          "charas": [
+            {
+              "prefabId": 129301,
+              "unitName": "Yuni (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117001,
+              "unitName": "Eriko (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 181201,
+              "unitName": "Sheffy (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129401,
+              "unitName": "Chloe (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105601,
+              "unitName": "Ruka",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 1,
+              "name": "全set 29480\n情報会 山田岩",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 2,
+              "name": "31098\n情報会 山田岩",
+              "link": "",
+              "remarks": "OOOXO 自动 ON\n0:55 华哥 → OOOOO\n0:32 华哥 → OOOXO",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 0,
+              "name": "31600\n油管 さんだ\nTP5.2",
+              "link": "https://www.youtube.com/watch?v=_XuR2vf3b98",
+              "remarks": "属性等级:风Lv987\n属性技能强化:6页目全\n大师技能:103个(物理魔攻+2.5%)\n职阶强化:【增幅者】初动TPLv5☆2\n\nLv361\n流夏　☆6 RANK39全部　专用1Lv360    EX金5\n水华哥☆5 RANK39全部　专用1Lv360    EX金5\n白菲    ☆5 RANK39全部　　　　　　　 EX金5\n水病 　☆5 RANK39全部　专用1Lv360    EX金5　专用2☆5\n水优妮 ☆5 RANK39全部　专用1Lv30　  EX金5\n\nー操作ー\n开始UBSET:流夏、白菲、水优妮\n自动OFF\n1:04　　白菲　　水病SET、白菲OFF\n0:52　　流夏　　华哥SET\n0:41　　水优妮　白菲SET、华哥OFF、自动ON\n0:27　　华哥　　华哥SET\n\n【お団子ver.】\n1:30　　　　　　　〇ー〇ー〇　OFF\n1:04　　白菲　　　〇〇ーー〇　\n0:52　　流夏　　　〇〇ー〇〇\n0:41　　水优妮　　〇〇〇ー〇　ON\n0:27　　华哥　　　〇〇〇〇〇",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 3,
+              "name": "oooxo 28900\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=TB_-LlLlsqI",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 4,
+              "name": "oooxo 26500\nWorryChefs D1003",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14522,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20,
+            40
+          ],
+          "damage": null,
+          "autoDamage": 25200,
+          "halfAutoDamage": 33000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oxooo TP4.4~5.3",
+          "charas": [
+            {
+              "prefabId": 129301,
+              "unitName": "Yuni (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117001,
+              "unitName": "Eriko (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 181201,
+              "unitName": "Sheffy (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129501,
+              "unitName": "Chieru (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105601,
+              "unitName": "Ruka",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 28646\n情報会 さんだ",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 1,
+              "name": "28690/33000\nWorryChefs D105\nTP4.4~5.3",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "1:30\tOOOXX 自动 ON\n1:06\t水病 -> XXOXX\n0:51\t水切噜 -> XXOOX\n0:37\t水切噜 -> OXXXX\n0:29\t水优妮 -> XOXOX\n0:27\t白菲 -> XOOXO\n0:13\t水病 -> OXOOO",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 2,
+              "name": "oxooo 25290\nWorryChefs D1006",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14523,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 28600,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "ooxoo",
+          "charas": [
+            {
+              "prefabId": 117001,
+              "unitName": "Eriko (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131601,
+              "unitName": "Riri (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 111501,
+              "unitName": "Christina (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129401,
+              "unitName": "Chloe (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105601,
+              "unitName": "Ruka",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "ooxoo 28616\n情報会 さんだ",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14524,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 26000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oooxo",
+          "charas": [
+            {
+              "prefabId": 129301,
+              "unitName": "Yuni (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117001,
+              "unitName": "Eriko (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 181201,
+              "unitName": "Sheffy (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129401,
+              "unitName": "Chloe (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 127601,
+              "unitName": "Ruka (Salasaria)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oooxo 29162\n情報会 よるにんじんにるよ",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 1,
+              "name": "oooxo 26050\nWorryChefs D1005",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14539,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40,
+            20,
+            50,
+            10
+          ],
+          "damage": 37700,
+          "autoDamage": 26200,
+          "halfAutoDamage": 35700,
+          "easyManualDamage": 37700,
+          "remarks": "",
+          "exRemarks": "oxooo TP5.0+",
+          "charas": [
+            {
+              "prefabId": 129901,
+              "unitName": "Eriko (Commander)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129501,
+              "unitName": "Chieru (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "Grace",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "Makoto",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "31521\n情報会 ぬ\nTP5.0+",
+              "link": "",
+              "remarks": "OXOOO 自动ON\n\n1:15 病娇 XXOOO\n1:05 狼 OXOOO\n0:41 紫罗兰 OOOOX\n0:37 敌UB OOOOO\n0:13 切噜 OXOOO\n0:03 紫罗兰 OOOOO",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 1,
+              "name": "35783\n情報会 ぬ\nTP5.0+",
+              "link": "",
+              "remarks": "OXOOO 自动ON\n\n1:15 病娇 XXOOO\n1:05 狼 OXOOO\n0:41 紫罗兰 OOOOX\n0:37 敌UB OOOOO\n0:25 切噜 OXOOO\n0:13 病娇 XOOXO\n0:04 切噜 XOOOO\n0:02 病娇 OOOOO",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 2,
+              "name": "oxooo 28553\n油管 ぽちょむきん",
+              "link": "https://www.youtube.com/watch?v=X7CoOAFCznw",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 3,
+              "name": "oxooo 26290\nWorryChefs D1004",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14540,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 28300,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 135701,
+              "unitName": "Hiyori (Salasaria)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "Grace",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135901,
+              "unitName": "Satsuki",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "Makoto",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 113901,
+              "unitName": "Tsumugi (Halloween)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 28329\nヴァッシュ ぞんび",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14558,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 32000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set TP5.2",
+          "charas": [
+            {
+              "prefabId": 129901,
+              "unitName": "Eriko (Commander)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135701,
+              "unitName": "Hiyori (Salasaria)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "Grace",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "Makoto",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 32030\n情報会 さんだ\nTP5.2",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14600,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            50,
+            10,
+            40,
+            20
+          ],
+          "damage": 39700,
+          "autoDamage": 30100,
+          "halfAutoDamage": 35200,
+          "easyManualDamage": 37600,
+          "remarks": "",
+          "exRemarks": "oxoox TP5.0+",
+          "charas": [
+            {
+              "prefabId": 135701,
+              "unitName": "Hiyori (Salasaria)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "Grace",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133901,
+              "unitName": "Christina (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "Makoto",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 5,
+              "name": "31000\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=TB_-LlLlsqI",
+              "remarks": "oxxxo 自动on\n45 克 全set",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 6,
+              "name": "35222\n油管 ぽちょむきん\nTP5.0",
+              "link": "https://www.youtube.com/watch?v=756jDQ9LGuo",
+              "remarks": "职阶强化 TP Lv5★0\nRANK38最强\n大师技能 103  \n火960  属性6P7合流\n\n00:00    公主骑士强化状況  RANK 444\n00:33    本戦\n\nTL\n开始  OXXXO 自动ON\n1:09   狼      → OXXOO\n0:57   格蕾斯  → OOXOO\n0:45   克      → OOOOO\n0:28   格蕾斯  → OXOOO\n0:19   克      → OOOOO\n0:07   克      → OOXOO\n0:01   沙猫  → OOOOO",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 7,
+              "name": "oxoox 30150\nWorryChefs D1001",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14631,
+          "stage": 6,
+          "type": 1,
+          "canAuto": [
+            40,
+            10
+          ],
+          "damage": 10200,
+          "autoDamage": null,
+          "halfAutoDamage": 2900,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "21s2962/手动48s10253 TP5.5",
+          "charas": [
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "Grace",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135901,
+              "unitName": "Satsuki",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "Makoto",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 113901,
+              "unitName": "Tsumugi (Halloween)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "21s2962\n油管 ネブソク\nTP5.5",
+              "link": "https://www.youtube.com/watch?v=ppkpK6Hbnlk",
+              "remarks": "鬼裁 ★5 R38 全部 专用370 专用2★5\n狼  ★6  R38 全部 专用370\n刹鬼  ★5  R38 全部\n格蕾斯   ★5 R39 全部\n白望  ★5  R38 全部 专用370\n\n◆职阶强化\n增幅者  初动TPLv5★5\n\n◆TL\n1:30 开始(〇✕✕✕✕)\n1:21 偶像 (〇〇✕〇✕)\n   →狼\n   →格蕾斯 (〇〇〇〇✕)\n   →刹鬼 (〇〇✕〇✕)\n1:13 格蕾斯\n1:10 狼 (〇〇〇〇〇)\n   →裁缝\n   →刹鬼",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14632,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 23800,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 129901,
+              "unitName": "Eriko (Commander)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "Grace",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133901,
+              "unitName": "Christina (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "Makoto",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 23846\n油管 ぽちょむきん",
+              "link": "https://www.youtube.com/watch?v=X7CoOAFCznw",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14633,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 21000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 129901,
+              "unitName": "Eriko (Commander)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "Grace",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135901,
+              "unitName": "Satsuki",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "Makoto",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 21161\n油管 ぽちょむきん",
+              "link": "https://www.youtube.com/watch?v=X7CoOAFCznw",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14634,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 22000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 129301,
+              "unitName": "Yuni (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117001,
+              "unitName": "Eriko (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 181201,
+              "unitName": "Sheffy (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 119901,
+              "unitName": "Miyako (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105601,
+              "unitName": "Ruka",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 22702\n油管 ぽちょむきん",
+              "link": "https://www.youtube.com/watch?v=X7CoOAFCznw",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14635,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 25000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 117001,
+              "unitName": "Eriko (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131601,
+              "unitName": "Riri (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 111501,
+              "unitName": "Christina (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129501,
+              "unitName": "Chieru (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105601,
+              "unitName": "Ruka",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 25040\n油管 ぽちょむきん",
+              "link": "https://www.youtube.com/watch?v=X7CoOAFCznw",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14664,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            50,
+            20
+          ],
+          "damage": null,
+          "autoDamage": 22800,
+          "halfAutoDamage": null,
+          "easyManualDamage": 36100,
+          "remarks": "",
+          "exRemarks": "xoooo TP5.0+",
+          "charas": [
+            {
+              "prefabId": 131701,
+              "unitName": "Ameth (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132201,
+              "unitName": "Nozomi (Alchemist)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133701,
+              "unitName": "Labyrista (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132501,
+              "unitName": "Sono",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 127901,
+              "unitName": "Pecorine (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 1,
+              "name": "xoooo 22870\nWorryChefs D1007",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14675,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 24300,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 129301,
+              "unitName": "Yuni (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 181201,
+              "unitName": "Sheffy (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129501,
+              "unitName": "Chieru (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129401,
+              "unitName": "Chloe (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105601,
+              "unitName": "Ruka",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 24300\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=TB_-LlLlsqI",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14676,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 21100,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "xooox",
+          "charas": [
+            {
+              "prefabId": 132001,
+              "unitName": "Echidna (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "Neneka (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180601,
+              "unitName": "Kyaru (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 122301,
+              "unitName": "Vampy",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "xooox 21100\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=TB_-LlLlsqI",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14701,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 27100,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oxoox",
+          "charas": [
+            {
+              "prefabId": 135701,
+              "unitName": "Hiyori (Salasaria)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "Grace",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135901,
+              "unitName": "Satsuki",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "Makoto",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oxoox 27170\nWorryChefs D1002",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14728,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 26500,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oooxo",
+          "charas": [
+            {
+              "prefabId": 129301,
+              "unitName": "Yuni (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117001,
+              "unitName": "Eriko (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129501,
+              "unitName": "Chieru (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129401,
+              "unitName": "Chloe (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105601,
+              "unitName": "Ruka",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oooxo 26500\n油管 クローバー【Clover】",
+              "link": "https://www.youtube.com/watch?v=-4CTPJBwWkk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14740,
+          "stage": 6,
+          "type": 1,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": null,
+          "halfAutoDamage": 10300,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "47s10381 TP5.5",
+          "charas": [
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129801,
+              "unitName": "Makoto (Commander)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "Grace",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "Makoto",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 113901,
+              "unitName": "Tsumugi (Halloween)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "47s10381\n油管 ネブソク\nTP5.5",
+              "link": "https://www.youtube.com/watch?v=Wwl3BBPZ8wI",
+              "remarks": "鬼裁 ★5 R38 全部 专用370 专用2★5\n狼  ★6  R38 全部 专用370\n格蕾斯   ★5 R39 全部\n战狼  ★5  R38 全部 专用370\n白望  ★5  R38 全部 专用370\n\n◆职阶强化\n增幅者  初动TPLv5★5\n\n◆TL\n1:30 开始(〇〇✕✕✕)\n1:21 偶像 (〇〇〇〇✕)\n   →狼\n   →格蕾斯\n1:18 战狼\n1:15 战狼\n1:13 格蕾斯\n1:10 狼 (〇✕〇〇〇)\n   →裁缝\n1:05 偶像\n1:01 敌UB (〇〇〇〇✕)  自动ON\n1:01 战狼\n0:58 狼\n   →格蕾斯\n   →战狼\n0:51 偶像\n0:49 裁缝\n0:46 狼\n0:44 战狼\n   →格蕾斯",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "prefabId": 302000,
+      "unitName": "ワイルドグリフォン",
+      "tasks": [
+        {
+          "id": 14491,
+          "stage": 6,
+          "type": 1,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": null,
+          "halfAutoDamage": 14000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "37s14037",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135201,
+              "unitName": "Precia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135301,
+              "unitName": "Qulia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "37s14037\n油管 ネブソク",
+              "link": "https://www.youtube.com/watch?v=lXuuagZnWSQ",
+              "remarks": "诗夏  ★5 R38 全部\n水璃亚   ★5 R38 全部\n若菜  ★5 R38 全部 专用370\n水猪妹  ★5  R39 全部\n菲欧  ★5  R39 全部\n\n◆职阶强化\n增幅者  初动TPLv5★5\n\n◆TL\n1:30 开始(〇✕〇〇〇) 自动ON\n1:18 可璃亚\n1:17 诗夏\n1:15 若菜\n1:14 猪妹 (〇〇〇〇〇)\n    →菲欧\n1:11 可璃亚\n    →猪妹\n1:10 诗夏 (〇〇〇〇✕) 自动OFF\n    →菲欧\n1:07 若菜\n1:03 可璃亚\n    →猪妹\n1:00 菲欧\n0:58 若菜\n0:57 可璃亚 (〇〇〇〇〇)\n    →诗夏\n0:55 敌UB\n0:54 猪妹",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14525,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40,
+            10,
+            20,
+            50
+          ],
+          "damage": 40200,
+          "autoDamage": 28000,
+          "halfAutoDamage": 35700,
+          "easyManualDamage": 38400,
+          "remarks": "",
+          "exRemarks": "xoooo TP3.0+",
+          "charas": [
+            {
+              "prefabId": 126501,
+              "unitName": "Lyrael",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133501,
+              "unitName": "Saren (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137401,
+              "unitName": "Kasumi (Sister)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113701,
+              "unitName": "Akari (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "33145\n情報会 ミヅキ",
+              "link": "",
+              "remarks": "驴以外SET　自动ON\n1:17 驴(驴SET)",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 1,
+              "name": "35727\n情報会 のぬ",
+              "link": "",
+              "remarks": "－〇－〇〇　自动ON\n1:17 驴     〇〇〇〇〇\n0:48 莱莱 －〇〇〇〇\n0:32 妹法 〇〇〇〇〇",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 3,
+              "name": "ooxoo 31393\n油管 ぽちょむきん",
+              "link": "https://www.youtube.com/watch?v=X7CoOAFCznw",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 5,
+              "name": "xoooo 28010\nWorryChefs D2004",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14526,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40,
+            10,
+            50,
+            20
+          ],
+          "damage": 44900,
+          "autoDamage": 31100,
+          "halfAutoDamage": 35400,
+          "easyManualDamage": 41900,
+          "remarks": "",
+          "exRemarks": "oxooo",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135201,
+              "unitName": "Precia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135301,
+              "unitName": "Qulia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "35408\n情報会 まなみ",
+              "link": "",
+              "remarks": "ooooo ON\n1:03 猪妹 oxooo\n0:52 菲欧 xoooo\n0:40 菲欧 oxooo\n0:34 猪妹 ooooo\n0:13 菲欧 xoxoo",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 5,
+              "name": "全set 32700\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=TB_-LlLlsqI",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 6,
+              "name": "oxooo 31160\nWorryChefs D2001",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14527,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40,
+            10,
+            50,
+            20
+          ],
+          "damage": 41600,
+          "autoDamage": 29000,
+          "halfAutoDamage": 35600,
+          "easyManualDamage": 35800,
+          "remarks": "",
+          "exRemarks": "oooxo",
+          "charas": [
+            {
+              "prefabId": 110701,
+              "unitName": "Aoi (Student)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135201,
+              "unitName": "Precia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135301,
+              "unitName": "Qulia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "35697\n情報会 fu",
+              "link": "",
+              "remarks": "ooooo  ON\n\n0:58 若菜　ooxoo\n0:27 若菜　ooooo",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 5,
+              "name": "oooxo 29010\nWorryChefs D2002",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14528,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40,
+            50,
+            20
+          ],
+          "damage": null,
+          "autoDamage": 26600,
+          "halfAutoDamage": 34000,
+          "easyManualDamage": 36000,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 125401,
+              "unitName": "Shiori (Ranger)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135301,
+              "unitName": "Qulia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "34062\n油管 山田岩",
+              "link": "https://www.youtube.com/watch?v=aJ_E8wEQvVs",
+              "remarks": "风属性等级: 1000\n属性技能:P6第8合流 \n大师技能: 105\nTP以外职阶:等级5-3～5-4\n\n◆队伍編成\n诗夏　★5\n水璃亚 ★5\n若菜 ★5 \n狼栞 ★5\n菲欧 ★5\n\n初始 【〇〇〇〇〇】\"自动OFF\"(全SET)\n\n0:41 菲欧　【－〇〇－〇】(可璃亚、菲欧解除)\n0:38 栞　【－〇〇〇〇】(可璃亚SET)\n0:30 栞　【〇〇〇〇〇】(菲欧SET)\n0:19 诗夏　【〇〇〇〇－】(诗夏解除)\n0:06 栞　【〇〇〇〇〇】(诗夏SET)",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 2,
+              "name": "全set 30000\nヴァッシュ カルキうに",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 3,
+              "name": "全set 26690\nWorryChefs D2008",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14529,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 26300,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 133501,
+              "unitName": "Saren (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131001,
+              "unitName": "Maho (Dream Park)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137401,
+              "unitName": "Kasumi (Sister)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107001,
+              "unitName": "Neneka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 31039\n情報会 カプチノ",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 1,
+              "name": "全set 26310\nWorryChefs D2009",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14627,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 27000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "xoooo",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 103801,
+              "unitName": "Shiori",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135301,
+              "unitName": "Qulia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "xoooo\n油管 taki taki",
+              "link": "https://www.youtube.com/watch?v=-dEAvrPkApw",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14636,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 28900,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135201,
+              "unitName": "Precia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 100301,
+              "unitName": "Rei",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "xoooo 23379\n油管 ぽちょむきん",
+              "link": "https://www.youtube.com/watch?v=X7CoOAFCznw",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 1,
+              "name": "全set 28900\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=TB_-LlLlsqI",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14637,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 23000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "xoooo",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135301,
+              "unitName": "Qulia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 100301,
+              "unitName": "Rei",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "xoooo 23423\n油管 ぽちょむきん",
+              "link": "https://www.youtube.com/watch?v=X7CoOAFCznw",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14638,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 27000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 110701,
+              "unitName": "Aoi (Student)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135301,
+              "unitName": "Qulia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 27399\n油管 ぽちょむきん",
+              "link": "https://www.youtube.com/watch?v=X7CoOAFCznw",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14639,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 26800,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 126501,
+              "unitName": "Lyrael",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133501,
+              "unitName": "Saren (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137401,
+              "unitName": "Kasumi (Sister)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107001,
+              "unitName": "Neneka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 26844\n油管 ぽちょむきん",
+              "link": "https://www.youtube.com/watch?v=X7CoOAFCznw",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14665,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            50,
+            20
+          ],
+          "damage": null,
+          "autoDamage": 27900,
+          "halfAutoDamage": null,
+          "easyManualDamage": 29500,
+          "remarks": "",
+          "exRemarks": "ooxoo TP4.4+",
+          "charas": [
+            {
+              "prefabId": 135001,
+              "unitName": "Eris (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134301,
+              "unitName": "Ranpha (Ceremonial)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 102501,
+              "unitName": "Suzume",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 126201,
+              "unitName": "Illya (Ceremonial)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 1,
+              "name": "ooxoo 27990\nWorryChefs D2005",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14666,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            50,
+            20
+          ],
+          "damage": null,
+          "autoDamage": 26800,
+          "halfAutoDamage": null,
+          "easyManualDamage": 35700,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180501,
+              "unitName": "Kokkoro (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135301,
+              "unitName": "Qulia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 1,
+              "name": "全set 26830\nWorryChefs D2007",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14677,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 28600,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oooxo",
+          "charas": [
+            {
+              "prefabId": 125401,
+              "unitName": "Shiori (Ranger)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135201,
+              "unitName": "Precia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135301,
+              "unitName": "Qulia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oooxo 31900\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=TB_-LlLlsqI",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 1,
+              "name": "oooxo 28610\nWorryChefs D2003",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14678,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 27900,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 132901,
+              "unitName": "Io (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126501,
+              "unitName": "Lyrael",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133501,
+              "unitName": "Saren (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113701,
+              "unitName": "Akari (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 30600\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=TB_-LlLlsqI",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 1,
+              "name": "全set 27940\nWorryChefs D2006",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14679,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 25200,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 126501,
+              "unitName": "Lyrael",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137401,
+              "unitName": "Kasumi (Sister)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107001,
+              "unitName": "Neneka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113701,
+              "unitName": "Akari (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 25200\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=TB_-LlLlsqI",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14729,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": 26400,
+          "halfAutoDamage": 26400,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 103801,
+              "unitName": "Shiori",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 100301,
+              "unitName": "Rei",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "26400\n油管 クローバー【Clover】",
+              "link": "https://www.youtube.com/watch?v=-4CTPJBwWkk",
+              "remarks": "全set 自动on\n1:13 剑圣off\n1:01 菲欧off",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14736,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 20200,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 135001,
+              "unitName": "Eris (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134301,
+              "unitName": "Ranpha (Ceremonial)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130801,
+              "unitName": "Suzume (Spring)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180501,
+              "unitName": "Kokkoro (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 20200\n油管 れおんまる",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "prefabId": 311001,
+      "unitName": "トレントキャッスル",
+      "tasks": [
+        {
+          "id": 14530,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20,
+            40
+          ],
+          "damage": null,
+          "autoDamage": 26100,
+          "halfAutoDamage": 32000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oxooo R39苑4星",
+          "charas": [
+            {
+              "prefabId": 135801,
+              "unitName": "Yukino",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131701,
+              "unitName": "Ameth (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137101,
+              "unitName": "Ninon (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 122601,
+              "unitName": "Yui (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132501,
+              "unitName": "Sono",
+              "currentRarity": 5,
+              "rank": 38
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oxooo 30513\n情報会 ルティーナ",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 1,
+              "name": "27910/32450\n情報会 ui\nTP5.2~5.4",
+              "link": "",
+              "remarks": "1:30   OXOOO   - 自动 ON\n1:04   扇子　 OXOXX\n0:52   苑　　 OXXOX\n0:37   苑　　 OXOOX\n0:32   优衣　　 OXOOO\n0:26   苑　　 OXXOO\n0:15   爱梅斯　 OOXOO",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 2,
+              "name": "27510/32040\n情報会 ui\nTP5.5",
+              "link": "",
+              "remarks": "1:30   OXOOO   - 自动 ON\n1:07   苑　　 OXXOO\n0:50   优衣　　 OXOOO\n0:37   苑　　 OXXOO\n0:24   优衣　　 OXOOX\n0:12   优衣　　 OXOOO",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 3,
+              "name": "oxooo 26140\nWorryChefs D3003",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14531,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20,
+            40,
+            50,
+            10
+          ],
+          "damage": 39300,
+          "autoDamage": 27700,
+          "halfAutoDamage": 36800,
+          "easyManualDamage": 40500,
+          "remarks": "",
+          "exRemarks": "全set TP3+",
+          "charas": [
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134701,
+              "unitName": "Ho-oh",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130201,
+              "unitName": "Fubuki",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "Aira",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131101,
+              "unitName": "Nea (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "xoooo 30347\n情報会 ユキ箱",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 1,
+              "name": "36640\n情報会 ぬ",
+              "link": "",
+              "remarks": "XXOOX 自动ON\n1:06 小凤 XOOOO",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 2,
+              "name": "36800\n油管 さんだ\nTP5.2",
+              "link": "https://www.youtube.com/watch?v=-XvUb49er5k",
+              "remarks": "属性等级:火Lv992\n属性技能强化:6页目全\n大师技能:103个(物理魔攻+2.5%)\n职阶强化:【增幅者】初动TPLv5☆2\n\nLv361\n水小黄 ☆5 RANK39全部　专用1Lv350    EX金5\n艾拉　 ☆5 RANK39全部　　　　　　　 EX金5\n雌小鬼 ☆5 RANK39全部　专用1Lv290    EX金5\n小凤　 ☆5 RANK39全部　　　　　　　 EX金5\n涅妃    ☆5 RANK39全部　　　　　　　  EX金5\n\nー操作ー\n开始UBSET:艾拉、涅妃\n自动ON\n1:14　　涅妃　雌小鬼SET、涅妃OFF\n1:06　　小凤　小黄、小凤SET\n0:27　　涅妃　涅妃SET\n\n\n【お団子ver.】\n1:30　　　　　〇ーー〇ー　ON\n1:14　　涅妃　ーー〇〇ー　\n1:06　　小凤　ー〇〇〇〇\n0:27　　涅妃　〇〇〇〇〇",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 3,
+              "name": "38065\n情報会 ぬ\nTP5.5",
+              "link": "",
+              "remarks": "OXOOX 自动ON\n(1:15 涅妃) 5.4及以下114\n1:06 小凤 XOOXO\n0:27 涅妃 OOOOO",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 6,
+              "name": "32350/37600\nWorryChefs D303\nTP3+",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "1:30\tXXOOX 自动 OFF\n1:09\t艾拉 > SET 涅妃\n1:09\t涅妃 > OFF 涅妃, 自动 ON\n1:06\t小凤 > XOOOO\n0:51\t小凤 > OXOOO\n0:35\t涅妃 > XXOOX\n0:19\t小凤 > OXOXO\n0:04\t水小黄 > OXOOO",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 8,
+              "name": "全set 27700\nWorryChefs D3002",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14532,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40,
+            20
+          ],
+          "damage": null,
+          "autoDamage": 23400,
+          "halfAutoDamage": 33600,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oxoxo TP5.2",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134701,
+              "unitName": "Ho-oh",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130201,
+              "unitName": "Fubuki",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 127501,
+              "unitName": "Saren (Salasaria)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "30818\n情報会 湯秋\nTP5.2",
+              "link": "",
+              "remarks": "〇〇〇－〇　自动OFF\n1:16 蜘蛛女　〇〇〇〇〇\n0:58 BOSS　　〇－〇〇〇\n0:53 沙电　〇〇〇〇〇",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 1,
+              "name": "33663\n情報会 湯秋\nTP5.2",
+              "link": "",
+              "remarks": "〇〇〇－〇　自动OFF\n1:16 蜘蛛女　〇〇〇〇〇\n0:58 BOSS　　〇－〇〇〇\n0:53 沙电　　〇〇〇〇〇\n0:51 蜘蛛女　－〇〇〇〇\n0:37 沙电　　〇〇〇〇〇\n0:37 雌小鬼　〇〇〇－〇\n0:36 小凤　　〇〇〇〇〇\n7 沙电死",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 2,
+              "name": "oooxo 28800\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=TB_-LlLlsqI",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 3,
+              "name": "oxoxo 23410\nWorryChefs D3005",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14541,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 24200,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "xooox",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134701,
+              "unitName": "Ho-oh",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130201,
+              "unitName": "Fubuki",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "Aira",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104701,
+              "unitName": "Jun",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 28406\nヴァッシュ ニクニク",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 1,
+              "name": "xooox 24280\nWorryChefs D3004",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14542,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 29300,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134701,
+              "unitName": "Ho-oh",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130201,
+              "unitName": "Fubuki",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "Aira",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131101,
+              "unitName": "Nea (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 29393\nヴァッシュ ニクニク",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14604,
+          "stage": 6,
+          "type": 1,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": null,
+          "halfAutoDamage": 5100,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "21s5128/27s6673 TP5.5",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113401,
+              "unitName": "Hatsune (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137101,
+              "unitName": "Ninon (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113301,
+              "unitName": "Nanaka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 111701,
+              "unitName": "Illya (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "21s5128\n油管 ネブソク\nTP5.5",
+              "link": "https://www.youtube.com/watch?v=ijY7cyzsGZs",
+              "remarks": "圣伊  ★5  R38 全部 专用370 专用2★5\n水七  ★5  R38 全部 专用370 专用2★5\n水扇 ★5 R38 全部\n水星  ★5  R38 全部 专用370 专用2★5\n水电 ★5 R38 全部 专用370 专用2★5\n\n◆职阶强化\n增幅者  初动TPLv5★5\n\n◆TL\n1:30 开始(〇✕〇〇〇)\n1:22 伊莉亚\n1:21 充电宝\n    →伊莉亚\n1:20 77\n1:18 扇子\n    →伊莉亚\n    →77 (〇〇〇〇〇)\n    →星法\n1:14 扇子\n1:13 充电宝\n1:12 伊莉亚",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 1,
+              "name": "27s6673\n油管 芽須夏希\nTP5.5",
+              "link": "https://www.youtube.com/watch?v=G31kWr9vess",
+              "remarks": "1:30　圣伊・水电SET　自动ON\n\n1:22　圣伊\n1:21　水电　星法SET\n　　⇒水星法　解除\n　　⇒圣伊\n1:18　水扇子(自动)\n　　⇒水77(自动)　自动OFF\n1:12　圣伊\n1:11　水电　自动ON\n　　⇒水77(自动)\n　　⇒水扇子\n1:07　水星法(自动)\n1:04　圣伊",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14619,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 20000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oxooo",
+          "charas": [
+            {
+              "prefabId": 135801,
+              "unitName": "Yukino",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131701,
+              "unitName": "Ameth (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132501,
+              "unitName": "Sono",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137101,
+              "unitName": "Ninon (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 127901,
+              "unitName": "Pecorine (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oxooo 20000\n油管 taki taki",
+              "link": "https://www.youtube.com/watch?v=LtQTYi0nYME",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14640,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 24600,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oxooo",
+          "charas": [
+            {
+              "prefabId": 135801,
+              "unitName": "Yukino",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131701,
+              "unitName": "Ameth (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137101,
+              "unitName": "Ninon (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113301,
+              "unitName": "Nanaka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117101,
+              "unitName": "Shizuru (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oxooo 24653\n油管 ぽちょむきん",
+              "link": "https://www.youtube.com/watch?v=X7CoOAFCznw",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14667,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40,
+            20,
+            50,
+            10
+          ],
+          "damage": 45200,
+          "autoDamage": 30100,
+          "halfAutoDamage": 43300,
+          "easyManualDamage": 44000,
+          "remarks": "",
+          "exRemarks": "xoxxo TP5.0+ 死艾拉需降涅妃星级",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130201,
+              "unitName": "Fubuki",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "Aira",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131101,
+              "unitName": "Nea (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 4,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "37090/43360\nWorryChefs D301\nTP5.5",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "1:30\tXOXXO 自动 ON\n1:07\t艾拉 -> XOOOO\n45\t蜘蛛女 -> OOOXO\n25\t蜘蛛女 -> XOOOO\n15\t艾拉 (2次) -> XOOXO\n1\t蜘蛛女 -> OOOOO\n\n58艾拉死需降涅妃盾量\nR39-2+5星/ 39-3+4星 / 38-6+3星\n低职阶可R39-3+5星",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 1,
+              "name": "35610/41550\nWorryChefs D302\nTP5.0~5.4",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "1:30\tXOXXO 自动 ON\n1:12\t雌小鬼 -> 自动 OFF\n1:07\t水小黄 -> XOOOO\n47\t水小黄 -> 自动 ON\n45\t蜘蛛女 -> OOOXO\n25\t蜘蛛女 -> XOOOO\n15\t艾拉 (2次) -> XOOXO\n1\t蜘蛛女 -> OOOOO",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 2,
+              "name": "30399\n情報会 アワりん\n低骑士R330 TP5.2",
+              "link": "",
+              "remarks": "XOXXO 自动ON\n1:07 蜘蛛女 XOOOO\n1:07 水小黄  XXOOO\n0:47 水小黄 OXOOO\n0:31 艾拉  OXOXO",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 3,
+              "name": "xoxxo 30120\nWorryChefs D3001",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 6,
+              "name": "35500\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=p2U--8R14sU",
+              "remarks": "xoxxo 自动on\n107 艾拉 全set",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14680,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 26000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "xxoox",
+          "charas": [
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134701,
+              "unitName": "Ho-oh",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130201,
+              "unitName": "Fubuki",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "Aira",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113601,
+              "unitName": "Jun (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "xxoox 26000\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=TB_-LlLlsqI",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14681,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 23100,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "xoooo",
+          "charas": [
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 116701,
+              "unitName": "Aoi (Work)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134701,
+              "unitName": "Ho-oh",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "Aira",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131101,
+              "unitName": "Nea (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "xoooo 23100\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=TB_-LlLlsqI",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14730,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": 26400,
+          "halfAutoDamage": 25300,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 116701,
+              "unitName": "Aoi (Work)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "Aira",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "25300\n油管 クローバー【Clover】",
+              "link": "https://www.youtube.com/watch?v=-4CTPJBwWkk",
+              "remarks": "oxooo 自动on\n001 set涅妃",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14731,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 24100,
+          "halfAutoDamage": 25300,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oxooo",
+          "charas": [
+            {
+              "prefabId": 135801,
+              "unitName": "Yukino",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131701,
+              "unitName": "Ameth (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137101,
+              "unitName": "Ninon (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113301,
+              "unitName": "Nanaka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 127001,
+              "unitName": "Kuuka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oxooo 24100\n油管 クローバー【Clover】",
+              "link": "https://www.youtube.com/watch?v=-4CTPJBwWkk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "prefabId": 303900,
+      "unitName": "サイクロプス",
+      "tasks": [
+        {
+          "id": 14533,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 24400,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oxooo",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134701,
+              "unitName": "Ho-oh",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 127501,
+              "unitName": "Saren (Salasaria)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107101,
+              "unitName": "Christina",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oxooo 24438\n情報会 dRei",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14534,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40,
+            50,
+            20,
+            10
+          ],
+          "damage": 30000,
+          "autoDamage": 21900,
+          "halfAutoDamage": 26300,
+          "easyManualDamage": 30900,
+          "remarks": "",
+          "exRemarks": "ooxoo TP4.0+",
+          "charas": [
+            {
+              "prefabId": 131001,
+              "unitName": "Maho (Dream Park)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137401,
+              "unitName": "Kasumi (Sister)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113801,
+              "unitName": "Yori (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113701,
+              "unitName": "Akari (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "26381\n情報会 RYUKI",
+              "link": "",
+              "remarks": "银莲以外SET自动\n1:01 银莲UB后全SET",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 3,
+              "name": "ooxoo 24607\n油管 ぽちょむきん",
+              "link": "https://www.youtube.com/watch?v=X7CoOAFCznw",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 5,
+              "name": "27296\n情報会 スクナ",
+              "link": "",
+              "remarks": "银莲以外SET　自动ON\n1:01 银莲　银莲SET\n0:47 狐狸　狐狸解除\n0:32 驴　　狐狸SET后解除\n0:16 狐狸　狐狸SET",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 10,
+              "name": "ooxoo 21930\nWorryChefs D4002",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14535,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 23000,
+          "halfAutoDamage": 27000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oxooo",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134701,
+              "unitName": "Ho-oh",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107101,
+              "unitName": "Christina",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 134901,
+              "unitName": "Kanon",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 1,
+              "name": "oxxoo 21000\n油管 taki taki",
+              "link": "https://www.youtube.com/watch?v=sy28cv_VEm0",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 2,
+              "name": "oxooo 23404\n油管 ぽちょむきん",
+              "link": "https://www.youtube.com/watch?v=X7CoOAFCznw",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14543,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 24700,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oxoxo",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134701,
+              "unitName": "Ho-oh",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 128701,
+              "unitName": "Hiyori (Astral)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134901,
+              "unitName": "Kanon",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oxoxo 24788\n情報会 あかねこ",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14544,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 21000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oxoxo",
+          "charas": [
+            {
+              "prefabId": 133501,
+              "unitName": "Saren (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131001,
+              "unitName": "Maho (Dream Park)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137401,
+              "unitName": "Kasumi (Sister)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113801,
+              "unitName": "Yori (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oooxo 23603\n情報会 Bluvel",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 1,
+              "name": "oxoxo 21040\nWorryChefs D4004",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14545,
+          "stage": 6,
+          "type": 1,
+          "canAuto": [
+            10,
+            40
+          ],
+          "damage": 11200,
+          "autoDamage": null,
+          "halfAutoDamage": 11400,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "35s11483 TP5.5",
+          "charas": [
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134601,
+              "unitName": "Aoi (Pilot)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132101,
+              "unitName": "Rem (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135101,
+              "unitName": "Sheffy (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 1,
+              "name": "35s11483\n油管 ネブソク\nTP5.5",
+              "link": "https://www.youtube.com/watch?v=nYIpLP6UkAo",
+              "remarks": "水菲 ★5 R38 全部\n水蕾姆 ★5 R38 全部 专用370\n狱三家  ★5  R38 全部 专用370\n白菜 ★5 R38 全部\n水莲  ★5 R38 全部\n\n◆职阶强化\n增幅者  初动TPLv5★5\n\n◆TL\n1:30 开始(〇〇✕〇✕)  自动ON\n1:21 香菜 (〇〇〇〇✕)\n    →狱三家\n    →银莲\n1:17 蕾姆\n    →蕾姆\n1:14 雪菲\n1:12 狱三家\n1:11 香菜\n1:09 银莲\n1:08 蕾姆\n1:04 狱三家\n1:01 香菜\n1:00 雪菲\n    →蕾姆\n0:59 银莲\n    →狱三家",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14559,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40,
+            20
+          ],
+          "damage": null,
+          "autoDamage": 24400,
+          "halfAutoDamage": 27700,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "xxxox TP4.3+",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134701,
+              "unitName": "Ho-oh",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 136201,
+              "unitName": "Naana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134901,
+              "unitName": "Kanon",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "27718\n情報会 rasu\nTP5.5",
+              "link": "",
+              "remarks": "1:30　✕✕○○✕　自动ON\n1:13　蜘蛛女　✕✕○○○　自动OFF\n　　　华音(1次)✕✕○○✕\n1:10　小凤　○✕○○○　自动ON\n0:42　小凤　○○○○○　自动OFF\n0:39　华音　　○○○○✕\n0:30　蜘蛛女　○○○○○\n0:08　华音(2次)　○○○○✕\n0:02　蜘蛛女　○○○○○",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 1,
+              "name": "24840/27760\nWorryChefs D407\nTP4.3+",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "1:30\tXXXOX 自动 ON\n1:13\t蜘蛛女 -> OOXOX\n1:01\t蜘蛛女 -> XXXOO\n0:45\t华音 -> XXXOX\n0:36\t华音 -> XXXOO (随便哪次)\n0:20\t华音 -> OXXOX (随便哪次)",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 2,
+              "name": "oxooo 22700\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=TB_-LlLlsqI",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 3,
+              "name": "xxxox 24420\nWorryChefs D4001",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14560,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40,
+            50,
+            10
+          ],
+          "damage": 36000,
+          "autoDamage": null,
+          "halfAutoDamage": 31900,
+          "easyManualDamage": 33500,
+          "remarks": "",
+          "exRemarks": "TP5.0+",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 128701,
+              "unitName": "Hiyori (Astral)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 136201,
+              "unitName": "Naana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134901,
+              "unitName": "Kanon",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "30391\n情報会 ぬ\nTP5.3+",
+              "link": "",
+              "remarks": "OOXXO 自动ON\n1:13 华音 XXXXX\n1:02 涅妃 OXXXO\n0:54 纳娜 OXXOX\n0:45 猫拳 XXOOO\n0:29 涅妃 OOOOO\n0:10 华音(2次) OOOOX 自动OFF\n0:02 蜘蛛女 OOOOO",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 11,
+              "name": "31903\n情報会 ぬ\nTP5.2+",
+              "link": "",
+              "remarks": "5-2\nXXXXO 自动ON\n0:59 涅妃 OXXXO\n0:52 猫拳 OXOOO\n0:45 蜘蛛女 OOOOO\n0:34 纳娜 OXOXO\n0:33 涅妃 OOOXO\n0:20 涅妃 OXOXO\n\n5-3+\nXXXXO 自动ON\n1:08 纳娜 自动OFF\n1:03 华音 自动ON\n0:59 涅妃 OXXXO\n0:52 猫拳 OXOOO\n0:45 蜘蛛女 OOOOO\n0:34 纳娜 OXOXO\n0:33 涅妃 OOOXO\n0:20 涅妃 OXOXO",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 16,
+              "name": "26300\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=p2U--8R14sU",
+              "remarks": "xxxxo 自动on\n059 涅妃 oxxxo",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14618,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 20800,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 106801,
+              "unitName": "Labyrista",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134801,
+              "unitName": "Tsumugi (Geo Gehenna)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 114601,
+              "unitName": "Yukari (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135101,
+              "unitName": "Sheffy (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 20800\n情報会 クローン",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14644,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40,
+            20
+          ],
+          "damage": null,
+          "autoDamage": 19700,
+          "halfAutoDamage": 24500,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "ooxox TP3+",
+          "charas": [
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113801,
+              "unitName": "Yori (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134601,
+              "unitName": "Aoi (Pilot)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132101,
+              "unitName": "Rem (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135101,
+              "unitName": "Sheffy (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "23762\n情報会 まなみ",
+              "link": "",
+              "remarks": "oooox ON\n1:14 雪菲 ooooo OFF\n0:15 BOSS oooxo\n0:03 香菜 ooooo",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 1,
+              "name": "23000\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=TB_-LlLlsqI",
+              "remarks": "oooox  自动on\n114 水菲set",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 2,
+              "name": "ooxox 19700\nWorryChefs D4006",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 3,
+              "name": "21002/24501\nWorryChefs D412\nTP3+",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "1:30\tXXOOX 自动 ON\n1:18\t天姐 > OOXOX\n1:10\t白菜 > OOOOO\n58\t水莲 > XOXOO\n42\t天姐 > OXXOX\n29\t白菜 > XOOOO\n23\t水莲 > OOOXO",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14668,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            50,
+            40,
+            20
+          ],
+          "damage": null,
+          "autoDamage": 21500,
+          "halfAutoDamage": 26500,
+          "easyManualDamage": 26500,
+          "remarks": "",
+          "exRemarks": "xxooo TP4.0+",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134701,
+              "unitName": "Ho-oh",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107101,
+              "unitName": "Christina",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 136201,
+              "unitName": "Naana",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 2,
+              "name": "26069\n情報会 湯秋\nTP5.2",
+              "link": "",
+              "remarks": "1:30 －－〇〇〇　自动ON\n0:32 克　－－〇－〇\n0:27 涅妃　　－－〇〇〇\n0:19 克　－－〇－〇\n0:13 蜘蛛女－－〇〇〇\n0:09 克　〇－－－－　自动OFF\n0:02 蜘蛛女〇〇〇－－\n0:02 涅妃　　〇〇〇〇〇",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 3,
+              "name": "xxooo 21570\nWorryChefs D4003",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14670,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": null,
+          "halfAutoDamage": 24500,
+          "easyManualDamage": 24500,
+          "remarks": "",
+          "exRemarks": "TP3+",
+          "charas": [
+            {
+              "prefabId": 123001,
+              "unitName": "Ameth",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137401,
+              "unitName": "Kasumi (Sister)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113801,
+              "unitName": "Yori (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113701,
+              "unitName": "Akari (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "20808/24500\nWorryChefs D406\n不押 TP3+",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "1:30\tOOOXO 自动 ON\n1:18\t天姐 > SET 天姐\n1:06\t水莲 > OFF 水莲\n0:47\t天姐 > OFF 天姐\n0:33\t天姐 > SET 天姐 水莲\n0:19\t爱梅斯 > OFF 爱梅斯\n0:01\t天姐 最后 UB, +6.5m after",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14671,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40,
+            20
+          ],
+          "damage": null,
+          "autoDamage": 20500,
+          "halfAutoDamage": 24500,
+          "easyManualDamage": 24500,
+          "remarks": "",
+          "exRemarks": "oxxox TP4.0+",
+          "charas": [
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134701,
+              "unitName": "Ho-oh",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130201,
+              "unitName": "Fubuki",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107101,
+              "unitName": "Christina",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 136201,
+              "unitName": "Naana",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "21610/24000\nWorryChefs D408\n不押 TP4.0+",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "1:30\tOXXOX 自动 ON\n1:13\t涅妃 > OFF 涅妃\n0:59\t涅妃 > OOXOO\n0:41\t涅妃 > XXOOX\n0:26\t涅妃 > XOOOO",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 1,
+              "name": "oxxox 20500\nWorryChefs D4005",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14727,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": null,
+          "halfAutoDamage": 27100,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "TP5.0~5.3",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 128701,
+              "unitName": "Hiyori (Astral)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "Aira",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135101,
+              "unitName": "Sheffy (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "24282/27181\nWorryChefs D411\nTP5.0~5.3",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "1:30\tXXXXO 自动 ON\n1:12\t2次艾拉 > 自动 OFF\n1:09\t水菲 > XXOXX 自动 ON\n57\t任意艾拉 > OXOOX\n47\t星猫 > OOXOX 自动 OFF\n33\t涅妃 > SET 水菲\n33\t水菲 > SET 星猫\n15\t涅妃 > OFF 涅妃 自动ON",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14732,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 23100,
+          "halfAutoDamage": 25300,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134701,
+              "unitName": "Ho-oh",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180901,
+              "unitName": "Akino & Saren",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107101,
+              "unitName": "Christina",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 23100\n油管 クローバー【Clover】",
+              "link": "https://www.youtube.com/watch?v=-4CTPJBwWkk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14738,
+          "stage": 6,
+          "type": 1,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": null,
+          "halfAutoDamage": 5300,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "22s5378 TP5.5",
+          "charas": [
+            {
+              "prefabId": 134601,
+              "unitName": "Aoi (Pilot)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134801,
+              "unitName": "Tsumugi (Geo Gehenna)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135101,
+              "unitName": "Sheffy (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "22s5378\n油管 ネブソク\nTP5.5",
+              "link": "https://www.youtube.com/watch?v=V7BzIPh30K8",
+              "remarks": "水菲 ★5 R38 全部\n白望  ★5  R38 全部 专用370\n狱三家  ★5  R38 全部 专用370\n光裁 ★5 R38 全部\n白菜 ★5 R38 全部\n\n◆职阶强化\n增幅者  初动TPLv5★5\n\n◆TL\n1:30 开始(〇✕✕〇〇)\n1:22 偶像\n    →香菜 (〇✕〇〇〇)\n    →狱三家\n1:19 雪菲 (〇〇〇〇〇)\n    →裁缝\n1:16 狱三家\n1:11 香菜\n    →狱三家\n1:09 偶像\n    →裁缝",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14742,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 19000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oxxoo",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 109101,
+              "unitName": "Shizuru (Valentine)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107101,
+              "unitName": "Christina",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 136201,
+              "unitName": "Naana",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oxxoo 19067\n情報会 あいおわ",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14743,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 16700,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 101401,
+              "unitName": "Kasumi",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 133501,
+              "unitName": "Saren (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113801,
+              "unitName": "Yori (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113701,
+              "unitName": "Akari (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 16775\n情報会 ときのん",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "prefabId": 301801,
+      "unitName": "サジタリウス",
+      "tasks": [
+        {
+          "id": 14494,
+          "stage": 6,
+          "type": 1,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 3390,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 21s3390/22s3930 TP4.4",
+          "charas": [
+            {
+              "prefabId": 111401,
+              "unitName": "Luna",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133601,
+              "unitName": "Medusa",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 136101,
+              "unitName": "Sakura",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "Grace",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 21s3390/22s3930\n油管 sagoosoiya\nTP4.4",
+              "link": "https://www.youtube.com/watch?v=jFUD72cAiAY",
+              "remarks": "全员R38\n专用装备:偶像300 / 露娜300\n\n属性等级:全960\n属性技能:6页目 完了\n大师技能:76\n职阶强化:初动TPLv4★4、他全Lv5★3\n\n1:30 ooooo 自动ON",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14536,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 23600,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "ooxoo",
+          "charas": [
+            {
+              "prefabId": 135001,
+              "unitName": "Eris (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134301,
+              "unitName": "Ranpha (Ceremonial)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130801,
+              "unitName": "Suzume (Spring)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "ooxoo 23640\n情報会 山田岩",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14537,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20,
+            40,
+            50,
+            10
+          ],
+          "damage": 38400,
+          "autoDamage": 26600,
+          "halfAutoDamage": 34500,
+          "easyManualDamage": 35600,
+          "remarks": "",
+          "exRemarks": "全set TP5.0+",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "Eris",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "Neneka (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131801,
+              "unitName": "Homare (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 122301,
+              "unitName": "Vampy",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "xoooo 29296\n情報会 Ray0108",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 1,
+              "name": "31341\n情報会 まなみ",
+              "link": "",
+              "remarks": "xoxoo OFF\n1:06 紫罗兰 xoxoo ON\n1:05 龙妈 xoooo\n0:51 龙妈 oooox\n0:40 紫罗兰 ooooo",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 2,
+              "name": "32600\n油管 さんだ\nTP5.2",
+              "link": "https://www.youtube.com/watch?v=eGKyVv0ogw4",
+              "remarks": "属性等级:暗Lv991\n属性技能强化:6页目全\n大师技能:103个(物理魔攻+2.5%)\n职阶强化:【增幅者】初动TPLv5☆2\n\nLv361\n紫罗兰　☆5 RANK39全部　　　　　　　 EX金5\n斑比　　☆6 RANK39全部　专用1Lv370    EX金5\n水龙妈　☆5 RANK39全部　专用1Lv370    EX金5\nα花 　　☆5 RANK39全部　　　　　　　 EX金5\n厄里斯　☆5 RANK39全部　　　　　　　 EX金5\n\nー操作ー\n开始UBSET:紫罗兰、斑比、似似花、厄里斯\n自动OFF\n1:06　　紫罗兰　自动ON\n1:03　　厄里斯　水龙妈SET、紫罗兰、厄里斯OFF、自动OFF\n0:52　　斑比　　紫罗兰SET\n0:51　　水龙妈　厄里斯SET、自动ON\n0:31　　似似花　似似花OFF\n0:17　　似似花　似似花SET、厄里斯OFF\n0:12　　斑比　　斑比OFF\n0:05　　似似花　厄里斯SET\n\n【お団子ver.】\n1:30　　　　　　〇〇ー〇〇　OFF\n1:06　　紫罗兰　〇〇ー〇〇　ON　\n1:03　　厄里斯　ー〇〇〇ー　OFF\n0:52　　斑比　　ー〇〇〇〇\n0:51　　水龙妈　〇〇〇〇〇　ON\n0:31　　似似花　〇ー〇〇〇\n0:17　　似似花　ー〇〇〇〇\n0:12　　斑比　　ー〇〇ー〇\n0:05　　似似花　〇〇〇ー〇",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 3,
+              "name": "34128\n情報会 湯秋\nTP5.2",
+              "link": "",
+              "remarks": "〇〇－〇〇　自动OFF\n(1:13 似似花)\n1:06 紫罗兰　〇〇－〇〇　自动ON\n0:57 BOSS　　〇〇〇〇〇\n0:54 紫罗兰　－〇〇〇〇\n0:50 厄里斯　〇〇〇〇〇\n0:30 似似花　〇－〇〇〇\n0:17 紫罗兰　〇〇〇〇〇",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 6,
+              "name": "34269\n情報会 工場長\nTP5.5",
+              "link": "",
+              "remarks": "自动: OFF\nSET: 〇〇－〇〇\n(1:15 似似花)\n1:06 紫罗兰　〇〇－〇〇 / 自动 ON\n0:57 BOSS　　－〇〇〇〇\n0:50 厄里斯　〇〇〇〇〇",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 7,
+              "name": "34500\n情報会 れおんまる\nTP5.2",
+              "link": "",
+              "remarks": "【〇〇－〇〇】　自动OFF\n\n1:06　紫罗兰　自动ON\n1:03　厄里斯　【－〇〇〇－】　自动OFF\n0:52　斑比　　【－〇〇〇〇】\n0:51　龙妈　　【〇〇〇〇－】　自动ON\n0:39　紫罗兰　【〇〇〇〇〇】　自动OFF\n0:17　紫罗兰　【－〇〇〇－】\n0:08　BOSS　　【〇〇〇〇－】\n0:03　斑比　　【〇〇〇〇〇】",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 10,
+              "name": "全set 26610\nWorryChefs D5002",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14538,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 23800,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "xoooo",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "Eris",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "Neneka (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118201,
+              "unitName": "Misora",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 122301,
+              "unitName": "Vampy",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "xoooo 26080\n情報会 eclipse",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 1,
+              "name": "xoooo 23800\nWorryChefs D5005",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14602,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40,
+            20
+          ],
+          "damage": null,
+          "autoDamage": 22400,
+          "halfAutoDamage": 27500,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 103801,
+              "unitName": "Shiori",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 110701,
+              "unitName": "Aoi (Student)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129601,
+              "unitName": "Anemone",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "25166\n情報会 湯秋",
+              "link": "",
+              "remarks": "〇－－〇〇　自动ON\n1:18 栞  〇〇〇〇〇\n0:08 栞  〇－〇〇〇\n0:02 若菜  〇〇〇〇〇",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 1,
+              "name": "全set 22463\n油管 ぽちょむきん",
+              "link": "https://www.youtube.com/watch?v=X7CoOAFCznw",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 2,
+              "name": "27113\n情報会 湯秋",
+              "link": "",
+              "remarks": "1:30 〇－－〇－ 自动ON\n1:12 若菜　〇〇〇〇〇\n0:08 栞　〇－〇〇－",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 3,
+              "name": "28435\n情報会 miz",
+              "link": "",
+              "remarks": "◯－－◯◯、自动ON开始\n\n1:18　栞　　◯◯◯◯◯\n0:34　菲欧　－◯◯◯◯\n0:22　生菜　－◯－◯◯\n0:11　生菜　◯－◯◯◯\n0:01　若菜　◯◯◯◯◯",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 4,
+              "name": "23390/27560\nWorryChefs D504",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "1:30\tOXXOX 自动 ON\n1:12\t若菜 -> OOOOO\n0:40\t银莲 -> OOOXO\n0:29\t若菜 -> OOOOO\n0:19\t若菜 -> XOOOX\n0:15\t栞 -> XXOOX\n0:07\t栞 -> XOOOX",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14601,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20,
+            40,
+            10,
+            50
+          ],
+          "damage": 36000,
+          "autoDamage": 26700,
+          "halfAutoDamage": 35500,
+          "easyManualDamage": 35000,
+          "remarks": "",
+          "exRemarks": "xxooo TP5.0+",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "Eris",
+              "currentRarity": 5,
+              "rank": 38
+            },
+            {
+              "prefabId": 118101,
+              "unitName": "Ranpha",
+              "currentRarity": 5,
+              "rank": 38
+            },
+            {
+              "prefabId": 118201,
+              "unitName": "Misora",
+              "currentRarity": 5,
+              "rank": 38
+            },
+            {
+              "prefabId": 106701,
+              "unitName": "Homare",
+              "currentRarity": 5,
+              "rank": 38
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 38
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 26803\n情報会 助悪朗(仮)",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 1,
+              "name": "30802\n情報会 まなみ",
+              "link": "",
+              "remarks": "ooooo OFF\n1:07 兰法 兰法解除\n0:52 龙 兰法SET\n0:27 美空 美空解除\n0:14 龙妈 美空SET",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 4,
+              "name": "29560/35560\nWorryChefs D501\nTP5.0+",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "1:30\tOOOXO 自动 ON\n1:06\t紫罗兰 -> OOXXX\n0:55\t龙妈 -> XOOOX\n0:48\t紫罗兰 -> XOXOO\n0:44\t美空-> XOOOO\n0:29\t厄里斯 -> OOOOO\n0:20\t紫罗兰 -> OOOOX",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 5,
+              "name": "xxooo 26780\nWorryChefs D5001",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14608,
+          "stage": 6,
+          "type": 1,
+          "canAuto": [
+            40,
+            10
+          ],
+          "damage": 5000,
+          "autoDamage": null,
+          "halfAutoDamage": 4500,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "26s5035/32s5570 TP5.0",
+          "charas": [
+            {
+              "prefabId": 133601,
+              "unitName": "Medusa",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 136101,
+              "unitName": "Sakura",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 125601,
+              "unitName": "Vikala",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "Grace",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "27s4580/32s5570\n油管 sagoosoiya\nTP5.0",
+              "link": "https://www.youtube.com/watch?v=JIK8TdkvYCw",
+              "remarks": "全员R38\n专用装备:碧卡拉300 / 偶像300\n\n属性等级:全960\n属性技能:6页目 完了\n大师技能:76\n职阶强化:初动TPLv5★0、他全Lv5★3\n\n1:30 oooxo 自动ON\n1:18 碧卡拉 ooooo",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14609,
+          "stage": 6,
+          "type": 1,
+          "canAuto": [
+            10,
+            40
+          ],
+          "damage": 14000,
+          "autoDamage": null,
+          "halfAutoDamage": 13300,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "47s14000 TP5.4",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "Eris",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133601,
+              "unitName": "Medusa",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 136101,
+              "unitName": "Sakura",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "Grace",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130001,
+              "unitName": "Yamato",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 1,
+              "name": "47s13300\n油管 芽須夏希\nTP5.4",
+              "link": "https://www.youtube.com/watch?v=2kIUc5RVmME",
+              "remarks": "■目押0版　13300万程　打点-700\n\n1:30　格蕾斯以外SET　自动ON\n\n1:15　格蕾斯(自动)　SET\n1:13　格蕾斯\n1:12　美杜莎\n1:10　大和　解除　自动OFF\n1:07　樱\n　　⇒厄里斯\n1:02　美杜莎\n0:58　格蕾斯　大和SET\n　　⇒大和　解除\n\n0:57===BOSSUB===\n\n0:56　厄里斯\n0:52　美杜莎　解除\n0:44　格蕾斯　全SET\n　　⇒大和\n　　⇒美杜莎",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14630,
+          "stage": 6,
+          "type": 1,
+          "canAuto": [
+            20,
+            10
+          ],
+          "damage": 7500,
+          "autoDamage": 7900,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oooox 33s7934手动30s7530/34s8410",
+          "charas": [
+            {
+              "prefabId": 123101,
+              "unitName": "Maho (Explorer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135001,
+              "unitName": "Eris (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134301,
+              "unitName": "Ranpha (Ceremonial)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134401,
+              "unitName": "Chika (Ceremonial)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oooox 33s7934\n油管 ネブソク",
+              "link": "https://www.youtube.com/watch?v=qHY_Dx0e0_I",
+              "remarks": "菲欧  ★5  R39 全部\n礼千 ★5 R38 全部\n礼兰法 ★5 R38 全部\n水厄  ★5  R38 全部\n野狐 ★5 R38 全部 专用370\n\n◆职阶强化\n增幅者  初动TPLv5★5\n\n◆TL\n1:30 开始(〇〇〇〇✕)\n1:15 狐狸\n   →千歌\n1:13 兰法\n1:08 千歌\n   →厄里斯\n1:07 狐狸\n   →兰法\n1:01 千歌\n   →兰法\n0:59 狐狸\n0:58 厄里斯",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14672,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40,
+            20
+          ],
+          "damage": null,
+          "autoDamage": 23800,
+          "halfAutoDamage": 27400,
+          "easyManualDamage": 24500,
+          "remarks": "",
+          "exRemarks": "oooox",
+          "charas": [
+            {
+              "prefabId": 135001,
+              "unitName": "Eris (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134301,
+              "unitName": "Ranpha (Ceremonial)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134401,
+              "unitName": "Chika (Ceremonial)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "24430/27410\nWorryChefs D503",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "1:30\tOOXOO 自动 ON\n1:10\t礼兰法 -> OXOOO\n1:01\t水厄 -> XOOXO\n0:43\t菲欧 -> XOOOX\n0:32\t若菜 -> OXXXO\n0:27\t礼兰法--> OOOXO\n0:18\t水厄 -> XOOOO\n0:14\t菲欧 -> XOOXO",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 1,
+              "name": "oooxo 23700\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=TB_-LlLlsqI",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 2,
+              "name": "oooox 23870\nWorryChefs D5004",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14682,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20,
+            40
+          ],
+          "damage": null,
+          "autoDamage": 24800,
+          "halfAutoDamage": 30200,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set TP5.2+",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "Eris",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "Neneka (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131801,
+              "unitName": "Homare (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 115001,
+              "unitName": "Neneka (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oxooo 25400\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=TB_-LlLlsqI",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 1,
+              "name": "全set 24860\nWorryChefs D5003",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 2,
+              "name": "30226\n情報会 ちょこ\nTP5.2+",
+              "link": "",
+              "remarks": "全员SET OOOOO\n1:03 厄里斯　XOOOX\n0:41 春花XOOXO\n0:30 春花 XOOXX\n0:20 春花 XOOOO",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14683,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 20600,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 102501,
+              "unitName": "Suzume",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 103801,
+              "unitName": "Shiori",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 129601,
+              "unitName": "Anemone",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 20600\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=TB_-LlLlsqI",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14703,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": null,
+          "halfAutoDamage": 32000,
+          "easyManualDamage": 32000,
+          "remarks": "",
+          "exRemarks": "TP5.0+",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "Eris",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "Neneka (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131801,
+              "unitName": "Homare (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132501,
+              "unitName": "Sono",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "28220/32070\nWorryChefs D507\nTP5.5",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "1:30\tOXOOO 自动 ON\n1:14\tα花 -> OOOOO\n1:03\t厄里斯 -> XOOOO\n0:42\t苑 -> XOOXO\n0:28\t水龙妈 -> OOXOO\n0:17\t水龙妈 -> OOOOX\n0:12\t紫罗兰 -> OOOOO",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 1,
+              "name": "28150/32260\nWorryChefs D507\nTP5.0~5.4",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "1:30\tOOOOO 自动 ON\n1:06\t紫罗兰 -> OOXOX\n1:01\t水龙妈 -> OOOOX\n0:49\tα花 -> OXOXO\n0:41\t苑 -> OOOOO\n0:28\t水龙妈 -> XXXOO\n0:23\t厄里斯 -> OXOOO\n0:16\t厄里斯 -> OOOOX\n0:06\tα花 -> OXOOX",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14733,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 27700,
+          "halfAutoDamage": 25300,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "xoooo",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "Eris",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118101,
+              "unitName": "Ranpha",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "Neneka (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106701,
+              "unitName": "Homare",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "xoooo 27700\n油管 クローバー【Clover】",
+              "link": "https://www.youtube.com/watch?v=-4CTPJBwWkk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14734,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 22600,
+          "halfAutoDamage": 25300,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set",
+          "charas": [
+            {
+              "prefabId": 125101,
+              "unitName": "Tamaki (Cafe)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 102501,
+              "unitName": "Suzume",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 129601,
+              "unitName": "Anemone",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 22600\n油管 クローバー【Clover】",
+              "link": "https://www.youtube.com/watch?v=-4CTPJBwWkk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14735,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 23100,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oooxo",
+          "charas": [
+            {
+              "prefabId": 135001,
+              "unitName": "Eris (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134301,
+              "unitName": "Ranpha (Ceremonial)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134401,
+              "unitName": "Chika (Ceremonial)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124101,
+              "unitName": "Yori (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oooxo 23100\n油管 Eruru",
+              "link": "https://www.youtube.com/watch?v=p2U--8R14sU",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14739,
+          "stage": 6,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": null,
+          "halfAutoDamage": 22300,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "TP5.2",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "Eris",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "Neneka (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131801,
+              "unitName": "Homare (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131001,
+              "unitName": "Maho (Dream Park)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "22361\n情報会 アワりん\nTP5.2 低骑士",
+              "link": "",
+              "remarks": "骑士Rank330\n(属性等级760 属性技能4页6合流点)\n\n1:30  OOOOO 自动ON\n1:07 厄里斯 XOOOO\n0:56 似似花 XXOOO\n0:48 梦狐 XXOXO\n0:30 似似花  XOOXO",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "characterData": {
+    "names": {
+      "100301": [
+        "레이"
+      ],
+      "101401": [
+        "카스미"
+      ],
+      "102501": [
+        "스즈메"
+      ],
+      "103801": [
+        "시오리"
+      ],
+      "104301": [
+        "마코토"
+      ],
+      "104701": [
+        "쥰"
+      ],
+      "105601": [
+        "루카"
+      ],
+      "106701": [
+        "호마레"
+      ],
+      "106801": [
+        "라비",
+        "라비리스타"
+      ],
+      "107001": [
+        "네네카"
+      ],
+      "107101": [
+        "크리스",
+        "크리스티나"
+      ],
+      "109101": [
+        "발즈루"
+      ],
+      "110301": [
+        "수사렌",
+        "수영복사렌"
+      ],
+      "110701": [
+        "편오이"
+      ],
+      "111401": [
+        "루나"
+      ],
+      "111501": [
+        "성리스"
+      ],
+      "111701": [
+        "성리야"
+      ],
+      "113301": [
+        "수나카"
+      ],
+      "113401": [
+        "수츠네"
+      ],
+      "113601": [
+        "수쥰"
+      ],
+      "113701": [
+        "앤카리"
+      ],
+      "113801": [
+        "엔요리",
+        "앤요리"
+      ],
+      "113901": [
+        "할무기"
+      ],
+      "114601": [
+        "성카리"
+      ],
+      "115001": [
+        "뉴네카"
+      ],
+      "116701": [
+        "작오이"
+      ],
+      "117001": [
+        "수리코"
+      ],
+      "117101": [
+        "수즈루"
+      ],
+      "118101": [
+        "란파"
+      ],
+      "118201": [
+        "미소라"
+      ],
+      "119901": [
+        "성푸딩"
+      ],
+      "122301": [
+        "밤피"
+      ],
+      "122601": [
+        "수유이"
+      ],
+      "123001": [
+        "아메스"
+      ],
+      "123101": [
+        "탐마호"
+      ],
+      "124101": [
+        "클요리"
+      ],
+      "124801": [
+        "리조미"
+      ],
+      "125101": [
+        "카마키"
+      ],
+      "125401": [
+        "레오리"
+      ],
+      "125601": [
+        "비카라"
+      ],
+      "126201": [
+        "의리야"
+      ],
+      "126501": [
+        "라이라엘"
+      ],
+      "127001": [
+        "수우카"
+      ],
+      "127501": [
+        "사사렌"
+      ],
+      "127601": [
+        "사루카"
+      ],
+      "127901": [
+        "성페코"
+      ],
+      "128701": [
+        "아요리"
+      ],
+      "129001": [
+        "에리스"
+      ],
+      "129301": [
+        "윈유니"
+      ],
+      "129401": [
+        "윈로에"
+      ],
+      "129501": [
+        "윈에루"
+      ],
+      "129601": [
+        "아네모네"
+      ],
+      "129701": [
+        "네피",
+        "네피네라"
+      ],
+      "129801": [
+        "커코토"
+      ],
+      "129901": [
+        "커리코"
+      ],
+      "130001": [
+        "야마토"
+      ],
+      "130101": [
+        "와카나"
+      ],
+      "130201": [
+        "후부키"
+      ],
+      "130801": [
+        "봄즈메"
+      ],
+      "131001": [
+        "드마호"
+      ],
+      "131101": [
+        "수네아"
+      ],
+      "131601": [
+        "수리리"
+      ],
+      "131701": [
+        "수메스"
+      ],
+      "131801": [
+        "수마레"
+      ],
+      "132001": [
+        "수키드나"
+      ],
+      "132101": [
+        "수렘"
+      ],
+      "132201": [
+        "알조미"
+      ],
+      "132501": [
+        "소노"
+      ],
+      "132901": [
+        "성이오"
+      ],
+      "133001": [
+        "그레이스"
+      ],
+      "133101": [
+        "바이올렛"
+      ],
+      "133501": [
+        "뉴사렌"
+      ],
+      "133601": [
+        "메두사"
+      ],
+      "133701": [
+        "알라비"
+      ],
+      "133801": [
+        "알네카"
+      ],
+      "133901": [
+        "알리스"
+      ],
+      "134001": [
+        "피오"
+      ],
+      "134301": [
+        "의란파"
+      ],
+      "134401": [
+        "의치카"
+      ],
+      "134601": [
+        "파오이"
+      ],
+      "134701": [
+        "봉황"
+      ],
+      "134801": [
+        "게무기"
+      ],
+      "134901": [
+        "카논"
+      ],
+      "135001": [
+        "수리스"
+      ],
+      "135101": [
+        "수셰피"
+      ],
+      "135201": [
+        "수레시아"
+      ],
+      "135301": [
+        "수리아",
+        "수크리아"
+      ],
+      "135401": [
+        "수네모네"
+      ],
+      "135501": [
+        "아이라"
+      ],
+      "135601": [
+        "시나츠"
+      ],
+      "135701": [
+        "사요리"
+      ],
+      "135801": [
+        "유키노"
+      ],
+      "135901": [
+        "사츠키"
+      ],
+      "136001": [
+        "아라크네"
+      ],
+      "136101": [
+        "사쿠라"
+      ],
+      "136201": [
+        "나나"
+      ],
+      "137101": [
+        "수니논",
+        "수니논4"
+      ],
+      "137401": [
+        "시스미"
+      ],
+      "180501": [
+        "프코로"
+      ],
+      "180601": [
+        "프캬루"
+      ],
+      "180801": [
+        "리리컬"
+      ],
+      "180901": [
+        "사키노"
+      ],
+      "181201": [
+        "프셰피"
+      ]
+    },
+    "positionUnits": [
+      {
+        "unitId": 100301,
+        "japanese": "レイ",
+        "english": "Rei",
+        "position": 250,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 101401,
+        "japanese": "カスミ",
+        "english": "Kasumi",
+        "position": 730,
+        "place": 3,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 102501,
+        "japanese": "スズメ",
+        "english": "Suzume",
+        "position": 720,
+        "place": 3,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 103801,
+        "japanese": "シオリ",
+        "english": "Shiori",
+        "position": 710,
+        "place": 3,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 104301,
+        "japanese": "マコト",
+        "english": "Makoto",
+        "position": 165,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 104701,
+        "japanese": "ジュン",
+        "english": "Jun",
+        "position": 135,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 105601,
+        "japanese": "ルカ",
+        "english": "Ruka",
+        "position": 158,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 106701,
+        "japanese": "ホマレ",
+        "english": "",
+        "position": 727,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 106801,
+        "japanese": "ラビリスタ",
+        "english": "",
+        "position": 560,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 107001,
+        "japanese": "ネネカ",
+        "english": "Neneka",
+        "position": 660,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 107101,
+        "japanese": "クリスティーナ",
+        "english": "Christina",
+        "position": 290,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 109101,
+        "japanese": "シズル（バレンタイン）",
+        "english": "Shizuru (Valentine)",
+        "position": 385,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 110301,
+        "japanese": "サレン（サマー）",
+        "english": "Saren (Summer)",
+        "position": 585,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 110701,
+        "japanese": "アオイ（編入生）",
+        "english": "Aoi (Student)",
+        "position": 680,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 111401,
+        "japanese": "ルナ",
+        "english": "Luna",
+        "position": 765,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 111501,
+        "japanese": "クリスティーナ（クリスマス）",
+        "english": "Christina (Holiday)",
+        "position": 265,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 111701,
+        "japanese": "イリヤ（クリスマス）",
+        "english": "Illya (Holiday)",
+        "position": 255,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 113301,
+        "japanese": "ナナカ（サマー）",
+        "english": "",
+        "position": 468,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 113401,
+        "japanese": "ハツネ（サマー）",
+        "english": "",
+        "position": 567,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 113601,
+        "japanese": "ジュン（サマー）",
+        "english": "",
+        "position": 182,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 113701,
+        "japanese": "アカリ（エンジェル）",
+        "english": "",
+        "position": 530,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 113801,
+        "japanese": "ヨリ（エンジェル）",
+        "english": "",
+        "position": 531,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 113901,
+        "japanese": "ツムギ（ハロウィン）",
+        "english": "",
+        "position": 152,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 114601,
+        "japanese": "ユカリ（クリスマス）",
+        "english": "",
+        "position": 408,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 115001,
+        "japanese": "ネネカ（ニューイヤー）",
+        "english": "",
+        "position": 562,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 116701,
+        "japanese": "アオイ（作業服）",
+        "english": "",
+        "position": 527,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 117001,
+        "japanese": "エリコ（サマー）",
+        "english": "",
+        "position": 407,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 117101,
+        "japanese": "シズル（サマー）",
+        "english": "",
+        "position": 163,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 118101,
+        "japanese": "ランファ",
+        "english": "",
+        "position": 782,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 118201,
+        "japanese": "ミソラ",
+        "english": "",
+        "position": 730,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 119901,
+        "japanese": "ミヤコ（クリスマス）",
+        "english": "",
+        "position": 302,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 122301,
+        "japanese": "ヴァンピィ",
+        "english": "",
+        "position": 564,
+        "place": 2,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 122601,
+        "japanese": "ユイ（サマー）",
+        "english": "",
+        "position": 554,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 123001,
+        "japanese": "アメス",
+        "english": "",
+        "position": 746,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 123101,
+        "japanese": "マホ（エクスプローラー）",
+        "english": "",
+        "position": 793,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 124101,
+        "japanese": "ヨリ（クリスマス）",
+        "english": "",
+        "position": 433,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 124801,
+        "japanese": "ノゾミ（リベレイター）",
+        "english": "",
+        "position": 423,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 125101,
+        "japanese": "タマキ（カフェ）",
+        "english": "",
+        "position": 825,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 125401,
+        "japanese": "シオリ（レンジャー）",
+        "english": "",
+        "position": 710,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 125601,
+        "japanese": "ビカラ",
+        "english": "",
+        "position": 267,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 126201,
+        "japanese": "イリヤ（儀装束）",
+        "english": "",
+        "position": 568,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 126501,
+        "japanese": "ライラエル",
+        "english": "",
+        "position": 740,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 127001,
+        "japanese": "クウカ（サマー）",
+        "english": "",
+        "position": 133,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 127501,
+        "japanese": "サレン（サラサリア）",
+        "english": "",
+        "position": 304,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 127601,
+        "japanese": "ルカ（サラサリア）",
+        "english": "",
+        "position": 157,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 127901,
+        "japanese": "ペコリーヌ（クリスマス）",
+        "english": "",
+        "position": 372,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 128701,
+        "japanese": "ヒヨリ（アストラル）",
+        "english": "",
+        "position": 226,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129001,
+        "japanese": "エリス",
+        "english": "",
+        "position": 800,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129301,
+        "japanese": "ユニ（ウィンター）",
+        "english": "",
+        "position": 708,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129401,
+        "japanese": "クロエ（ウィンター）",
+        "english": "",
+        "position": 188,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129501,
+        "japanese": "チエル（ウィンター）",
+        "english": "",
+        "position": 247,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129601,
+        "japanese": "アネモネ",
+        "english": "",
+        "position": 550,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129701,
+        "japanese": "ネフィ＝ネラ",
+        "english": "",
+        "position": 540,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129801,
+        "japanese": "マコト（コマンダー）",
+        "english": "",
+        "position": 269,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129901,
+        "japanese": "エリコ（コマンダー）",
+        "english": "",
+        "position": 294,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 130001,
+        "japanese": "ヤマト",
+        "english": "",
+        "position": 150,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 130101,
+        "japanese": "ワカナ",
+        "english": "",
+        "position": 535,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 130201,
+        "japanese": "フブキ",
+        "english": "",
+        "position": 371,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 130801,
+        "japanese": "スズメ（スプリング）",
+        "english": "",
+        "position": 558,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 131001,
+        "japanese": "マホ（ドリームパーク）",
+        "english": "",
+        "position": 702,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 131101,
+        "japanese": "ネア（サマー）",
+        "english": "",
+        "position": 165,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 131601,
+        "japanese": "リリ（サマー）",
+        "english": "",
+        "position": 399,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 131701,
+        "japanese": "アメス（サマー）",
+        "english": "",
+        "position": 743,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 131801,
+        "japanese": "ホマレ（サマー）",
+        "english": "",
+        "position": 709,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 132001,
+        "japanese": "エキドナ（サマー）",
+        "english": "",
+        "position": 775,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 132101,
+        "japanese": "レム（サマー）",
+        "english": "",
+        "position": 146,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 132201,
+        "japanese": "ノゾミ（アルケミスト）",
+        "english": "",
+        "position": 721,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 132501,
+        "japanese": "ソノ",
+        "english": "",
+        "position": 636,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 132901,
+        "japanese": "イオ（クリスマス）",
+        "english": "",
+        "position": 748,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133001,
+        "japanese": "グレイス",
+        "english": "",
+        "position": 234,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133101,
+        "japanese": "ヴァイオレット",
+        "english": "",
+        "position": 154,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133501,
+        "japanese": "サレン（ニューイヤー）",
+        "english": "",
+        "position": 718,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133601,
+        "japanese": "メドゥーサ",
+        "english": "",
+        "position": 445,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133701,
+        "japanese": "ラビリスタ（アルファ）",
+        "english": "",
+        "position": 717,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133801,
+        "japanese": "ネネカ（アルファ）",
+        "english": "",
+        "position": 759,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133901,
+        "japanese": "クリスティーナ（アルファ）",
+        "english": "",
+        "position": 228,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134001,
+        "japanese": "フィオ",
+        "english": "",
+        "position": 746,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134301,
+        "japanese": "ランファ（儀装束）",
+        "english": "",
+        "position": 778,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134401,
+        "japanese": "チカ（儀装束）",
+        "english": "",
+        "position": 773,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134601,
+        "japanese": "アオイ（パイロット）",
+        "english": "",
+        "position": 526,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134701,
+        "japanese": "ホウオウ",
+        "english": "",
+        "position": 490,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134801,
+        "japanese": "ツムギ（ジオ・ゲヘナ）",
+        "english": "",
+        "position": 485,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134901,
+        "japanese": "カノン",
+        "english": "",
+        "position": 196,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135001,
+        "japanese": "エリス（サマー）",
+        "english": "",
+        "position": 785,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135101,
+        "japanese": "シェフィ（サマー）",
+        "english": "",
+        "position": 143,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135201,
+        "japanese": "プレシア（サマー）",
+        "english": "",
+        "position": 548,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135301,
+        "japanese": "クリア（サマー）",
+        "english": "",
+        "position": 413,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135401,
+        "japanese": "アネモネ（サマー）",
+        "english": "",
+        "position": 553,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135501,
+        "japanese": "アイラ",
+        "english": "",
+        "position": 213,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135601,
+        "japanese": "シナツ",
+        "english": "",
+        "position": 198,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135701,
+        "japanese": "ヒヨリ（サラサリア）",
+        "english": "",
+        "position": 291,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135801,
+        "japanese": "ユキノ",
+        "english": "",
+        "position": 830,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135901,
+        "japanese": "サツキ",
+        "english": "",
+        "position": 219,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 136001,
+        "japanese": "アラクネ",
+        "english": "",
+        "position": 732,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 136101,
+        "japanese": "サクラ",
+        "english": "",
+        "position": 432,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 136201,
+        "japanese": "ナーナ",
+        "english": "",
+        "position": 198,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 137101,
+        "japanese": "ニノン（サマー）",
+        "english": "",
+        "position": 566,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 137401,
+        "japanese": "カスミ（シスター）",
+        "english": "",
+        "position": 688,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 180501,
+        "japanese": "コッコロ（プリンセス）",
+        "english": "",
+        "position": 555,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 180601,
+        "japanese": "キャル（プリンセス）",
+        "english": "",
+        "position": 747,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 180801,
+        "japanese": "ミソギ＆ミミ＆キョウカ",
+        "english": "",
+        "position": 465,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 180901,
+        "japanese": "アキノ＆サレン",
+        "english": "",
+        "position": 421,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 181201,
+        "japanese": "シェフィ（プリンセス）",
+        "english": "",
+        "position": 368,
+        "place": 2,
+        "maxRarity": 5
+      }
+    ]
+  }
+}

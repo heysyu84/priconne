@@ -1,0 +1,7470 @@
+{
+  "source": "aikurumi.cn",
+  "readOnly": true,
+  "jpMonth": "2025-11",
+  "krMonth": "2026-12",
+  "stage": 3,
+  "clanBattleId": 1094,
+  "collectedAt": "2026-11-29T14:55:05.327Z",
+  "bosses": [
+    {
+      "index": 1,
+      "prefabId": 312501,
+      "unitName": "マダムエレクトラ",
+      "tasks": [
+        {
+          "id": 14501,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117001,
+              "unitName": "Eriko (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 181201,
+              "unitName": "Sheffy (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 119901,
+              "unitName": "Miyako (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 122501,
+              "unitName": "Rei (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\nX@bariconneReDive\n满补",
+              "link": "https://x.com/bariconneReDive/status/1992086707735564448",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14502,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129901,
+              "unitName": "Eriko (Commander)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 121601,
+              "unitName": "Inori (Phantom Thief)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 102701,
+              "unitName": "Eriko",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "Makoto",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\nX@bariconneReDive\n满补",
+              "link": "https://x.com/bariconneReDive/status/1992086707735564448",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14508,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117001,
+              "unitName": "Eriko (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 119901,
+              "unitName": "Miyako (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 111501,
+              "unitName": "Christina (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 122501,
+              "unitName": "Rei (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n情報会 だいじろ\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14509,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 111401,
+              "unitName": "Luna",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "Neneka (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106001,
+              "unitName": "Kyaru",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 180601,
+              "unitName": "Kyaru (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 122301,
+              "unitName": "Vampy",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n情報会 トギルタン\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14510,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 121601,
+              "unitName": "Inori (Phantom Thief)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129801,
+              "unitName": "Makoto (Commander)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "Grace",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 102701,
+              "unitName": "Eriko",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "Makoto",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n情報会 moruga\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14546,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余66+20s",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "Eris",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118101,
+              "unitName": "Ranpha",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "Neneka (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118201,
+              "unitName": "Misora",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 クローバー\n余66+20s",
+              "link": "https://www.youtube.com/watch?v=CCY1BqZEdJg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14553,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oxoo 余56+20s 空位可自行添加",
+          "charas": [
+            {
+              "prefabId": 122701,
+              "unitName": "Kyoka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131701,
+              "unitName": "Ameth (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137101,
+              "unitName": "Ninon (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113301,
+              "unitName": "Nanaka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oxoo 7000\n油管 クローバー\n余56+20s",
+              "link": "https://www.youtube.com/watch?v=CCY1BqZEdJg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14581,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余61+20s",
+          "charas": [
+            {
+              "prefabId": 107601,
+              "unitName": "Kokkoro (Summer)",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 131601,
+              "unitName": "Riri (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 181201,
+              "unitName": "Sheffy (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129501,
+              "unitName": "Chieru (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105601,
+              "unitName": "Ruka",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 よる\n余61+20s",
+              "link": "https://www.youtube.com/watch?v=BFgcVjL12xc",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14586,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 109701,
+              "unitName": "Rem",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 117001,
+              "unitName": "Eriko (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 181201,
+              "unitName": "Sheffy (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129501,
+              "unitName": "Chieru (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n情報会 シー\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14592,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 117901,
+              "unitName": "Suzuna (Halloween)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129901,
+              "unitName": "Eriko (Commander)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 121601,
+              "unitName": "Inori (Phantom Thief)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129801,
+              "unitName": "Makoto (Commander)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "Grace",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n情報会 クンミー\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14593,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 115601,
+              "unitName": "Yui (Ceremonial)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117301,
+              "unitName": "Chika (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "Ayane (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 116201,
+              "unitName": "Chloe (School Festival)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n情報会 クンミー\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14615,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "xoooo 满补",
+          "charas": [
+            {
+              "prefabId": 111401,
+              "unitName": "Luna",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180601,
+              "unitName": "Kyaru (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106701,
+              "unitName": "Homare",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 119001,
+              "unitName": "Io (Noir)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 100601,
+              "unitName": "Akari",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "xoooo 7000\n情報会 しばいぬ\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14621,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余61+20s",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 125401,
+              "unitName": "Shiori (Ranger)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 103801,
+              "unitName": "Shiori",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 100301,
+              "unitName": "Rei",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\nX@syumunZ\n余61+20s",
+              "link": "https://x.com/syumunZ/status/1992073803095285885",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14641,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 123001,
+              "unitName": "Ameth",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131901,
+              "unitName": "Emilia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 102801,
+              "unitName": "Saren",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "Ayane (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "Makoto",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n情報会 Sylv (シルヴ)\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14655,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": 5000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 强骑士OXXOO自动OFF 满补",
+          "charas": [
+            {
+              "prefabId": 101001,
+              "unitName": "Maho",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106401,
+              "unitName": "Sheffy",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "Ayane (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105601,
+              "unitName": "Ruka",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\nWorryChefs C102\n满补",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14656,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": 5000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104901,
+              "unitName": "Shizuru",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 105701,
+              "unitName": "Djeeta",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "Ayane (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 108901,
+              "unitName": "Rei (New Year)",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\nWorryChefs C103\n满补",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14657,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": 5000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 106001,
+              "unitName": "Kyaru",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 131901,
+              "unitName": "Emilia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 102801,
+              "unitName": "Saren",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "Ayane (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105201,
+              "unitName": "Lima",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\nWorryChefs C105\n满补",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14673,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "Eris",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132001,
+              "unitName": "Echidna (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 111401,
+              "unitName": "Luna",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180601,
+              "unitName": "Kyaru (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118201,
+              "unitName": "Misora",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\nヴァッシュ AL-bou(エルボー)\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14686,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 118101,
+              "unitName": "Ranpha",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180601,
+              "unitName": "Kyaru (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 121401,
+              "unitName": "Misaki (Stage)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118201,
+              "unitName": "Misora",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106701,
+              "unitName": "Homare",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 ブイズ使い\n满补",
+              "link": "https://www.youtube.com/watch?v=eybDRzjeCRg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14687,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 126101,
+              "unitName": "Precia (Fallen)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129901,
+              "unitName": "Eriko (Commander)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 121601,
+              "unitName": "Inori (Phantom Thief)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129801,
+              "unitName": "Makoto (Commander)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "Grace",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 ブイズ使い\n满补",
+              "link": "https://www.youtube.com/watch?v=eybDRzjeCRg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14688,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oooox 满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107601,
+              "unitName": "Kokkoro (Summer)",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 181201,
+              "unitName": "Sheffy (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106401,
+              "unitName": "Sheffy",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 120801,
+              "unitName": "Ruka (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oooox 7000\n油管 ブイズ使い\n满补",
+              "link": "https://www.youtube.com/watch?v=eybDRzjeCRg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14700,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 129901,
+              "unitName": "Eriko (Commander)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135701,
+              "unitName": "Hiyori (Salasaria)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129801,
+              "unitName": "Makoto (Commander)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "Grace",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "Makoto",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n情報会 湯秋\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14705,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117001,
+              "unitName": "Eriko (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 122501,
+              "unitName": "Rei (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "Ayane (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 127601,
+              "unitName": "Ruka (Salasaria)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 \n微課金ゲーマーch\n满补",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14706,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 131701,
+              "unitName": "Ameth (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132201,
+              "unitName": "Nozomi (Alchemist)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133701,
+              "unitName": "Labyrista (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126601,
+              "unitName": "Neneka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 \n微課金ゲーマーch\n满补",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14707,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余69+20s",
+          "charas": [
+            {
+              "prefabId": 121601,
+              "unitName": "Inori (Phantom Thief)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129801,
+              "unitName": "Makoto (Commander)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "Grace",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135901,
+              "unitName": "Satsuki",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 \n微課金ゲーマーch\n余69+20s",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14708,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 111401,
+              "unitName": "Luna",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "Neneka (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180601,
+              "unitName": "Kyaru (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 120901,
+              "unitName": "Illya (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 \n微課金ゲーマーch\n满补",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "prefabId": 302000,
+      "unitName": "ワイルドグリフォン",
+      "tasks": [
+        {
+          "id": 14503,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 103801,
+              "unitName": "Shiori",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 110701,
+              "unitName": "Aoi (Student)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 100301,
+              "unitName": "Rei",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\nX@bariconneReDive\n满补",
+              "link": "https://x.com/bariconneReDive/status/1992086707735564448",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14504,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 126501,
+              "unitName": "Lyrael",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107001,
+              "unitName": "Neneka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113801,
+              "unitName": "Yori (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113701,
+              "unitName": "Akari (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\nX@bariconneReDive\n满补",
+              "link": "https://x.com/bariconneReDive/status/1992086707735564448",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14511,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 134601,
+              "unitName": "Aoi (Pilot)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105701,
+              "unitName": "Djeeta",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135101,
+              "unitName": "Sheffy (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n情報会 だいじろ\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14512,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 134601,
+              "unitName": "Aoi (Pilot)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105701,
+              "unitName": "Djeeta",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 124901,
+              "unitName": "Kaya (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n情報会 トギルタン\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14513,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 126501,
+              "unitName": "Lyrael",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131001,
+              "unitName": "Maho (Dream Park)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113801,
+              "unitName": "Yori (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113701,
+              "unitName": "Akari (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n情報会 moruga\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14548,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余69+20s",
+          "charas": [
+            {
+              "prefabId": 106801,
+              "unitName": "Labyrista",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134601,
+              "unitName": "Aoi (Pilot)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124201,
+              "unitName": "Jun (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 クローバー\n余69+20s",
+              "link": "https://www.youtube.com/watch?v=CCY1BqZEdJg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14551,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余57+20s 空位可自行添加",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 100301,
+              "unitName": "Rei",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 クローバー\n余57+20s",
+              "link": "https://www.youtube.com/watch?v=CCY1BqZEdJg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14555,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余58+20s 空位可自行添加",
+          "charas": [
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113801,
+              "unitName": "Yori (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113701,
+              "unitName": "Akari (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 102901,
+              "unitName": "Nozomi",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 クローバー\n余58+20s",
+              "link": "https://www.youtube.com/watch?v=CCY1BqZEdJg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14557,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 134601,
+              "unitName": "Aoi (Pilot)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126401,
+              "unitName": "Croce",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105701,
+              "unitName": "Djeeta",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n情報会 しなもん\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14582,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余66+20s",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 103801,
+              "unitName": "Shiori",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 129601,
+              "unitName": "Anemone",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 よる\n余66+20s",
+              "link": "https://www.youtube.com/watch?v=BFgcVjL12xc",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14594,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 103801,
+              "unitName": "Shiori",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 110701,
+              "unitName": "Aoi (Student)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106301,
+              "unitName": "Arisa",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135301,
+              "unitName": "Qulia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n情報会 クンミー\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14595,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": null,
+          "halfAutoDamage": 8000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "满补",
+          "charas": [
+            {
+              "prefabId": 110701,
+              "unitName": "Aoi (Student)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105901,
+              "unitName": "Kokkoro",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 111601,
+              "unitName": "Nozomi (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "Ayane (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "8000\n情報会 クンミー\n满补",
+              "link": "",
+              "remarks": "熊锤以外SET   自动OFF\n1:20       偶像→熊锤SET",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14596,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 106801,
+              "unitName": "Labyrista",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 125001,
+              "unitName": "Muimi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132101,
+              "unitName": "Rem (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n情報会 シー\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14616,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 128401,
+              "unitName": "Hatsune (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126501,
+              "unitName": "Lyrael",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133501,
+              "unitName": "Saren (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113801,
+              "unitName": "Yori (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n情報会 しばいぬ\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14623,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余55+20s",
+          "charas": [
+            {
+              "prefabId": 123001,
+              "unitName": "Ameth",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106801,
+              "unitName": "Labyrista",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105701,
+              "unitName": "Djeeta",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135101,
+              "unitName": "Sheffy (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\nX@syumunZ\n余55+20s",
+              "link": "https://x.com/syumunZ/status/1992073803095285885",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14642,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": null,
+          "halfAutoDamage": 8000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105901,
+              "unitName": "Kokkoro",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 125201,
+              "unitName": "Monika (Cafe)",
+              "currentRarity": 3,
+              "rank": 39
+            },
+            {
+              "prefabId": 111601,
+              "unitName": "Nozomi (Holiday)",
+              "currentRarity": 3,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "Ayane (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "8000\n情報会 Sylv (シルヴ)\n满补",
+              "link": "",
+              "remarks": "1:30 OOOOX 自动OFF\n1:20 偶像 → OOOOO",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14643,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": 8000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 110701,
+              "unitName": "Aoi (Student)",
+              "currentRarity": 3,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104901,
+              "unitName": "Shizuru",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 105701,
+              "unitName": "Djeeta",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "Ayane (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 1,
+              "name": "全set 8000\n情報会 Sylv (シルヴ)\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14658,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": 8000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "满补",
+          "charas": [
+            {
+              "prefabId": 125201,
+              "unitName": "Monika (Cafe)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 111601,
+              "unitName": "Nozomi (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105701,
+              "unitName": "Djeeta",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "Ayane (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "8000\nWorryChefs C203\n满补",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "1:30\tXOOOX — 自动 ON\n1:20\t圣诞望 → OOOOO",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14659,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": 8000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 101601,
+              "unitName": "Suzuna",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 106801,
+              "unitName": "Labyrista",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134601,
+              "unitName": "Aoi (Pilot)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\nWorryChefs C205\n满补",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14660,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": 8000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 128001,
+              "unitName": "Creditta (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106801,
+              "unitName": "Labyrista",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 125001,
+              "unitName": "Muimi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\nWorryChefs C206\n满补",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14674,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135201,
+              "unitName": "Precia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135301,
+              "unitName": "Qulia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\nヴァッシュ AL-bou(エルボー)\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14689,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 128401,
+              "unitName": "Hatsune (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 128901,
+              "unitName": "Yui (Astral)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126501,
+              "unitName": "Lyrael",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113701,
+              "unitName": "Akari (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 ブイズ使い\n满补",
+              "link": "https://www.youtube.com/watch?v=eybDRzjeCRg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14690,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 106801,
+              "unitName": "Labyrista",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134601,
+              "unitName": "Aoi (Pilot)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105701,
+              "unitName": "Djeeta",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 ブイズ使い\n满补",
+              "link": "https://www.youtube.com/watch?v=eybDRzjeCRg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14691,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 103801,
+              "unitName": "Shiori",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 110701,
+              "unitName": "Aoi (Student)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135301,
+              "unitName": "Qulia (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 ブイズ使い\n满补",
+              "link": "https://www.youtube.com/watch?v=eybDRzjeCRg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14709,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余67+20s",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 103801,
+              "unitName": "Shiori",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 110701,
+              "unitName": "Aoi (Student)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106301,
+              "unitName": "Arisa",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 \n微課金ゲーマーch\n余67+20s",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14710,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余62+20s",
+          "charas": [
+            {
+              "prefabId": 135001,
+              "unitName": "Eris (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126201,
+              "unitName": "Illya (Ceremonial)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130701,
+              "unitName": "Kyoka (Spring)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130801,
+              "unitName": "Suzume (Spring)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124001,
+              "unitName": "Akari (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 \n微課金ゲーマーch\n余62+20s",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14711,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余69+20s",
+          "charas": [
+            {
+              "prefabId": 134601,
+              "unitName": "Aoi (Pilot)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 125001,
+              "unitName": "Muimi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135101,
+              "unitName": "Sheffy (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 \n微課金ゲーマーch\n余69+20s",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14712,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 128401,
+              "unitName": "Hatsune (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137401,
+              "unitName": "Kasumi (Sister)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113701,
+              "unitName": "Akari (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 103401,
+              "unitName": "Yukari",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 \n微課金ゲーマーch\n满补",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14725,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134601,
+              "unitName": "Aoi (Pilot)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 125001,
+              "unitName": "Muimi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n情報会 アスタリスク\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "prefabId": 311001,
+      "unitName": "トレントキャッスル",
+      "tasks": [
+        {
+          "id": 14506,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 135801,
+              "unitName": "Yukino",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113401,
+              "unitName": "Hatsune (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137101,
+              "unitName": "Ninon (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113301,
+              "unitName": "Nanaka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 111701,
+              "unitName": "Illya (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\nX@bariconneReDive\n满补",
+              "link": "https://x.com/bariconneReDive/status/1992086707735564448",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14514,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130201,
+              "unitName": "Fubuki",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "Aira",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106101,
+              "unitName": "Muimi",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n情報会 だいじろ\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14515,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 135801,
+              "unitName": "Yukino",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113301,
+              "unitName": "Nanaka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 122901,
+              "unitName": "Mimi (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 121901,
+              "unitName": "Anna (Pirate)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n情報会 RYUKI\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14516,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 135801,
+              "unitName": "Yukino",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137101,
+              "unitName": "Ninon (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113301,
+              "unitName": "Nanaka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 121901,
+              "unitName": "Anna (Pirate)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n情報会 しなもん\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14550,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余57+20s 空位可自行添加",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "Aira",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 123901,
+              "unitName": "Matsuri (Wild)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n油管 クローバー\n余57+20s",
+              "link": "https://www.youtube.com/watch?v=CCY1BqZEdJg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14554,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oxoo 余54+20s 空位可自行添加",
+          "charas": [
+            {
+              "prefabId": 122701,
+              "unitName": "Kyoka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131701,
+              "unitName": "Ameth (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137101,
+              "unitName": "Ninon (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113301,
+              "unitName": "Nanaka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oxoo 9000\n油管 クローバー\n余54+20s",
+              "link": "https://www.youtube.com/watch?v=CCY1BqZEdJg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14583,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余60+20s",
+          "charas": [
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 116701,
+              "unitName": "Aoi (Work)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134701,
+              "unitName": "Ho-oh",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107101,
+              "unitName": "Christina",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "Aira",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n油管 よる\n余60+20s",
+              "link": "https://www.youtube.com/watch?v=BFgcVjL12xc",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14597,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113401,
+              "unitName": "Hatsune (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137101,
+              "unitName": "Ninon (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113301,
+              "unitName": "Nanaka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 121901,
+              "unitName": "Anna (Pirate)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n情報会 クンミー\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14603,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113401,
+              "unitName": "Hatsune (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113301,
+              "unitName": "Nanaka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 122901,
+              "unitName": "Mimi (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 121901,
+              "unitName": "Anna (Pirate)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n情報会 人リタ\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14617,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "满补",
+          "charas": [
+            {
+              "prefabId": 135801,
+              "unitName": "Yukino",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113301,
+              "unitName": "Nanaka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 121901,
+              "unitName": "Anna (Pirate)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 111701,
+              "unitName": "Illya (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "9000\n情報会 しばいぬ\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14625,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余51+20s",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "Eris",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "Neneka (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118201,
+              "unitName": "Misora",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 125501,
+              "unitName": "Djeeta (Warlock)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 119101,
+              "unitName": "Kuuka (Noir)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\nX@syumunZ\n余51+20s",
+              "link": "https://x.com/syumunZ/status/1992073803095285885",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14662,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": 8000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 135801,
+              "unitName": "Yukino",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113401,
+              "unitName": "Hatsune (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113301,
+              "unitName": "Nanaka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 121901,
+              "unitName": "Anna (Pirate)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\nWorryChefs C304\n满补",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14663,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": 8000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oooxo 满补",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130201,
+              "unitName": "Fubuki",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 111301,
+              "unitName": "Mimi (Halloween)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106101,
+              "unitName": "Muimi",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oooxo 9000\nWorryChefs C308\n满补",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTy-QjEGQUFTc--pQlMcelRe1SuNL4u6_KAcnoCcaUBe41fzCxEJeOz0kxWZWON39vIXuL6qj8EPDUL/pubhtml",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14692,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130201,
+              "unitName": "Fubuki",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106101,
+              "unitName": "Muimi",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n油管 ブイズ使い\n满补",
+              "link": "https://www.youtube.com/watch?v=eybDRzjeCRg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14693,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oooxo 满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107601,
+              "unitName": "Kokkoro (Summer)",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 122901,
+              "unitName": "Mimi (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107501,
+              "unitName": "Pecorine (Summer)",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 113101,
+              "unitName": "Ruka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oooxo 9000\n油管 ブイズ使い\n满补",
+              "link": "https://www.youtube.com/watch?v=eybDRzjeCRg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14694,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 135801,
+              "unitName": "Yukino",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131701,
+              "unitName": "Ameth (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137101,
+              "unitName": "Ninon (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113301,
+              "unitName": "Nanaka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 121901,
+              "unitName": "Anna (Pirate)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n油管 ブイズ使い\n满补",
+              "link": "https://www.youtube.com/watch?v=eybDRzjeCRg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14713,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余62+20s",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130201,
+              "unitName": "Fubuki",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "Aira",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131101,
+              "unitName": "Nea (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106101,
+              "unitName": "Muimi",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n油管 \n微課金ゲーマーch\n余62+20s",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14714,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余54+20s",
+          "charas": [
+            {
+              "prefabId": 110601,
+              "unitName": "Maho (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134501,
+              "unitName": "Croce (Aerial)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124501,
+              "unitName": "Homare (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 109501,
+              "unitName": "Kuuka (Ooedo)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n油管 \n微課金ゲーマーch\n余54+20s",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14715,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余61+20s",
+          "charas": [
+            {
+              "prefabId": 129301,
+              "unitName": "Yuni (Winter)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137101,
+              "unitName": "Ninon (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131601,
+              "unitName": "Riri (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107501,
+              "unitName": "Pecorine (Summer)",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 117101,
+              "unitName": "Shizuru (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n油管 \n微課金ゲーマーch\n余61+20s",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14716,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余69+20s",
+          "charas": [
+            {
+              "prefabId": 135801,
+              "unitName": "Yukino",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126601,
+              "unitName": "Neneka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113301,
+              "unitName": "Nanaka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 121901,
+              "unitName": "Anna (Pirate)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n油管 \n微課金ゲーマーch\n余69+20s",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14726,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 135801,
+              "unitName": "Yukino",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113401,
+              "unitName": "Hatsune (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137101,
+              "unitName": "Ninon (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113301,
+              "unitName": "Nanaka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 121901,
+              "unitName": "Anna (Pirate)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n情報会 アスタリスク\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14737,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 113401,
+              "unitName": "Hatsune (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137101,
+              "unitName": "Ninon (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113301,
+              "unitName": "Nanaka (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 122901,
+              "unitName": "Mimi (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 121901,
+              "unitName": "Anna (Pirate)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n情報会 かげみん\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "prefabId": 303900,
+      "unitName": "サイクロプス",
+      "tasks": [
+        {
+          "id": 14517,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134601,
+              "unitName": "Aoi (Pilot)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132101,
+              "unitName": "Rem (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n情報会 だいじろ\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14518,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 126501,
+              "unitName": "Lyrael",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133501,
+              "unitName": "Saren (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131001,
+              "unitName": "Maho (Dream Park)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113701,
+              "unitName": "Akari (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n情報会 RYUKI\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14519,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 128401,
+              "unitName": "Hatsune (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126501,
+              "unitName": "Lyrael",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113801,
+              "unitName": "Yori (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113701,
+              "unitName": "Akari (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n情報会 RYUKI\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14549,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余63+20s",
+          "charas": [
+            {
+              "prefabId": 106801,
+              "unitName": "Labyrista",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134601,
+              "unitName": "Aoi (Pilot)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124201,
+              "unitName": "Jun (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 クローバー\n余63+20s",
+              "link": "https://www.youtube.com/watch?v=CCY1BqZEdJg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14556,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余54+20s 空位可自行添加",
+          "charas": [
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113801,
+              "unitName": "Yori (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113701,
+              "unitName": "Akari (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 102901,
+              "unitName": "Nozomi",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 クローバー\n余54+20s",
+              "link": "https://www.youtube.com/watch?v=CCY1BqZEdJg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14584,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余58+20s",
+          "charas": [
+            {
+              "prefabId": 118001,
+              "unitName": "Creditta",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106801,
+              "unitName": "Labyrista",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 181101,
+              "unitName": "Shizuru & Rino",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135101,
+              "unitName": "Sheffy (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 よる\n余58+20s",
+              "link": "https://www.youtube.com/watch?v=BFgcVjL12xc",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14598,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oooxo 满补 boss会随机晕人 不推荐",
+          "charas": [
+            {
+              "prefabId": 134601,
+              "unitName": "Aoi (Pilot)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134801,
+              "unitName": "Tsumugi (Geo Gehenna)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105701,
+              "unitName": "Djeeta",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oooxo 10000\n情報会 クンミー\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14599,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104901,
+              "unitName": "Shizuru",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 105701,
+              "unitName": "Djeeta",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "Ayane (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "Makoto",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n情報会 クンミー\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14620,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": null,
+          "halfAutoDamage": 10000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "Saren (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117301,
+              "unitName": "Chika (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 116801,
+              "unitName": "Tamaki (Work)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "Ayane (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "Makoto",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "10000\nX@RP7z0W8Bnh8kfXu\n满补",
+              "link": "https://x.com/RP7z0W8Bnh8kfXu/status/1992072960090480834",
+              "remarks": "开始全员SET 自动OFF\n1:21 充电宝→水千SET解除",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 14624,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余59+20s",
+          "charas": [
+            {
+              "prefabId": 123001,
+              "unitName": "Ameth",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106801,
+              "unitName": "Labyrista",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105701,
+              "unitName": "Djeeta",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135101,
+              "unitName": "Sheffy (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\nX@syumunZ\n余59+20s",
+              "link": "https://x.com/syumunZ/status/1992073803095285885",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14695,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "xoooo 满补",
+          "charas": [
+            {
+              "prefabId": 127201,
+              "unitName": "Kyaru (Student)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 110601,
+              "unitName": "Maho (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132301,
+              "unitName": "Louise-Marie",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132801,
+              "unitName": "Lyrael (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 127801,
+              "unitName": "Wurm",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "xoooo 10000\n油管 ブイズ使い\n满补",
+              "link": "https://www.youtube.com/watch?v=eybDRzjeCRg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14696,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 128401,
+              "unitName": "Hatsune (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 128901,
+              "unitName": "Yui (Astral)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126501,
+              "unitName": "Lyrael",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113701,
+              "unitName": "Akari (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 ブイズ使い\n满补",
+              "link": "https://www.youtube.com/watch?v=eybDRzjeCRg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14697,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oooxo 满补",
+          "charas": [
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134601,
+              "unitName": "Aoi (Pilot)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134801,
+              "unitName": "Tsumugi (Geo Gehenna)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105701,
+              "unitName": "Djeeta",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oooxo 10000\n油管 ブイズ使い\n满补",
+              "link": "https://www.youtube.com/watch?v=eybDRzjeCRg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14717,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余60+20s",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "Arachne",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "Nephi-Nera",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107101,
+              "unitName": "Christina",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "Aira",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106501,
+              "unitName": "Kaya",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 \n微課金ゲーマーch\n余60+20s",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14718,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余69+20s",
+          "charas": [
+            {
+              "prefabId": 110601,
+              "unitName": "Maho (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132801,
+              "unitName": "Lyrael (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 128501,
+              "unitName": "Kasumi (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134501,
+              "unitName": "Croce (Aerial)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 109501,
+              "unitName": "Kuuka (Ooedo)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 \n微課金ゲーマーch\n余69+20s",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14719,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余67+20s",
+          "charas": [
+            {
+              "prefabId": 134601,
+              "unitName": "Aoi (Pilot)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180801,
+              "unitName": "Misogi & Mimi & Kyoka",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "Nozomi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 125001,
+              "unitName": "Muimi (Liberator)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135101,
+              "unitName": "Sheffy (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 \n微課金ゲーマーch\n余67+20s",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14720,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余68+20s",
+          "charas": [
+            {
+              "prefabId": 128401,
+              "unitName": "Hatsune (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137401,
+              "unitName": "Kasumi (Sister)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "Anemone (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113701,
+              "unitName": "Akari (Angel)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 103401,
+              "unitName": "Yukari",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 \n微課金ゲーマーch\n余68+20s",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "prefabId": 301801,
+      "unitName": "サジタリウス",
+      "tasks": [
+        {
+          "id": 14520,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "xoooo 满补",
+          "charas": [
+            {
+              "prefabId": 111401,
+              "unitName": "Luna",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "Neneka (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106001,
+              "unitName": "Kyaru",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 180601,
+              "unitName": "Kyaru (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118201,
+              "unitName": "Misora",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "xoooo 12000\n情報会 キース\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14521,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余65+20s",
+          "charas": [
+            {
+              "prefabId": 134301,
+              "unitName": "Ranpha (Ceremonial)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134401,
+              "unitName": "Chika (Ceremonial)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 102501,
+              "unitName": "Suzume",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 130801,
+              "unitName": "Suzume (Spring)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\n情報会 シュウジ\n余65+20s",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14547,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余58+20s",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "Eris",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118101,
+              "unitName": "Ranpha",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "Neneka (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118201,
+              "unitName": "Misora",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\n油管 クローバー\n余58+20s",
+              "link": "https://www.youtube.com/watch?v=CCY1BqZEdJg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14552,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余54+20s 空位可自行添加",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 100301,
+              "unitName": "Rei",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\n油管 クローバー\n余54+20s",
+              "link": "https://www.youtube.com/watch?v=CCY1BqZEdJg",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14585,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余57+20s",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "Eris",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118101,
+              "unitName": "Ranpha",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "Neneka (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180601,
+              "unitName": "Kyaru (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\n油管 よる\n余57+20s",
+              "link": "https://www.youtube.com/watch?v=BFgcVjL12xc",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14622,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余61+20s",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "Fio",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 125401,
+              "unitName": "Shiori (Ranger)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 103801,
+              "unitName": "Shiori",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 100301,
+              "unitName": "Rei",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\nX@syumunZ\n余61+20s",
+              "link": "https://x.com/syumunZ/status/1992073803095285885",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14721,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余59+20s",
+          "charas": [
+            {
+              "prefabId": 125401,
+              "unitName": "Shiori (Ranger)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 103801,
+              "unitName": "Shiori",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "Wakana",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180301,
+              "unitName": "Rei (Princess)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "Shinatsu",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\n油管 \n微課金ゲーマーch\n余59+20s",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14722,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余56+20s",
+          "charas": [
+            {
+              "prefabId": 116401,
+              "unitName": "Yuni (School Festival)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134301,
+              "unitName": "Ranpha (Ceremonial)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 115001,
+              "unitName": "Neneka (New Year)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130801,
+              "unitName": "Suzume (Spring)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124101,
+              "unitName": "Yori (Holiday)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\n油管 \n微課金ゲーマーch\n余56+20s",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14723,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余56+20s",
+          "charas": [
+            {
+              "prefabId": 133601,
+              "unitName": "Medusa",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 136101,
+              "unitName": "Sakura",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "Grace",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133901,
+              "unitName": "Christina (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "Violet",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\n油管 \n微課金ゲーマーch\n余56+20s",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 14724,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余62+20s",
+          "charas": [
+            {
+              "prefabId": 132001,
+              "unitName": "Echidna (Summer)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "Neneka (Alpha)",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118201,
+              "unitName": "Misora",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104401,
+              "unitName": "Illya",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 119101,
+              "unitName": "Kuuka (Noir)",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\n油管 \n微課金ゲーマーch\n余62+20s",
+              "link": "https://www.youtube.com/watch?v=39kQiyZVRMk",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "characterData": {
+    "names": {
+      "100301": [
+        "레이"
+      ],
+      "100601": [
+        "아카리"
+      ],
+      "101001": [
+        "마호"
+      ],
+      "101601": [
+        "스즈나"
+      ],
+      "102501": [
+        "스즈메"
+      ],
+      "102701": [
+        "에리코"
+      ],
+      "102801": [
+        "사렌"
+      ],
+      "102901": [
+        "노조미"
+      ],
+      "103401": [
+        "유카리"
+      ],
+      "103801": [
+        "시오리"
+      ],
+      "104301": [
+        "마코토"
+      ],
+      "104401": [
+        "이리야"
+      ],
+      "104901": [
+        "시즈루"
+      ],
+      "105201": [
+        "리마"
+      ],
+      "105601": [
+        "루카"
+      ],
+      "105701": [
+        "지타"
+      ],
+      "105901": [
+        "콧코로"
+      ],
+      "106001": [
+        "캬루"
+      ],
+      "106101": [
+        "무이미"
+      ],
+      "106301": [
+        "아리사"
+      ],
+      "106401": [
+        "셰피"
+      ],
+      "106501": [
+        "카야"
+      ],
+      "106701": [
+        "호마레"
+      ],
+      "106801": [
+        "라비",
+        "라비리스타"
+      ],
+      "107001": [
+        "네네카"
+      ],
+      "107101": [
+        "크리스",
+        "크리스티나"
+      ],
+      "107501": [
+        "수페코",
+        "수영복페코린느"
+      ],
+      "107601": [
+        "수코로"
+      ],
+      "108601": [
+        "성야네"
+      ],
+      "108901": [
+        "신레이"
+      ],
+      "109501": [
+        "오우카"
+      ],
+      "109701": [
+        "렘"
+      ],
+      "110301": [
+        "수사렌",
+        "수영복사렌"
+      ],
+      "110601": [
+        "수마호"
+      ],
+      "110701": [
+        "편오이"
+      ],
+      "111301": [
+        "할미미"
+      ],
+      "111401": [
+        "루나"
+      ],
+      "111501": [
+        "성리스"
+      ],
+      "111601": [
+        "성조미"
+      ],
+      "111701": [
+        "성리야"
+      ],
+      "113101": [
+        "수루카"
+      ],
+      "113301": [
+        "수나카"
+      ],
+      "113401": [
+        "수츠네"
+      ],
+      "113701": [
+        "앤카리"
+      ],
+      "113801": [
+        "엔요리",
+        "앤요리"
+      ],
+      "115001": [
+        "뉴네카"
+      ],
+      "115601": [
+        "의유이"
+      ],
+      "116201": [
+        "성로에"
+      ],
+      "116401": [
+        "성유니"
+      ],
+      "116701": [
+        "작오이"
+      ],
+      "116801": [
+        "작마키"
+      ],
+      "117001": [
+        "수리코"
+      ],
+      "117101": [
+        "수즈루"
+      ],
+      "117301": [
+        "수치카"
+      ],
+      "117901": [
+        "할즈나"
+      ],
+      "118001": [
+        "크레짓타"
+      ],
+      "118101": [
+        "란파"
+      ],
+      "118201": [
+        "미소라"
+      ],
+      "119001": [
+        "느이오"
+      ],
+      "119101": [
+        "느우카"
+      ],
+      "119901": [
+        "성푸딩"
+      ],
+      "120801": [
+        "뉴루카"
+      ],
+      "120901": [
+        "뉴리야"
+      ],
+      "121401": [
+        "스사키"
+      ],
+      "121601": [
+        "괴노리"
+      ],
+      "121901": [
+        "해안나"
+      ],
+      "122301": [
+        "밤피"
+      ],
+      "122501": [
+        "수레이"
+      ],
+      "122701": [
+        "수쿄카"
+      ],
+      "122901": [
+        "수미미"
+      ],
+      "123001": [
+        "아메스"
+      ],
+      "123901": [
+        "와츠리"
+      ],
+      "124001": [
+        "클카리"
+      ],
+      "124101": [
+        "클요리"
+      ],
+      "124201": [
+        "성쥰"
+      ],
+      "124501": [
+        "뉴마레"
+      ],
+      "124801": [
+        "리조미"
+      ],
+      "124901": [
+        "리카야"
+      ],
+      "125001": [
+        "리이미"
+      ],
+      "125201": [
+        "카니카"
+      ],
+      "125401": [
+        "레오리"
+      ],
+      "125501": [
+        "워지타"
+      ],
+      "126101": [
+        "프레시아"
+      ],
+      "126201": [
+        "의리야"
+      ],
+      "126401": [
+        "클로체"
+      ],
+      "126501": [
+        "라이라엘"
+      ],
+      "126601": [
+        "수네카"
+      ],
+      "127201": [
+        "편캬루"
+      ],
+      "127601": [
+        "사루카"
+      ],
+      "127801": [
+        "블룸"
+      ],
+      "128001": [
+        "성짓타"
+      ],
+      "128401": [
+        "뉴츠네"
+      ],
+      "128501": [
+        "뉴스미"
+      ],
+      "128901": [
+        "아유이"
+      ],
+      "129001": [
+        "에리스"
+      ],
+      "129301": [
+        "윈유니"
+      ],
+      "129501": [
+        "윈에루"
+      ],
+      "129601": [
+        "아네모네"
+      ],
+      "129701": [
+        "네피",
+        "네피네라"
+      ],
+      "129801": [
+        "커코토"
+      ],
+      "129901": [
+        "커리코"
+      ],
+      "130101": [
+        "와카나"
+      ],
+      "130201": [
+        "후부키"
+      ],
+      "130701": [
+        "봄쿄카"
+      ],
+      "130801": [
+        "봄즈메"
+      ],
+      "131001": [
+        "드마호"
+      ],
+      "131101": [
+        "수네아"
+      ],
+      "131601": [
+        "수리리"
+      ],
+      "131701": [
+        "수메스"
+      ],
+      "131901": [
+        "수밀리아"
+      ],
+      "132001": [
+        "수키드나"
+      ],
+      "132101": [
+        "수렘"
+      ],
+      "132201": [
+        "알조미"
+      ],
+      "132301": [
+        "마리"
+      ],
+      "132801": [
+        "성라엘"
+      ],
+      "133001": [
+        "그레이스"
+      ],
+      "133101": [
+        "바이올렛"
+      ],
+      "133501": [
+        "뉴사렌"
+      ],
+      "133601": [
+        "메두사"
+      ],
+      "133701": [
+        "알라비"
+      ],
+      "133801": [
+        "알네카"
+      ],
+      "133901": [
+        "알리스"
+      ],
+      "134001": [
+        "피오"
+      ],
+      "134301": [
+        "의란파"
+      ],
+      "134401": [
+        "의치카"
+      ],
+      "134501": [
+        "에로체"
+      ],
+      "134601": [
+        "파오이"
+      ],
+      "134701": [
+        "봉황"
+      ],
+      "134801": [
+        "게무기"
+      ],
+      "135001": [
+        "수리스"
+      ],
+      "135101": [
+        "수셰피"
+      ],
+      "135201": [
+        "수레시아"
+      ],
+      "135301": [
+        "수리아",
+        "수크리아"
+      ],
+      "135401": [
+        "수네모네"
+      ],
+      "135501": [
+        "아이라"
+      ],
+      "135601": [
+        "시나츠"
+      ],
+      "135701": [
+        "사요리"
+      ],
+      "135801": [
+        "유키노"
+      ],
+      "135901": [
+        "사츠키"
+      ],
+      "136001": [
+        "아라크네"
+      ],
+      "136101": [
+        "사쿠라"
+      ],
+      "137101": [
+        "수니논",
+        "수니논4"
+      ],
+      "137401": [
+        "시스미"
+      ],
+      "180301": [
+        "프레이"
+      ],
+      "180601": [
+        "프캬루"
+      ],
+      "180801": [
+        "리리컬"
+      ],
+      "181101": [
+        "시즈리노"
+      ],
+      "181201": [
+        "프셰피"
+      ]
+    },
+    "positionUnits": [
+      {
+        "unitId": 100301,
+        "japanese": "レイ",
+        "english": "Rei",
+        "position": 250,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 100601,
+        "japanese": "アカリ",
+        "english": "Akari",
+        "position": 570,
+        "place": 2,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 101001,
+        "japanese": "マホ",
+        "english": "Maho",
+        "position": 795,
+        "place": 3,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 101601,
+        "japanese": "スズナ",
+        "english": "Suzuna",
+        "position": 705,
+        "place": 3,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 102501,
+        "japanese": "スズメ",
+        "english": "Suzume",
+        "position": 720,
+        "place": 3,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 102701,
+        "japanese": "エリコ",
+        "english": "Eriko",
+        "position": 230,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 102801,
+        "japanese": "サレン",
+        "english": "Saren",
+        "position": 430,
+        "place": 2,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 102901,
+        "japanese": "ノゾミ",
+        "english": "Nozomi",
+        "position": 160,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 103401,
+        "japanese": "ユカリ",
+        "english": "Yukari",
+        "position": 405,
+        "place": 2,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 103801,
+        "japanese": "シオリ",
+        "english": "Shiori",
+        "position": 710,
+        "place": 3,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 104301,
+        "japanese": "マコト",
+        "english": "Makoto",
+        "position": 165,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 104401,
+        "japanese": "イリヤ",
+        "english": "Illya",
+        "position": 425,
+        "place": 2,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 104901,
+        "japanese": "シズル",
+        "english": "Shizuru",
+        "position": 285,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 105201,
+        "japanese": "リマ",
+        "english": "Lima",
+        "position": 105,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 105601,
+        "japanese": "ルカ",
+        "english": "Ruka",
+        "position": 158,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 105701,
+        "japanese": "ジータ",
+        "english": "Djeeta",
+        "position": 245,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 105901,
+        "japanese": "コッコロ",
+        "english": "Kokkoro",
+        "position": 500,
+        "place": 2,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 106001,
+        "japanese": "キャル",
+        "english": "Karyl",
+        "position": 750,
+        "place": 3,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 106101,
+        "japanese": "ムイミ",
+        "english": "Muimi",
+        "position": 162,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 106301,
+        "japanese": "アリサ",
+        "english": "Arisa",
+        "position": 625,
+        "place": 3,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 106401,
+        "japanese": "シェフィ",
+        "english": "",
+        "position": 368,
+        "place": 2,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 106501,
+        "japanese": "カヤ",
+        "english": "Kaya",
+        "position": 168,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 106701,
+        "japanese": "ホマレ",
+        "english": "",
+        "position": 727,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 106801,
+        "japanese": "ラビリスタ",
+        "english": "",
+        "position": 560,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 107001,
+        "japanese": "ネネカ",
+        "english": "Neneka",
+        "position": 660,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 107101,
+        "japanese": "クリスティーナ",
+        "english": "Christina",
+        "position": 290,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 107501,
+        "japanese": "ペコリーヌ（サマー）",
+        "english": "Pecorine (Summer)",
+        "position": 235,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 107601,
+        "japanese": "コッコロ（サマー）",
+        "english": "Kokkoro (Summer)",
+        "position": 535,
+        "place": 2,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 108601,
+        "japanese": "アヤネ（クリスマス）",
+        "english": "Ayane (Holiday)",
+        "position": 190,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 108901,
+        "japanese": "レイ（ニューイヤー）",
+        "english": "Rei (New Year)",
+        "position": 153,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 109501,
+        "japanese": "クウカ（オーエド）",
+        "english": "Kuka (Oedo)",
+        "position": 140,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 109701,
+        "japanese": "レム",
+        "english": "Rem",
+        "position": 540,
+        "place": 2,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 110301,
+        "japanese": "サレン（サマー）",
+        "english": "Saren (Summer)",
+        "position": 585,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 110601,
+        "japanese": "マホ（サマー）",
+        "english": "Maho (Summer)",
+        "position": 792,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 110701,
+        "japanese": "アオイ（編入生）",
+        "english": "Aoi (Student)",
+        "position": 680,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 111301,
+        "japanese": "ミミ（ハロウィン）",
+        "english": "Mimi (Halloween)",
+        "position": 365,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 111401,
+        "japanese": "ルナ",
+        "english": "Luna",
+        "position": 765,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 111501,
+        "japanese": "クリスティーナ（クリスマス）",
+        "english": "Christina (Holiday)",
+        "position": 265,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 111601,
+        "japanese": "ノゾミ（クリスマス）",
+        "english": "Nozomi (Holiday)",
+        "position": 418,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 111701,
+        "japanese": "イリヤ（クリスマス）",
+        "english": "Illya (Holiday)",
+        "position": 255,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 113101,
+        "japanese": "ルカ（サマー）",
+        "english": "",
+        "position": 192,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 113301,
+        "japanese": "ナナカ（サマー）",
+        "english": "",
+        "position": 468,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 113401,
+        "japanese": "ハツネ（サマー）",
+        "english": "",
+        "position": 567,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 113701,
+        "japanese": "アカリ（エンジェル）",
+        "english": "",
+        "position": 530,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 113801,
+        "japanese": "ヨリ（エンジェル）",
+        "english": "",
+        "position": 531,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 115001,
+        "japanese": "ネネカ（ニューイヤー）",
+        "english": "",
+        "position": 562,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 115601,
+        "japanese": "ユイ（儀装束）",
+        "english": "",
+        "position": 578,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 116201,
+        "japanese": "クロエ（聖学祭）",
+        "english": "",
+        "position": 184,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 116401,
+        "japanese": "ユニ（聖学祭）",
+        "english": "",
+        "position": 808,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 116701,
+        "japanese": "アオイ（作業服）",
+        "english": "",
+        "position": 527,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 116801,
+        "japanese": "タマキ（作業服）",
+        "english": "",
+        "position": 216,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 117001,
+        "japanese": "エリコ（サマー）",
+        "english": "",
+        "position": 407,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 117101,
+        "japanese": "シズル（サマー）",
+        "english": "",
+        "position": 163,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 117301,
+        "japanese": "チカ（サマー）",
+        "english": "",
+        "position": 520,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 117901,
+        "japanese": "スズナ（ハロウィン）",
+        "english": "",
+        "position": 761,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 118001,
+        "japanese": "クレジッタ",
+        "english": "",
+        "position": 751,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 118101,
+        "japanese": "ランファ",
+        "english": "",
+        "position": 782,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 118201,
+        "japanese": "ミソラ",
+        "english": "",
+        "position": 730,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 119001,
+        "japanese": "イオ（ノワール）",
+        "english": "",
+        "position": 714,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 119101,
+        "japanese": "クウカ（ノワール）",
+        "english": "",
+        "position": 143,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 119901,
+        "japanese": "ミヤコ（クリスマス）",
+        "english": "",
+        "position": 302,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 120801,
+        "japanese": "ルカ（ニューイヤー）",
+        "english": "",
+        "position": 193,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 120901,
+        "japanese": "イリヤ（ニューイヤー）",
+        "english": "",
+        "position": 424,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 121401,
+        "japanese": "ミサキ（ステージ）",
+        "english": "",
+        "position": 742,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 121601,
+        "japanese": "イノリ（怪盗）",
+        "english": "",
+        "position": 292,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 121901,
+        "japanese": "アンナ（パイレーツ）",
+        "english": "",
+        "position": 293,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 122301,
+        "japanese": "ヴァンピィ",
+        "english": "",
+        "position": 564,
+        "place": 2,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 122501,
+        "japanese": "レイ（サマー）",
+        "english": "",
+        "position": 250,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 122701,
+        "japanese": "キョウカ（サマー）",
+        "english": "",
+        "position": 812,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 122901,
+        "japanese": "ミミ（サマー）",
+        "english": "",
+        "position": 361,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 123001,
+        "japanese": "アメス",
+        "english": "",
+        "position": 746,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 123901,
+        "japanese": "マツリ（ワイルド）",
+        "english": "",
+        "position": 183,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 124001,
+        "japanese": "アカリ（クリスマス）",
+        "english": "",
+        "position": 438,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 124101,
+        "japanese": "ヨリ（クリスマス）",
+        "english": "",
+        "position": 433,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 124201,
+        "japanese": "ジュン（クリスマス）",
+        "english": "",
+        "position": 144,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 124501,
+        "japanese": "ホマレ（ニューイヤー）",
+        "english": "",
+        "position": 707,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 124801,
+        "japanese": "ノゾミ（リベレイター）",
+        "english": "",
+        "position": 423,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 124901,
+        "japanese": "カヤ（リベレイター）",
+        "english": "",
+        "position": 170,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 125001,
+        "japanese": "ムイミ（リベレイター）",
+        "english": "",
+        "position": 221,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 125201,
+        "japanese": "モニカ（カフェ）",
+        "english": "",
+        "position": 463,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 125401,
+        "japanese": "シオリ（レンジャー）",
+        "english": "",
+        "position": 710,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 125501,
+        "japanese": "ジータ（ウォーロック）",
+        "english": "",
+        "position": 443,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 126101,
+        "japanese": "プレシア（フォールン）",
+        "english": "",
+        "position": 480,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 126201,
+        "japanese": "イリヤ（儀装束）",
+        "english": "",
+        "position": 568,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 126401,
+        "japanese": "クローチェ",
+        "english": "",
+        "position": 373,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 126501,
+        "japanese": "ライラエル",
+        "english": "",
+        "position": 740,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 126601,
+        "japanese": "ネネカ（サマー）",
+        "english": "",
+        "position": 650,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 127201,
+        "japanese": "キャル（編入生）",
+        "english": "",
+        "position": 804,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 127601,
+        "japanese": "ルカ（サラサリア）",
+        "english": "",
+        "position": 157,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 127801,
+        "japanese": "ヴルム",
+        "english": "",
+        "position": 706,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 128001,
+        "japanese": "クレジッタ（クリスマス）",
+        "english": "",
+        "position": 723,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 128401,
+        "japanese": "ハツネ（ニューイヤー）",
+        "english": "",
+        "position": 801,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 128501,
+        "japanese": "カスミ（ニューイヤー）",
+        "english": "",
+        "position": 739,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 128901,
+        "japanese": "ユイ（アストラル）",
+        "english": "",
+        "position": 772,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129001,
+        "japanese": "エリス",
+        "english": "",
+        "position": 800,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129301,
+        "japanese": "ユニ（ウィンター）",
+        "english": "",
+        "position": 708,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129501,
+        "japanese": "チエル（ウィンター）",
+        "english": "",
+        "position": 247,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129601,
+        "japanese": "アネモネ",
+        "english": "",
+        "position": 550,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129701,
+        "japanese": "ネフィ＝ネラ",
+        "english": "",
+        "position": 540,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129801,
+        "japanese": "マコト（コマンダー）",
+        "english": "",
+        "position": 269,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129901,
+        "japanese": "エリコ（コマンダー）",
+        "english": "",
+        "position": 294,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 130101,
+        "japanese": "ワカナ",
+        "english": "",
+        "position": 535,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 130201,
+        "japanese": "フブキ",
+        "english": "",
+        "position": 371,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 130701,
+        "japanese": "キョウカ（スプリング）",
+        "english": "",
+        "position": 563,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 130801,
+        "japanese": "スズメ（スプリング）",
+        "english": "",
+        "position": 558,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 131001,
+        "japanese": "マホ（ドリームパーク）",
+        "english": "",
+        "position": 702,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 131101,
+        "japanese": "ネア（サマー）",
+        "english": "",
+        "position": 165,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 131601,
+        "japanese": "リリ（サマー）",
+        "english": "",
+        "position": 399,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 131701,
+        "japanese": "アメス（サマー）",
+        "english": "",
+        "position": 743,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 131901,
+        "japanese": "エミリア（サマー）",
+        "english": "",
+        "position": 725,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 132001,
+        "japanese": "エキドナ（サマー）",
+        "english": "",
+        "position": 775,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 132101,
+        "japanese": "レム（サマー）",
+        "english": "",
+        "position": 146,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 132201,
+        "japanese": "ノゾミ（アルケミスト）",
+        "english": "",
+        "position": 721,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 132301,
+        "japanese": "ルイズマリー",
+        "english": "",
+        "position": 754,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 132801,
+        "japanese": "ライラエル（クリスマス）",
+        "english": "",
+        "position": 750,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133001,
+        "japanese": "グレイス",
+        "english": "",
+        "position": 234,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133101,
+        "japanese": "ヴァイオレット",
+        "english": "",
+        "position": 154,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133501,
+        "japanese": "サレン（ニューイヤー）",
+        "english": "",
+        "position": 718,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133601,
+        "japanese": "メドゥーサ",
+        "english": "",
+        "position": 445,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133701,
+        "japanese": "ラビリスタ（アルファ）",
+        "english": "",
+        "position": 717,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133801,
+        "japanese": "ネネカ（アルファ）",
+        "english": "",
+        "position": 759,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133901,
+        "japanese": "クリスティーナ（アルファ）",
+        "english": "",
+        "position": 228,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134001,
+        "japanese": "フィオ",
+        "english": "",
+        "position": 746,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134301,
+        "japanese": "ランファ（儀装束）",
+        "english": "",
+        "position": 778,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134401,
+        "japanese": "チカ（儀装束）",
+        "english": "",
+        "position": 773,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134501,
+        "japanese": "クローチェ（エアリアル）",
+        "english": "",
+        "position": 719,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134601,
+        "japanese": "アオイ（パイロット）",
+        "english": "",
+        "position": 526,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134701,
+        "japanese": "ホウオウ",
+        "english": "",
+        "position": 490,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134801,
+        "japanese": "ツムギ（ジオ・ゲヘナ）",
+        "english": "",
+        "position": 485,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135001,
+        "japanese": "エリス（サマー）",
+        "english": "",
+        "position": 785,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135101,
+        "japanese": "シェフィ（サマー）",
+        "english": "",
+        "position": 143,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135201,
+        "japanese": "プレシア（サマー）",
+        "english": "",
+        "position": 548,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135301,
+        "japanese": "クリア（サマー）",
+        "english": "",
+        "position": 413,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135401,
+        "japanese": "アネモネ（サマー）",
+        "english": "",
+        "position": 553,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135501,
+        "japanese": "アイラ",
+        "english": "",
+        "position": 213,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135601,
+        "japanese": "シナツ",
+        "english": "",
+        "position": 198,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135701,
+        "japanese": "ヒヨリ（サラサリア）",
+        "english": "",
+        "position": 291,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135801,
+        "japanese": "ユキノ",
+        "english": "",
+        "position": 830,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135901,
+        "japanese": "サツキ",
+        "english": "",
+        "position": 219,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 136001,
+        "japanese": "アラクネ",
+        "english": "",
+        "position": 732,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 136101,
+        "japanese": "サクラ",
+        "english": "",
+        "position": 432,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 137101,
+        "japanese": "ニノン（サマー）",
+        "english": "",
+        "position": 566,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 137401,
+        "japanese": "カスミ（シスター）",
+        "english": "",
+        "position": 688,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 180301,
+        "japanese": "レイ（プリンセス）",
+        "english": "",
+        "position": 377,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 180601,
+        "japanese": "キャル（プリンセス）",
+        "english": "",
+        "position": 747,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 180801,
+        "japanese": "ミソギ＆ミミ＆キョウカ",
+        "english": "",
+        "position": 465,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 181101,
+        "japanese": "シズル＆リノ",
+        "english": "",
+        "position": 551,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 181201,
+        "japanese": "シェフィ（プリンセス）",
+        "english": "",
+        "position": 368,
+        "place": 2,
+        "maxRarity": 5
+      }
+    ]
+  }
+}
