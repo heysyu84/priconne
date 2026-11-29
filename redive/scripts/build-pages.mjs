@@ -38,9 +38,10 @@ export function buildRedivePages(output,{legacyHtml}={}){
   const lab=path.join(output,'aikurumi-lab');
   fs.rmSync(lab,{recursive:true,force:true});
   fs.mkdirSync(lab,{recursive:true});
-  const reviewFiles=fs.readdirSync(path.join(root,'public')).filter(name=>name.startsWith('aikurumi-')&&name!=='aikurumi-lab.html');
+  const reviewFiles=fs.readdirSync(path.join(root,'public'),{withFileTypes:true}).filter(item=>item.isFile()&&item.name.startsWith('aikurumi-')&&item.name!=='aikurumi-lab.html').map(item=>item.name);
   for(const name of [...reviewFiles,'tactic-parser.mjs','tactic-set-state.mjs'])fs.copyFileSync(path.join(root,'public',name),path.join(lab,name));
   fs.copyFileSync(path.join(root,'public/aikurumi-lab.html'),path.join(lab,'index.html'));
+  fs.cpSync(path.join(root,'public/aikurumi-months'),path.join(lab,'aikurumi-months'),{recursive:true});
   // This is an asset directory, not a second application entry point.
   fs.rmSync(path.join(compact,'index.html'),{force:true});
   if(legacyHtml){

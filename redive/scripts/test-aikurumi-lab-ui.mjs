@@ -3,7 +3,11 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createExternalReview} from '../public/aikurumi-review-ui.mjs';
 const load=n=>JSON.parse(readFileSync(new URL('../public/'+n,import.meta.url),'utf8'));
-const files={'aikurumi-snapshot-stage3.json':load('aikurumi-snapshot-stage3.json'),'aikurumi-snapshot.json':load('aikurumi-snapshot.json'),'aikurumi-youtube-candidates.json':load('aikurumi-youtube-candidates.json')};
+const files={'index.json':{schema:'nyang-external-months-v1',months:[{
+ month:'2026-11',stage3:'aikurumi-snapshot-stage3.json',stage4:'aikurumi-snapshot.json',youtube:'aikurumi-youtube-candidates.json'}]},
+ 'aikurumi-snapshot-stage3.json':load('aikurumi-snapshot-stage3.json'),
+ 'aikurumi-snapshot.json':load('aikurumi-snapshot.json'),
+ 'aikurumi-youtube-candidates.json':load('aikurumi-youtube-candidates.json')};
 function fixture(admin=false){
  const requests=[],writes=[],root={isConnected:true,innerHTML:'',addEventListener(){},querySelector(){return null;}};
  const workspace=createExternalReview({getContext:()=>({canEdit:admin,seasons:{'2026-11':{tactics:[],recommendations:[]}}}),onApply:admin?async entries=>{writes.push(entries);return {message:'적용 완료'};}:null,
@@ -11,7 +15,7 @@ function fixture(admin=false){
  workspace.mount(root);return {workspace,root,requests,writes};
 }
 test('loading the screen automatically reads both stages and fetched YouTube TL without pasted descriptions',async()=>{
- const {workspace,root,requests}=fixture();await workspace.load();assert.equal(requests.length,3);
+ const {workspace,root,requests}=fixture();await workspace.load();assert.equal(requests.length,4);
  assert.match(root.innerHTML,/유튜브 설명란/);assert.match(root.innerHTML,/69/);assert.match(root.innerHTML,/기대딜/);assert.match(root.innerHTML,/택틱 조건/);
  const item=workspace.items.find(i=>i.candidate?.rows?.length);assert.ok(item);workspace.selected=item.key;
  assert.ok(workspace.detailView(item).includes(item.candidate.rows[0].text));
@@ -73,7 +77,7 @@ test('editing a reviewed condition clears verification and does not silently app
 });
 test('video grouping and stage-3 solver lead back to specific reviewed source links',async()=>{
  const {workspace,root}=fixture();await workspace.load();assert.match(workspace.videoView(),/3단계/);assert.match(workspace.videoView(),/4단계/);
- workspace.view='compose';workspace.draw();assert.match(root.innerHTML,/<p>2026\.11 · 3단계<\/p>/);
+ workspace.view='compose';workspace.draw();assert.match(root.innerHTML,/<p>2026\.11 · 3단계 · 손컨 제외<\/p>/);
  assert.match(workspace.composeView(),/풀오토 · 1~5넴 캐릭터 중복 없는 조합/);assert.equal(workspace.solutions[0].length,5);assert.ok(workspace.solutions[0].every(Boolean));
  for(const solution of workspace.solutions){
   assert.ok(solution.every(item=>item.stage===3&&item.operation==='full-auto'));
