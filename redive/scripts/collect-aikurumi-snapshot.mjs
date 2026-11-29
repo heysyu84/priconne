@@ -3,8 +3,11 @@
 // This script never connects to the Nyang clan database or live tactic storage.
 import fs from 'node:fs/promises';
 import {createHash} from 'node:crypto';
+import {classifySourceTactic} from '../public/aikurumi-operation-types.mjs';
 const month=process.argv[2]||'2025-10';
 const stage=Number(process.argv[3]||6);
+const monthly=process.argv.includes('--monthly');
+if(monthly&&![3,6].includes(stage))throw Error('Monthly review only supports JP stages 3 and 6');
 if(!/^20\d\d-(0[1-9]|1[0-2])$/.test(month)||![1,2,3,4,5,6].includes(stage))
   throw Error('Use a valid JP YYYY-MM and stage 1-6');
 const origin='https://aikurumi.cn/api';
@@ -41,9 +44,9 @@ const snapshot={
    remarks:safe(t.remarks),exRemarks:safe(t.exRemarks),
    charas:(t.charas||[]).map(c=>({prefabId:Number(c.prefabId),unitName:safe(c.unitName),
       currentRarity:c.currentRarity??c.rarity,rank:c.rank})),
-   links:(t.links||[]).map((l,index)=>({index:Number.isInteger(Number(l.index))?Number(l.index):index,
+   links:(t.links||[]).filter(l=>!monthly||['full-auto','semi-auto'].includes(classifySourceTactic(t,l).operation)).map((l,index)=>({index:Number.isInteger(Number(l.index))?Number(l.index):index,
      name:safe(l.name),link:safe(l.link),remarks:safe(l.remarks),damage:l.damage,type:l.type}))
-  }))
+  })).filter(t=>!monthly||t.links.length>0)
  }))
 };
 const unitMap=JSON.parse(await fs.readFile(new URL('../data/character-unit-map.json',import.meta.url),'utf8'));
@@ -55,8 +58,10 @@ snapshot.characterData={
 };
 const total=snapshot.bosses.reduce((sum,b)=>sum+b.tasks.length,0);
 if(!total||total>1000)throw Error('Unreasonable tactic count '+total);
-const filename=stage===3?'../public/aikurumi-snapshot-stage3.json':stage===6?'../public/aikurumi-snapshot.json':
+const filename=monthly?'../public/aikurumi-months/'+snapshot.krMonth+'/'+(stage===3?'stage3':'stage4')+'.json':
+  stage===3?'../public/aikurumi-snapshot-stage3.json':stage===6?'../public/aikurumi-snapshot.json':
   '../public/aikurumi-snapshot-stage'+stage+'.json';
+if(monthly)await fs.mkdir(new URL('../public/aikurumi-months/'+snapshot.krMonth+'/',import.meta.url),{recursive:true});
 await fs.writeFile(new URL(filename,import.meta.url),
   JSON.stringify(snapshot,null,2)+'\n','utf8');
 console.log('Snapshot prepared',JSON.stringify({jpMonth:month,krMonth:snapshot.krMonth,
