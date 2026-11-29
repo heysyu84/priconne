@@ -116,7 +116,7 @@ function oldResumeArchive(){
  return intro+'<dl class="archive-totals"><div><dt>클랜 순위</dt><dd>'+recordRank(d.clanRank,d.rankLabel)+'</dd></div><div><dt>'+(personal?'보관 기록 점수':'총 인게임 점수')+'</dt><dd>'+recordNumber(d.totals.game)+'</dd></div><div><dt>'+(personal?'보관 인원':'참가')+'</dt><dd>'+(Number.isFinite(d.memberCount)?d.memberCount+'명':personal?d.members.length+'명':'—')+'</dd></div><div><dt>공격</dt><dd>'+(d.coverage==='summary'?'—':d.logs.length+'건')+'</dd></div></dl>'+recordMonthTable()+stats+oldResumeLink(d);
 }
 const recordBaseSwitchMonth=switchMonthTo;
-switchMonthTo=(key,archive=true)=>{if(data.seasons[key]){oldResumeRequest++;oldResumeMonth='';oldResumeData=null;}return recordBaseSwitchMonth(key,archive);};
+switchMonthTo=(key,archive=true,showRates=false)=>{if(data.seasons[key]){oldResumeRequest++;oldResumeMonth='';oldResumeData=null;}return recordBaseSwitchMonth(key,archive,showRates);};
 const oldResumeBaseArchive=completeArchive;
 completeArchive=()=>{
  if(oldResumeMonth)return oldResumeArchive();
