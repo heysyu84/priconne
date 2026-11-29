@@ -1,0 +1,14 @@
+{
+  "schema": "nyang-external-months-v1",
+  "source": "aikurumi.cn",
+  "offsetMonths": 13,
+  "months": [
+    {
+      "month": "2026-11",
+      "stage3": "aikurumi-snapshot-stage3.json",
+      "stage4": "aikurumi-snapshot.json",
+      "youtube": "aikurumi-youtube-candidates.json",
+      "source": "legacy"
+    }
+  ]
+}

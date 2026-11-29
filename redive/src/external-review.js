@@ -17,7 +17,7 @@ async function mountExternalReview(){
  const root=document.getElementById('external-tactic-review');
  if(!root||!adminMode()||ui.section!=='tactics'||ui.tabs.tactics!=='review')return;
  try{
-  externalReviewLoading??=Promise.all([import('./aikurumi-review-ui.mjs?v=20261107-record-controls01'),import('./aikurumi-review-model.mjs?v=20261107-record-controls01')]);
+  externalReviewLoading??=Promise.all([import('./aikurumi-review-ui.mjs?v=20261129-external-months01'),import('./aikurumi-review-model.mjs?v=20261129-external-months01')]);
   const [uiModule,model]=await externalReviewLoading;externalReviewModule=model;
   if(!adminMode()||document.getElementById('external-tactic-review')!==root)return;
   externalReviewController??=uiModule.createExternalReview({getContext:externalReviewContext,
@@ -30,7 +30,7 @@ async function applyExternalReviewedTactics(entries){
  if(!externalReviewModule||!Array.isArray(entries)||!entries.length||entries.length>5)throw Error('적용할 택틱을 확인해 주세요.');
  const frozen=structuredClone(entries),months=[...new Set(frozen.map(e=>e.item.month))];
  if(months.length!==1||!/^20\d{2}-(0[1-9]|1[0-2])$/.test(months[0])||new Set(frozen.map(e=>e.item.sourceKey)).size!==frozen.length)throw Error('적용 월과 택틱을 확인해 주세요.');
- for(const {item,draft}of frozen){const errors=externalReviewModule.validateReviewDraft(item,draft);if(errors.length)throw Error(errors[0]);}
+ for(const {item,draft}of frozen){if(!['full-auto','semi-auto'].includes(item.operation))throw Error('손컨·간단손컨은 외부 택틱 적용 대상이 아닙니다.');const errors=externalReviewModule.validateReviewDraft(item,draft);if(errors.length)throw Error(errors[0]);}
  flushGrid();
  if(syncState.started){
   if(syncState.inFlight)throw Error('진행 중인 저장이 끝난 뒤 다시 적용해 주세요.');
