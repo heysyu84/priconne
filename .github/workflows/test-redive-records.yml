@@ -41,6 +41,7 @@ jobs:
           node redive/scripts/check-inline-logs.mjs
           node redive/scripts/test-transcend-carry-bonus.mjs
           node redive/scripts/check-no-duplicate-entry-prompt.mjs
+          node redive/scripts/test-aikurumi-monthly.mjs
           node redive/scripts/check-ui-fixes.mjs
           node redive/scripts/check-usability.mjs
 

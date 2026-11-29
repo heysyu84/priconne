@@ -1,0 +1,61 @@
+name: Refresh monthly external tactics (auto and semi-auto only)
+on:
+  workflow_dispatch:
+    inputs:
+      month:
+        description: 'Optional Korean target month (YYYY-MM); blank updates current and next'
+        required: false
+        type: string
+  schedule:
+    - cron: '15 3 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/collect-aikurumi-monthly.yml'
+      - 'redive/scripts/collect-aikurumi-monthly.mjs'
+      - 'redive/scripts/collect-aikurumi-snapshot.mjs'
+      - 'redive/scripts/publish-aikurumi-monthly.mjs'
+      - 'redive/scripts/refresh-aikurumi-youtube-candidates.mjs'
+permissions:
+  contents: write
+concurrency:
+  group: monthly-external-tactics-main
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      REVIEW_MONTH: ${{ inputs.month || '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Verify collectors
+        run: |
+          node --check redive/scripts/collect-aikurumi-snapshot.mjs
+          node --check redive/scripts/refresh-aikurumi-youtube-candidates.mjs
+          node --check redive/scripts/collect-aikurumi-monthly.mjs
+          node --check redive/scripts/publish-aikurumi-monthly.mjs
+          node redive/scripts/test-aikurumi-monthly.mjs
+      - name: Collect month-scoped read-only snapshots and YouTube TL candidates
+        run: node redive/scripts/collect-aikurumi-monthly.mjs
+      - name: Verify published months and no manual sources
+        run: node redive/scripts/test-aikurumi-monthly.mjs
+      - name: Commit only external read-only monthly snapshots and index
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add redive/public/aikurumi-months docs/compact/aikurumi-months docs/aikurumi-lab/aikurumi-months
+          if ! git diff --cached --quiet; then
+            git commit -m 'data: refresh month-scoped auto and semi-auto tactic previews'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          else
+            echo 'Month-scoped external data unchanged'
+          fi
