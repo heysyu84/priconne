@@ -52,7 +52,9 @@ function refreshSharedStatus(){
 }
 function applySharedDocument(document,{initial=false}={}){
   const latest=document.seasons[document.activeMonth]?document.activeMonth:Object.keys(document.seasons).sort().at(-1);
-  const month=ui.section==='records'&&document.seasons[ui.month]?ui.month:latest;
+  const pinned=selectedViewMonth&&document.seasons[selectedViewMonth]?selectedViewMonth:null;
+  if(selectedViewMonth&&!pinned)selectedViewMonth=null;
+  const month=pinned||(ui.section==='records'&&document.seasons[ui.month]?ui.month:latest);
   const followLatest=initial||month!==ui.month||data.settings.defaultDayMode!=='manual'&&ui.day===currentBattleDay();
   for(const key of ['members','characters','history','awards','communityLinks','seasons','importedSource','siteCopy','futureOverrides','referenceVersion'])data[key]=document[key]===undefined?undefined:structuredClone(document[key]);
   ui.month=month;data.activeMonth=month;data.pinHash=null;

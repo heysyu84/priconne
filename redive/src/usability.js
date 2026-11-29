@@ -115,7 +115,7 @@ completeRates=()=>{
   const tenThousands=value=>Math.round(Number(value)/10000).toLocaleString('ko-KR');
   const topRows=Array.from({length:data.rules.samples},(_,i)=>`<tr><th>${i+1}위</th>${tops.map(t=>`<td class="right numeric">${t.samples[i]?tenThousands(t.samples[i].damage):'—'}</td>`).join('')}</tr>`);
   for(const key of ['mean','corrected'])topRows.push(`<tr class="average-row"><th>${key==='mean'?'평균':'보정 평균'}</th>${tops.map(t=>`<td class="right numeric">${t[key]?tenThousands(Math.round(t[key])):'—'}</td>`).join('')}</tr>`);
-  return boardSection('단계별 보스 기여도 배율',rowTable(['단계',...data.bossSettings.map(b=>b.id+'넴')],factors,'coefficient-table exact-table compact-rate-table'),simpleButton('보정률 '+Math.round(data.rules.factor*100)+'%','v2-factor'))+boardSection('4단계 상위 기록',`<div class="table-tools single-line"><span>상위 ${data.rules.samples}건 · 단위: 만</span><span>기준 기여도 ${nf(data.rules.baseline)}</span></div>`+rowTable(['순위',...data.bossSettings.map(b=>b.id+'넴')],topRows,'top-damage-table exact-table compact-rate-table'));
+  return boardSection(ui.month.replace('-','.')+' 단계별 보스 기여도 배율',rowTable(['단계',...data.bossSettings.map(b=>b.id+'넴')],factors,'coefficient-table exact-table compact-rate-table'),simpleButton('보정률 '+Math.round(data.rules.factor*100)+'%','v2-factor'))+boardSection('4단계 상위 기록',`<div class="table-tools single-line"><span>상위 ${data.rules.samples}건 · 단위: 만</span><span>기준 기여도 ${nf(data.rules.baseline)}</span></div>`+rowTable(['순위',...data.bossSettings.map(b=>b.id+'넴')],topRows,'top-damage-table exact-table compact-rate-table'));
 };
 const archiveWithDetails=completeArchive;
 completeArchive=()=>{
