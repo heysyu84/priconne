@@ -1,4 +1,4 @@
-import {createExternalReview} from './aikurumi-review-ui.mjs?v=20261130-external-next-month01';
+import {createExternalReview} from './aikurumi-review-ui.mjs?v=20261130-exclusion-state01';
 // Registration is supplied only by the authenticated main application.
 let bossNames={};
 const review=createExternalReview({getContext:()=>({bossNames})});

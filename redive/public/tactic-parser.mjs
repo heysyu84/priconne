@@ -404,14 +404,17 @@ export function convertForeignTactic(raw, koreanNames=[], foreignNames=[], bossN
    rows.splice(i,2,merged);rowCommands.set(merged,commands);i--;
  }
  // Shorten a simultaneous four-member command only after once-only folding.
- // Keep ordered actions and the excluded member's persistent SET state intact.
+ // Exclusion shorthand sets the omitted member to the opposite flag. Use it
+ // only when that agrees with the actual snapshot, and keep ordered actions.
  for(const row of rows){
    const commands=rowCommands.get(row);if(!commands?.length)continue;
    const compact=commands.map(command=>{
      const match=command.match(/^(.+?) (ON|OFF|SET)$/);if(!match)return command;
      const slots=match[1].split(/,\s*/).map(name=>label.indexOf(name));
      if(slots.length!==4||new Set(slots).size!==4||slots.some(slot=>slot<0)||new Set(label).size!==5)return command;
-     return label.find((_,slot)=>!slots.includes(slot))+' 제외 '+match[2];
+     const excluded=label.findIndex((_,slot)=>!slots.includes(slot));
+     if(row.checked[excluded] !== (match[2]==='OFF'))return command;
+     return label[excluded]+' 제외 '+match[2];
    });
    const instruction=compact.join(', ');
    if(instruction!==row.instruction){row.text=row.text.slice(0,-row.instruction.length)+instruction;row.instruction=instruction;}

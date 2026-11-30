@@ -105,6 +105,27 @@ test('explicit four-member commands and arrow masks share exclusion formatting',
  }
 });
 
+test('four-member changes retain explicit names when the excluded state is not the opposite flag',()=>{
+ const party=['A','B','C','D','E'];
+ for(const [start,command,expected]of [
+  ['○○✕○○','OFF',[false,false,false,false,false,true]],
+  ['✕✕○✕✕','ON',[true,true,true,true,true,true]]
+ ]){
+  const result=convertForeignTactic('1:30 '+start+' AUTO ON\n0:30 A、B、D、E '+command,party);
+  assert.doesNotMatch(result.rows[1].instruction,/제외/);
+  assert.deepEqual(result.rows[1].checked,expected);
+ }
+});
+
+test('AUTO ON precedes OFF by default while an explicit source sequence keeps its order',()=>{
+ const party=['A','B','C','D','E'];
+ const normal=convertForeignTactic('1:30 全SET AUTO OFF\n0:30 A OFF AUTO ON',party);
+ assert.equal(normal.rows[1].instruction,'AUTO 온, A OFF');
+ const ordered=convertForeignTactic('1:30 全SET AUTO OFF\n0:30 A OFF → AUTO ON',party);
+ assert.equal(ordered.rows[1].instruction,'A OFF, AUTO 온');
+ assert.deepEqual(ordered.rows[1].checked,normal.rows[1].checked);
+});
+
 test('exclusion formatting preserves once-only precedence, explicit order and actual changed targets',()=>{
  const party=['A','B','C','D','E'];
  const once=convertForeignTactic('1:30 全OFF AUTO OFF\n0:59 E ○○○○○\nC ○○✕○○',party);

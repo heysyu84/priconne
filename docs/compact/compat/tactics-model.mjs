@@ -1,6 +1,6 @@
 import { makeId } from './roster.mjs';
 import { shiftTimeline } from './engine.mjs';
-import {commandState,recalculateSetRows,restateSetRows} from '../tactic-set-state.mjs?v=20261031-set32fix01';
+import {commandState,recalculateSetRows,restateSetRows} from '../tactic-set-state.mjs?v=20261130-exclusion-state01';
 export {commandState};
 
 export const CARRY_GROUP = '이월 택틱';

@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import {commandState,recalculateSetRows,restateSetRows,repairExcludedSetRows} from '../public/tactic-set-state.mjs';
 import {commandState as workspaceCommand,recalculateTacticRows,restateTacticRows} from '../public/compat/tactics-model.mjs';
 import {convertForeignTactic} from '../public/tactic-parser.mjs';
+import {runtimeFixture} from './runtime-fixture.mjs';
 
 const party=['바이올렛','캬루','스미레(바이올렛)','수레시아','수리아'];
 const bits=values=>values.map(Boolean);
@@ -44,15 +45,54 @@ test('editing one row recalculates downstream auto rows, but respects checked ov
   assert.deepEqual(rows[3].checked,bits([1,1,1,1,1,1]));
 });
 
-test('short exclusion commands preserve the named member for both starting states and AUTO settings',()=>{
- for(let excluded=0;excluded<5;excluded++)for(const enabled of [false,true])for(const excludedState of [false,true]){
-  const before=Array(6).fill(!enabled);before[excluded]=excludedState;
-  const expected=Array(6).fill(enabled);expected[excluded]=excludedState;expected[5]=before[5];
+test('exclusion commands establish the opposite named SET state independently of the preceding flags',()=>{
+ for(let excluded=0;excluded<5;excluded++)for(const enabled of [false,true])for(let mask=0;mask<32;mask++)for(const auto of [false,true]){
+  const before=[...Array.from({length:5},(_,i)=>!!(mask&(1<<i))),auto];
+  const expected=Array(6).fill(enabled);expected[excluded]=!enabled;expected[5]=auto;
   const line=party[excluded]+' 제외 '+(enabled?'ON':'OFF');
   assert.deepEqual(commandState(line,before,party),expected,line);
   assert.deepEqual(workspaceCommand(line,before,party),expected,line);
  }
  assert.deepEqual(commandState('스미레(바이올렛) 후 캬루 한번만, 캬루 제외 SET, AUTO ON',[],party),bits([1,0,1,1,1,1]));
+});
+
+test('Arachne exclusion turns Arachne ON from an OFF state and repairs later automatic rows',()=>{
+ const names=['아라크네','네피','봉황','크리스','나나'];
+ assert.deepEqual(commandState('0:09 크리스 후 아라크네 제외 OFF, AUTO 오프',bits([0,0,0,0,0,1]),names),bits([1,0,0,0,0,0]));
+ assert.deepEqual(commandState('AUTO 온, 전부 OFF (아라크네 제외)',[],names),bits([1,0,0,0,0,1]));
+ assert.deepEqual(commandState('AUTO 온, 아라크네, 네피 제외 OFF',[],names),bits([1,1,0,0,0,1]));
+ assert.deepEqual(commandState('AUTO 오프, 아라크네 제외 SET',bits([1,1,1,1,1,1]),names),bits([0,1,1,1,1,0]));
+ const rows=[
+  {text:'AUTO 온, 나나, 크리스, 봉황 SET',checked:bits([0,0,1,1,1,1]),manualChecks:false},
+  {text:'0:09 크리스 후 아라크네 제외 OFF, AUTO 오프',checked:bits([0,0,0,0,0,0]),manualChecks:false},
+  {text:'0:02 아라크네 후 봉황, 네피 ON',checked:bits([0,1,1,0,0,0]),manualChecks:false},
+  {text:'ㄴ 네피 후 나나, 크리스 ON',checked:bits([0,1,1,1,1,0]),manualChecks:false}
+ ];
+ assert.equal(repairExcludedSetRows(rows,names),3);
+ assert.deepEqual(rows.slice(1).map(r=>r.checked),[
+  [1,0,0,0,0,0],[1,1,1,0,0,0],[1,1,1,1,1,0]
+ ].map(bits));
+ assert.equal(repairExcludedSetRows(rows,names),0);
+});
+
+test('editing an Arachne exclusion updates the visible checkboxes immediately',()=>{
+ const app=runtimeFixture(),data=app.get(),tactic=structuredClone(data.tactics[0]);
+ tactic.id='arachne-edit';tactic.party=['아라크네','네피','봉황','크리스','나나'];
+ tactic.rows=[
+  {id:'start',text:'AUTO 온, 나나, 크리스, 봉황 SET',checked:bits([0,0,1,1,1,1]),manualChecks:false},
+  {id:'edit',text:'0:09 크리스 후 전부 OFF',checked:bits([0,0,0,0,0,1]),manualChecks:true},
+  {id:'next',text:'0:02 아라크네 후 봉황, 네피 ON',checked:bits([0,1,1,0,0,1]),manualChecks:false}
+ ];
+ data.tactics=[tactic];data.settings.editable=true;app.ui.selectedTactic=tactic.id;
+ const boxes=tactic.rows.flatMap(row=>Array.from({length:6},(_,column)=>({dataset:{row:row.id,column:String(column)},checked:false})));
+ const field={dataset:{input:'v2-row-text',row:'edit'},value:'0:09 크리스 후 아라크네 제외 OFF, AUTO 오프',
+  closest:()=>({querySelectorAll:()=>boxes})};
+ const handler=app.listeners.input.find(fn=>String(fn).includes('legacyTools.replaceTacticRowText'));assert.ok(handler);
+ handler({target:field});
+ assert.deepEqual(tactic.rows[1].checked,bits([1,0,0,0,0,0]));
+ assert.deepEqual(tactic.rows[2].checked,bits([1,1,1,0,0,0]));
+ assert.deepEqual(boxes.filter(b=>b.dataset.row==='edit').map(b=>b.checked),bits([1,0,0,0,0,0]));
+ assert.equal(tactic.rows[1].manualChecks,false);
 });
 
 test('converted exclusion rows retain identical SET flags when the workspace recalculates them',()=>{

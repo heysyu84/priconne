@@ -1,7 +1,7 @@
 // Read-only bridge from an Aikurumi task/link into the Nyang tactic editor format.
 // The operator must separately approve registration; this module never writes site data.
 import {splitAikurumiTimeline} from './aikurumi-tactic-preprocess.mjs';
-import {convertForeignTactic} from './tactic-parser.mjs?v=20261030-except01';
+import {convertForeignTactic} from './tactic-parser.mjs?v=20261130-exclusion-state01';
 import {resolveAikurumiParty} from './aikurumi-character-matcher.mjs?v=20261030-except01';
 
 const string=value=>String(value??'').trim();

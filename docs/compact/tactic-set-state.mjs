@@ -96,7 +96,9 @@ export function commandState(text, previous = [], characters = [], catalog = [])
       // Also support "전부 OFF (캬루 제외)".
       const after = source.slice(end).match(/^\s*[(（]([^()（）]{1,100}제외[^()（）]{0,40})[)）]/u);
       if (after) exceptions.push(...namedSlots(after[1], matcher));
-      for (let i = 0; i < 5; i++) if (!exceptions.includes(i)) state[i] = enabled;
+      // An exclusion describes the complete party state: "A 제외 OFF"
+      // means only A is ON, even when A was OFF on the preceding row.
+      for (let i = 0; i < 5; i++) state[i] = exceptions.includes(i) ? !enabled : enabled;
     } else {
       for (const slot of namedSlots(subject, matcher)) state[slot] = enabled;
     }
