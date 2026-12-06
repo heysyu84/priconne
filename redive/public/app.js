@@ -511,25 +511,13 @@ function workspaceNavigation(archive=false){
   const navigation=early?(tools?`<div class="tactic-controls">${tools}</div>`:''):`<div class="tactic-controls">${tools}<div class="workspace-toolbar">${groups.length?`<div class="workspace-navigation" role="group" aria-label="택틱 분류">${groups.map(([key,name])=>`<button type="button" class="button ${ext.workGroup===key?'selected':''}" data-action="v2-work-group" data-value="${key}" aria-pressed="${ext.workGroup===key}">${name}<span class="count">${workspaceTactics(key).length}</span></button>`).join('')}</div>`:''}<div class="workspace-boss-filters">${bossFilter()}</div></div></div>`;
   return navigation;
 }
-const compactWorkspaceMedia=typeof globalThis.matchMedia==='function'?globalThis.matchMedia('(max-width: 760px)'):null;
-function stageFourCompactWorkspace(){
-  return ui.section==='tactics'&&ui.tabs.tactics==='workspace'&&ext.stage===4&&Boolean(compactWorkspaceMedia?.matches);
-}
-compactWorkspaceMedia?.addEventListener?.('change',()=>{
-  if(ui.section==='tactics'&&ui.tabs.tactics==='workspace'&&ext.stage===4){
-    // Keep the same selected tactic and editing state when the viewport changes.
-    if(ext.workEditing)ext.workspaceCardOpen=true;
-    render();
-  }
-});
 function completeWorkspace(archive=false){
   const navigation=workspaceNavigation(archive),list=workspaceList();
   if(ext.stage===3)return navigation+stage3Lineups(list,archive);
-  if(!archive&&stageFourCompactWorkspace())return navigation+recommendationDistribution()+renderTacticCards(list,false,true);
   const t=list.find(t=>t.id===ui.selectedTactic)||list[0];
   if(t&&ui.selectedTactic!==t.id){ui.selectedTactic=t.id;ui.carry=defaultReceivedTime(t);}
   const emptyMessage=ext.workGroup==='carry'&&carryTimeRange()!=='all'?'해당 시간대의 이월 택틱이 없습니다.':'등록된 택틱이 없습니다.';
-  return navigation+recommendationDistribution()+`<div class="workbench workspace-restored${archive?'':' workspace-stage-four'}"><aside class="work-library ${ui.libraryOpen?'expanded':''}"><div class="sheet-heading"><h2>택틱 목록 <small>${list.length}개</small></h2>${carryTimeFilter()}<button class="text-button mobile-only" data-action="toggle-library" aria-expanded="${ui.libraryOpen}">${ui.libraryOpen?'목록 닫기':'목록 열기'}</button></div><div class="work-list-reference-head" aria-hidden="true"><span>파티 · 전투 정보</span><span>기대딜</span></div><div class="work-list"><div class="work-list-column-heads" aria-hidden="true"><div class="work-list-fields"><span>보스</span><span>캐릭터명</span><span>성급</span><span>손컨</span><span>TP</span><span>기대딜</span></div><span>영상</span></div>${list.map(item=>workspaceListItem(item,t?.id)).join('')||'<p class="no-rows">택틱 없음</p>'}</div></aside><section class="work-editor" style="${t?.boss?bossStyle(t.boss):'--boss:#aeb5c1'}">${t?(archive?readOnlyWorkspaceTactic(t):workEditor(t)):`<p class="no-rows">${emptyMessage}</p>`}</section></div>`;
+  return navigation+recommendationDistribution()+`<div class="workbench workspace-restored"><aside class="work-library ${ui.libraryOpen?'expanded':''}"><div class="sheet-heading"><h2>택틱 목록 <small>${list.length}개</small></h2>${carryTimeFilter()}<button class="text-button mobile-only" data-action="toggle-library" aria-expanded="${ui.libraryOpen}">${ui.libraryOpen?'목록 닫기':'목록 열기'}</button></div><div class="work-list-reference-head" aria-hidden="true"><span>파티 · 전투 정보</span><span>기대딜</span></div><div class="work-list"><div class="work-list-column-heads" aria-hidden="true"><div class="work-list-fields"><span>보스</span><span>캐릭터명</span><span>성급</span><span>손컨</span><span>TP</span><span>기대딜</span></div><span>영상</span></div>${list.map(item=>workspaceListItem(item,t?.id)).join('')||'<p class="no-rows">택틱 없음</p>'}</div></aside><section class="work-editor" style="${t?.boss?bossStyle(t.boss):'--boss:#aeb5c1'}">${t?(archive?readOnlyWorkspaceTactic(t):workEditor(t)):`<p class="no-rows">${emptyMessage}</p>`}</section></div>`;
 }
 function stage3Lineups(list,archive){
   const groups=new Map();
@@ -637,14 +625,10 @@ function carryImportDialog(){openDrawer('이월 시트 가져오기',`<div class
 // This is another view of the workspace's tactics and selection, not a data copy.
 function accordionWorkspace(archive=false){
   const navigation=workspaceNavigation(archive),list=workspaceList();
-  return navigation+renderTacticCards(list,archive);
-}
-function renderTacticCards(list,archive,mobileWorkspace=false){
   const selected=list.find(t=>t.id===ui.selectedTactic);
-  const openKey=mobileWorkspace?'workspaceCardOpen':'accordionOpen';
-  if(!selected)ext[openKey]=false;
+  if(!selected)ext.accordionOpen=false;
   const empty=ext.workGroup==='carry'&&carryTimeRange()!=='all'?'해당 시간대의 이월 택틱이 없습니다.':'등록된 택틱이 없습니다.';
-  return `<section class="tactic-accordion workspace-restored${mobileWorkspace?' workspace-stage-four workspace-stage-four-mobile':''}" aria-label="조합별 택틱"><div class="sheet-heading"><h2>택틱 목록 <small>${list.length}개</small></h2>${carryTimeFilter()}</div><div class="tactic-accordion-list">${list.map((t,index)=>tacticAccordionItem(t,index,!!ext[openKey]&&t.id===selected?.id,archive)).join('')||`<p class="no-rows">${empty}</p>`}</div></section>`;
+  return navigation+`<section class="tactic-accordion workspace-restored" aria-label="조합별 택틱"><div class="sheet-heading"><h2>택틱 목록 <small>${list.length}개</small></h2>${carryTimeFilter()}</div><div class="tactic-accordion-list">${list.map((t,index)=>tacticAccordionItem(t,index,!!ext.accordionOpen&&t.id===selected?.id,archive)).join('')||`<p class="no-rows">${empty}</p>`}</div></section>`;
 }
 function tacticAccordionItem(t,index,open,archive){
   const trigger='tactic-accordion-trigger-'+index,panel='tactic-accordion-panel-'+index;
@@ -1600,20 +1584,15 @@ document.addEventListener('click',async event=>{const button=event.target.closes
  if(action==='v2-toggle-notice'){ext.noticeOpen=!ext.noticeOpen;render();return;}
  if(action==='v2-notice'){if(!ensureEdit())return;openDrawer('택틱 공통 안내',`<div class="field"><label for="combo-notice">안내</label><textarea id="combo-notice" name="notice" rows="10">${X(tacticGuideText())}</textarea></div>`,`<button type="submit" class="button primary">저장</button>`,'',true,'v2-notice');return;}
  if(action==='v2-accordion-tactic'){
-  const mobileWorkspace=stageFourCompactWorkspace();
-  if(ui.section!=='tactics'||(!mobileWorkspace&&ui.tabs.tactics!=='accordion')||!workspaceList().some(t=>t.id===id))return;
-  const openKey=mobileWorkspace?'workspaceCardOpen':'accordionOpen';
-  flushGrid();const closing=ext[openKey]&&ui.selectedTactic===id;
+  if(ui.section!=='tactics'||ui.tabs.tactics!=='accordion'||!workspaceList().some(t=>t.id===id))return;
+  flushGrid();const closing=ext.accordionOpen&&ui.selectedTactic===id;
   if(ui.selectedTactic!==id){ui.selectedTactic=id;ui.carry=defaultReceivedTime(activeTactic());}
-  ext[openKey]=!closing;ext.workEditing=false;ext.rowUndo=[];ext.rowRedo=[];ext.rowSelection=null;
-  render();const trigger=document.getElementById(button.id);
-  trigger?.focus({preventScroll:true});
-  if(mobileWorkspace&&!closing)trigger?.scrollIntoView?.({block:'nearest'});
-  return;
+  ext.accordionOpen=!closing;ext.workEditing=false;ext.rowUndo=[];ext.rowRedo=[];ext.rowSelection=null;
+  render();document.getElementById(button.id)?.focus({preventScroll:true});return;
  }
  if(action==='v2-work-group'){flushGrid();ext.workGroup=value;ext.carryTimeRange='all';ext.workEditing=false;ui.carry=90;render();return;}if(action==='v2-select-tactic'){
   flushGrid();if(ui.selectedTactic!==id){ui.selectedTactic=id;ui.carry=defaultReceivedTime(activeTactic());}
-  ext.workspaceCardOpen=true;ext.workEditing=false;ext.rowUndo=[];ext.rowRedo=[];ext.rowSelection=null;render();return;
+  ext.workEditing=false;ext.rowUndo=[];ext.rowRedo=[];ext.rowSelection=null;render();return;
  }
  if(action==='v2-open-workspace'){const t=tacticById(id);if(t&&!t.deletedAt){closeDrawer();openWorkspaceTactic(t);}return;}
  if(action==='v2-tactic-trash'){nav('tactics','trash');return;}if(action==='v2-back-workspace'){nav('tactics','workspace');return;}
@@ -3175,7 +3154,7 @@ async function applyExternalReviewedTactics(entries){
  return {message:month.replace('-','.')+' · '+prepared.length+'개 '+(updated===prepared.length?'업데이트 완료':'적용 완료')};
 }
 function openWorkspaceTactic(t){
-  flushGrid();ui.selectedTactic=t.id;ui.carry=defaultReceivedTime(t);ext.workspaceCardOpen=true;
+  flushGrid();ui.selectedTactic=t.id;ui.carry=defaultReceivedTime(t);
   ext.stage=t.stage;ext.workGroup=t.hidden?'hidden':t.category==='carry'?'carry':t.category;
   ext.carryTimeRange='all';ext.workEditing=false;
   nav('tactics',ext.stage===3?'stage3':'workspace',{keepMonth:true});

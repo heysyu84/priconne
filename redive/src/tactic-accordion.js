@@ -1,14 +1,10 @@
 // This is another view of the workspace's tactics and selection, not a data copy.
 function accordionWorkspace(archive=false){
   const navigation=workspaceNavigation(archive),list=workspaceList();
-  return navigation+renderTacticCards(list,archive);
-}
-function renderTacticCards(list,archive,mobileWorkspace=false){
   const selected=list.find(t=>t.id===ui.selectedTactic);
-  const openKey=mobileWorkspace?'workspaceCardOpen':'accordionOpen';
-  if(!selected)ext[openKey]=false;
+  if(!selected)ext.accordionOpen=false;
   const empty=ext.workGroup==='carry'&&carryTimeRange()!=='all'?'해당 시간대의 이월 택틱이 없습니다.':'등록된 택틱이 없습니다.';
-  return `<section class="tactic-accordion workspace-restored${mobileWorkspace?' workspace-stage-four workspace-stage-four-mobile':''}" aria-label="조합별 택틱"><div class="sheet-heading"><h2>택틱 목록 <small>${list.length}개</small></h2>${carryTimeFilter()}</div><div class="tactic-accordion-list">${list.map((t,index)=>tacticAccordionItem(t,index,!!ext[openKey]&&t.id===selected?.id,archive)).join('')||`<p class="no-rows">${empty}</p>`}</div></section>`;
+  return navigation+`<section class="tactic-accordion workspace-restored" aria-label="조합별 택틱"><div class="sheet-heading"><h2>택틱 목록 <small>${list.length}개</small></h2>${carryTimeFilter()}</div><div class="tactic-accordion-list">${list.map((t,index)=>tacticAccordionItem(t,index,!!ext.accordionOpen&&t.id===selected?.id,archive)).join('')||`<p class="no-rows">${empty}</p>`}</div></section>`;
 }
 function tacticAccordionItem(t,index,open,archive){
   const trigger='tactic-accordion-trigger-'+index,panel='tactic-accordion-panel-'+index;

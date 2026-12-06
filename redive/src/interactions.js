@@ -15,20 +15,15 @@ document.addEventListener('click',async event=>{const button=event.target.closes
  if(action==='v2-toggle-notice'){ext.noticeOpen=!ext.noticeOpen;render();return;}
  if(action==='v2-notice'){if(!ensureEdit())return;openDrawer('택틱 공통 안내',`<div class="field"><label for="combo-notice">안내</label><textarea id="combo-notice" name="notice" rows="10">${X(tacticGuideText())}</textarea></div>`,`<button type="submit" class="button primary">저장</button>`,'',true,'v2-notice');return;}
  if(action==='v2-accordion-tactic'){
-  const mobileWorkspace=stageFourCompactWorkspace();
-  if(ui.section!=='tactics'||(!mobileWorkspace&&ui.tabs.tactics!=='accordion')||!workspaceList().some(t=>t.id===id))return;
-  const openKey=mobileWorkspace?'workspaceCardOpen':'accordionOpen';
-  flushGrid();const closing=ext[openKey]&&ui.selectedTactic===id;
+  if(ui.section!=='tactics'||ui.tabs.tactics!=='accordion'||!workspaceList().some(t=>t.id===id))return;
+  flushGrid();const closing=ext.accordionOpen&&ui.selectedTactic===id;
   if(ui.selectedTactic!==id){ui.selectedTactic=id;ui.carry=defaultReceivedTime(activeTactic());}
-  ext[openKey]=!closing;ext.workEditing=false;ext.rowUndo=[];ext.rowRedo=[];ext.rowSelection=null;
-  render();const trigger=document.getElementById(button.id);
-  trigger?.focus({preventScroll:true});
-  if(mobileWorkspace&&!closing)trigger?.scrollIntoView?.({block:'nearest'});
-  return;
+  ext.accordionOpen=!closing;ext.workEditing=false;ext.rowUndo=[];ext.rowRedo=[];ext.rowSelection=null;
+  render();document.getElementById(button.id)?.focus({preventScroll:true});return;
  }
  if(action==='v2-work-group'){flushGrid();ext.workGroup=value;ext.carryTimeRange='all';ext.workEditing=false;ui.carry=90;render();return;}if(action==='v2-select-tactic'){
   flushGrid();if(ui.selectedTactic!==id){ui.selectedTactic=id;ui.carry=defaultReceivedTime(activeTactic());}
-  ext.workspaceCardOpen=true;ext.workEditing=false;ext.rowUndo=[];ext.rowRedo=[];ext.rowSelection=null;render();return;
+  ext.workEditing=false;ext.rowUndo=[];ext.rowRedo=[];ext.rowSelection=null;render();return;
  }
  if(action==='v2-open-workspace'){const t=tacticById(id);if(t&&!t.deletedAt){closeDrawer();openWorkspaceTactic(t);}return;}
  if(action==='v2-tactic-trash'){nav('tactics','trash');return;}if(action==='v2-back-workspace'){nav('tactics','workspace');return;}

@@ -71,7 +71,7 @@ async function applyExternalReviewedTactics(entries){
  return {message:month.replace('-','.')+' · '+prepared.length+'개 '+(updated===prepared.length?'업데이트 완료':'적용 완료')};
 }
 function openWorkspaceTactic(t){
-  flushGrid();ui.selectedTactic=t.id;ui.carry=defaultReceivedTime(t);ext.workspaceCardOpen=true;
+  flushGrid();ui.selectedTactic=t.id;ui.carry=defaultReceivedTime(t);
   ext.stage=t.stage;ext.workGroup=t.hidden?'hidden':t.category==='carry'?'carry':t.category;
   ext.carryTimeRange='all';ext.workEditing=false;
   nav('tactics',ext.stage===3?'stage3':'workspace',{keepMonth:true});
