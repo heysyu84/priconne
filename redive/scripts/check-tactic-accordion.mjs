@@ -3,8 +3,8 @@ import {runtimeFixture} from './runtime-fixture.mjs';
 
 let checks=0;
 const check=async(name,run)=>{await run();checks++;console.log('PASS '+name);};
-function setup(){
-  const app=runtimeFixture(),data=app.get(),base=structuredClone(data.tactics[0]);
+function setup(options){
+  const app=runtimeFixture(undefined,options),data=app.get(),base=structuredClone(data.tactics[0]);
   const tactic=(id,boss,category='main',extra={})=>({...structuredClone(base),id,stage:4,boss,category,damage:3.2,hidden:false,deletedAt:null,text:'1:30 AUTO 오프',rows:[{id:id+'-row',text:'1:30 AUTO 오프',checked:[false,false,false,false,false,false]}],...extra});
   data.tactics=[tactic('first',1),tactic('second',2),tactic('tabi',1,'tabi'),tactic('carry25',1,'carry',{requiredCarrySeconds:25}),tactic('carry35',2,'carry',{requiredCarrySeconds:35}),tactic('unassigned',0),tactic('hidden',1,'main',{hidden:true}),tactic('deleted',1,'main',{deletedAt:1})];
   data.rules.stage3Mode='show';data.rules.carryVisible=true;data.settings.editable=false;
@@ -89,6 +89,27 @@ await check('stage-3 auto hiding never removes the accordion and shared records 
   assert.doesNotMatch(JSON.stringify(shared),/accordionOpen|tactic-accordion/);
   data.tactics[0].hidden=true;assert.doesNotMatch(view(),/class="set-grid"/);
   assert.equal(app.ext.accordionOpen,false);
+});
+
+await check('mobile stage-four workroom keeps one in-card editor and does not write shared data',async()=>{
+  const media={matches:true,addEventListener(){}};
+  const {app,view,click}=setup({matchMedia:()=>media});
+  app.ui.tabs.tactics='workspace';
+  const before=JSON.stringify(app.sharedDocument());
+  assert.match(view(),/workspace-stage-four-mobile/);
+  assert.doesNotMatch(view(),/class="set-grid"/);
+  await click('v2-accordion-tactic','second');
+  assert.equal((view().match(/class="set-grid"/g)||[]).length,1);
+  assert.match(view(),/data-tactic-id="second"/);
+  assert.equal((view().match(/type="checkbox" aria-label="1행/g)||[]).length,6);
+  await click('v2-accordion-tactic','second');
+  assert.doesNotMatch(view(),/class="set-grid"/);
+  assert.equal(JSON.stringify(app.sharedDocument()),before);
+  media.matches=false;
+  assert.match(view(),/workbench workspace-restored workspace-stage-four/);
+  assert.match(view(),/class="set-grid" data-tactic-id="second"/);
+  app.ui.tabs.tactics='accordion';media.matches=true;
+  assert.doesNotMatch(view(),/workspace-stage-four-mobile/);
 });
 
 console.log(`${checks} tactic accordion checks passed`);

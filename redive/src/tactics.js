@@ -52,13 +52,25 @@ function workspaceNavigation(archive=false){
   const navigation=early?(tools?`<div class="tactic-controls">${tools}</div>`:''):`<div class="tactic-controls">${tools}<div class="workspace-toolbar">${groups.length?`<div class="workspace-navigation" role="group" aria-label="택틱 분류">${groups.map(([key,name])=>`<button type="button" class="button ${ext.workGroup===key?'selected':''}" data-action="v2-work-group" data-value="${key}" aria-pressed="${ext.workGroup===key}">${name}<span class="count">${workspaceTactics(key).length}</span></button>`).join('')}</div>`:''}<div class="workspace-boss-filters">${bossFilter()}</div></div></div>`;
   return navigation;
 }
+const compactWorkspaceMedia=typeof globalThis.matchMedia==='function'?globalThis.matchMedia('(max-width: 760px)'):null;
+function stageFourCompactWorkspace(){
+  return ui.section==='tactics'&&ui.tabs.tactics==='workspace'&&ext.stage===4&&Boolean(compactWorkspaceMedia?.matches);
+}
+compactWorkspaceMedia?.addEventListener?.('change',()=>{
+  if(ui.section==='tactics'&&ui.tabs.tactics==='workspace'&&ext.stage===4){
+    // Keep the same selected tactic and editing state when the viewport changes.
+    if(ext.workEditing)ext.workspaceCardOpen=true;
+    render();
+  }
+});
 function completeWorkspace(archive=false){
   const navigation=workspaceNavigation(archive),list=workspaceList();
   if(ext.stage===3)return navigation+stage3Lineups(list,archive);
+  if(!archive&&stageFourCompactWorkspace())return navigation+recommendationDistribution()+renderTacticCards(list,false,true);
   const t=list.find(t=>t.id===ui.selectedTactic)||list[0];
   if(t&&ui.selectedTactic!==t.id){ui.selectedTactic=t.id;ui.carry=defaultReceivedTime(t);}
   const emptyMessage=ext.workGroup==='carry'&&carryTimeRange()!=='all'?'해당 시간대의 이월 택틱이 없습니다.':'등록된 택틱이 없습니다.';
-  return navigation+recommendationDistribution()+`<div class="workbench workspace-restored"><aside class="work-library ${ui.libraryOpen?'expanded':''}"><div class="sheet-heading"><h2>택틱 목록 <small>${list.length}개</small></h2>${carryTimeFilter()}<button class="text-button mobile-only" data-action="toggle-library" aria-expanded="${ui.libraryOpen}">${ui.libraryOpen?'목록 닫기':'목록 열기'}</button></div><div class="work-list-reference-head" aria-hidden="true"><span>파티 · 전투 정보</span><span>기대딜</span></div><div class="work-list"><div class="work-list-column-heads" aria-hidden="true"><div class="work-list-fields"><span>보스</span><span>캐릭터명</span><span>성급</span><span>손컨</span><span>TP</span><span>기대딜</span></div><span>영상</span></div>${list.map(item=>workspaceListItem(item,t?.id)).join('')||'<p class="no-rows">택틱 없음</p>'}</div></aside><section class="work-editor" style="${t?.boss?bossStyle(t.boss):'--boss:#aeb5c1'}">${t?(archive?readOnlyWorkspaceTactic(t):workEditor(t)):`<p class="no-rows">${emptyMessage}</p>`}</section></div>`;
+  return navigation+recommendationDistribution()+`<div class="workbench workspace-restored${archive?'':' workspace-stage-four'}"><aside class="work-library ${ui.libraryOpen?'expanded':''}"><div class="sheet-heading"><h2>택틱 목록 <small>${list.length}개</small></h2>${carryTimeFilter()}<button class="text-button mobile-only" data-action="toggle-library" aria-expanded="${ui.libraryOpen}">${ui.libraryOpen?'목록 닫기':'목록 열기'}</button></div><div class="work-list-reference-head" aria-hidden="true"><span>파티 · 전투 정보</span><span>기대딜</span></div><div class="work-list"><div class="work-list-column-heads" aria-hidden="true"><div class="work-list-fields"><span>보스</span><span>캐릭터명</span><span>성급</span><span>손컨</span><span>TP</span><span>기대딜</span></div><span>영상</span></div>${list.map(item=>workspaceListItem(item,t?.id)).join('')||'<p class="no-rows">택틱 없음</p>'}</div></aside><section class="work-editor" style="${t?.boss?bossStyle(t.boss):'--boss:#aeb5c1'}">${t?(archive?readOnlyWorkspaceTactic(t):workEditor(t)):`<p class="no-rows">${emptyMessage}</p>`}</section></div>`;
 }
 function stage3Lineups(list,archive){
   const groups=new Map();
