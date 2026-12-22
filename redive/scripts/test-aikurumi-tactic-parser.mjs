@@ -6,7 +6,7 @@ test('mixed mask and command lines preserve initial SET and standalone UB names 
  assert.deepEqual(value.rows[0].checked,[true,true,true,true,true,true]);
  assert.ok(value.rows.some(row=>/1:12 피오 UB/.test(row.text)));assert.equal(value.warnings.length,0);
 });
-import {convertForeignTactic} from '../public/tactic-parser.mjs';
+import {convertForeignTactic,foreignSuggestions} from '../public/tactic-parser.mjs';
 
 // Grounded in a public Aikurumi JP 2025-10 stage=6 link remark.
 const names=['란파','수에키드나','프캬루','호마레','바이올렛'];
@@ -142,4 +142,38 @@ test('exclusion formatting preserves once-only precedence, explicit order and ac
 test('unrecognized instructions raise a warning instead of disappearing',()=>{
   const r=convertForeignTactic('全SET 自动ON\n0:30 触发未知機制',names,aliases);
   assert.ok(r.warnings.length>0);
+});
+
+const jpCatalog=[
+ {name:'수사렌',unitId:110301,aliases:['サレン（サマー）','수영복사렌']},
+ {name:'수리코',unitId:117001,aliases:['エリコ（サマー）']},
+ {name:'수미미',unitId:122901,aliases:['ミミ（サマー）']},
+ {name:'수페코',unitId:107501,aliases:['ペコリーヌ（サマー）']},
+ {name:'사루카',unitId:127601,aliases:['ルカ（サラサリア）']},
+ {name:'사렌',unitId:102801,aliases:['サレン']}
+];
+const jpParty=jpCatalog.slice(0,5).map(c=>c.name);
+test('JP names, costume names and half-width kana are resolved from the selected catalog without manual aliases',()=>{
+ assert.equal(foreignSuggestions('수사렌',jpCatalog),'サレン（サマー）');
+ const raw='1:30 全SET AUTO OFF\n1:12 ｻﾚﾝ（ｻﾏｰ） OFF\n1:10 水エリコ OFF\n1:00 ミミ(サマー) OFF\n0:45 ペコリーヌ OFF\n0:30 ルカ（サラサリア） OFF';
+ const r=convertForeignTactic(raw,jpParty,[],[],jpCatalog);
+ assert.deepEqual(r.rows.slice(1).map(row=>row.instruction),jpParty.map(name=>name+' OFF'));
+ assert.deepEqual(r.rows.at(-1).checked,Array(6).fill(false));
+ assert.deepEqual(r.warnings,[]);assert.deepEqual(r.unmappedActors,[]);
+});
+test('dango actors retain the full Japanese costume identifier',()=>{
+ const r=convertForeignTactic('1:30 全SET AUTO OFF\n1:12 サレン（サマー） ✕○○○○\n1:10 エリコ(サマー) ✕✕○○○',jpParty,[],[],jpCatalog);
+ assert.match(r.text,/수사렌 후 수사렌 OFF/);assert.match(r.text,/수리코 후 수리코 OFF/);
+ assert.deepEqual(r.rows.at(-1).checked,[false,false,true,true,true,false]);
+});
+test('ambiguous base names never change the wrong costume slot',()=>{
+ const party=['수사렌','사렌','수미미','수페코','사루카'];
+ const raw='1:30 全SET AUTO OFF\n1:12 サレン OFF';
+ const r=convertForeignTactic(raw,party,[],[],jpCatalog);
+ assert.deepEqual(r.rows.at(-1).checked,[true,true,true,true,true,false]);
+ assert.deepEqual(r.unmappedActors,['サレン']);
+ const exact=convertForeignTactic('1:30 全SET AUTO OFF\n1:12 サレン（サマー） OFF',party,[],[],jpCatalog);
+ assert.deepEqual(exact.rows.at(-1).checked,[false,true,true,true,true,false]);
+ const manual=convertForeignTactic(raw,party,['','サレン'],[],jpCatalog);
+ assert.deepEqual(manual.rows.at(-1).checked,[true,false,true,true,true,false]);
 });

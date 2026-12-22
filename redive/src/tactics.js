@@ -151,7 +151,25 @@ const damage=!result.error&&[hp,first,second].every(Number.isSafeInteger)&&hp>fi
 function completeExternal(){return `<div class="external-controls"><div class="field"><label for="external-carry">이월 받은 시간</label><input id="external-carry" data-input="v2-external" value="${fmtTime(ext.externalSeconds||90)}" inputmode="numeric"></div>${simpleButton('초기화','v2-external-reset')}${simpleButton('복사','copy-external')}</div><div class="external-columns"><div class="field"><label for="external-text">원문</label><textarea id="external-text" data-input="v2-external" rows="18" spellcheck="false">${X(ext.externalText||'')}</textarea></div><div class="field"><label>이월 적용</label><pre id="external-output" class="code-output"></pre></div></div><p class="field-help">행동·순서·줄바꿈은 유지하며 시간만 변경합니다. 전투가 끝난 뒤의 시각은 —로 표시합니다.</p>`;}
 function updateExternal(){const source=document.getElementById('external-text'),output=document.getElementById('external-output');if(!source||!output)return;ext.externalText=source.value;ext.externalBase=90;ext.externalSeconds=timeToSec(document.getElementById('external-carry').value);if(!(ext.externalBase>0&&ext.externalSeconds>0&&ext.externalSeconds<=ext.externalBase)){output.textContent='입력한 시간을 확인하세요.';return;}output.textContent=adjustedWithBase(source.value,ext.externalSeconds,ext.externalBase);}
 function completeConverter(){return `<div class="converter-lineup">${Array.from({length:5},(_,i)=>`<div><label for="convert-name-${i}">${i+1}번 캐릭터</label><select id="convert-name-${i}" data-input="v2-converter"><option value="">선택</option>${data.characters.map(c=>`<option value="${X(c.name)}" ${ext.converterNames[i]===c.name?'selected':''}>${X(c.name)}</option>`).join('')}</select><input id="convert-alias-${i}" data-input="v2-converter" aria-label="${i+1}번 원문 이름" placeholder="원문 이름·별칭" value="${X(ext.converterAliases[i]||'')}"></div>`).join('')}</div><div class="external-columns"><div class="field"><label for="converter-source">해외 택틱 원문</label><textarea id="converter-source" data-input="v2-converter" rows="16" spellcheck="false">${X(ext.converterRaw)}</textarea></div><div class="field"><label>정리 결과</label><pre id="converter-output" class="code-output"></pre><div id="converter-warnings"></div></div></div><div class="toolbar"><div class="toolbar-left">${simpleButton('결과 복사','v2-copy-converted')}${simpleButton('SET 포함 복사','v2-copy-converted-set')}${simpleButton('작업실에 등록','v2-save-converted','','primary')}</div><div class="toolbar-right">${simpleButton('초기화','v2-reset-converter')}</div></div>`;}
-function refreshConverter(){const source=document.getElementById('converter-source');if(!source)return;ext.converterRaw=source.value;ext.converterNames=Array.from({length:5},(_,i)=>document.getElementById('convert-name-'+i).value);ext.converterAliases=Array.from({length:5},(_,i)=>document.getElementById('convert-alias-'+i).value);if(!source.value.trim()){document.getElementById('converter-output').textContent='';document.getElementById('converter-warnings').innerHTML='';return;}const result=convertForeignTactic(source.value,ext.converterNames,ext.converterAliases,data.bossSettings.map(b=>b.name),data.characters.map(c=>c.name));ext.converterResult=result;document.getElementById('converter-output').textContent=result.text;document.getElementById('converter-warnings').innerHTML=(result.warnings||[]).map(w=>`<p class="field-help danger">${X(w)}</p>`).join('');}
+function refreshConverter(){
+ const source=document.getElementById('converter-source');if(!source)return;
+ const previousNames=ext.converterNames||[],previousAliases=ext.converterAliases||[];
+ const names=Array.from({length:5},(_,i)=>document.getElementById('convert-name-'+i).value);
+ ext.converterRaw=source.value;
+ ext.converterAliases=names.map((name,i)=>{
+   const field=document.getElementById('convert-alias-'+i);
+   if(name!==(previousNames[i]||'')){
+     const previousIndex=previousNames.indexOf(name);
+     field.value=name?(previousIndex>=0?previousAliases[previousIndex]??foreignSuggestions(name,data.characters):foreignSuggestions(name,data.characters)):'';
+   }
+   return field.value;
+ });
+ ext.converterNames=names;
+ if(!source.value.trim()){ext.converterResult=null;document.getElementById('converter-output').textContent='';document.getElementById('converter-warnings').innerHTML='';return;}
+ const userAliases=ext.converterAliases.map((alias,i)=>alias===foreignSuggestions(names[i],data.characters)?'':alias);
+ const result=convertForeignTactic(source.value,names,userAliases,data.bossSettings,data.characters);
+ ext.converterResult=result;document.getElementById('converter-output').textContent=result.text;document.getElementById('converter-warnings').innerHTML=(result.warnings||[]).map(w=>`<p class="field-help danger">${X(w)}</p>`).join('');
+}
 function saveGridText(t){t.text=tacticRows(t).map(r=>r.text).join('\n');t.title=t.party.join(' ');persist();const status=document.getElementById('tactic-save-state');if(status)status.textContent='저장됨';}
 function rememberRows(t){ext.rowUndo.push({id:t.id,rows:structuredClone(tacticRows(t))});if(ext.rowUndo.length>60)ext.rowUndo.shift();ext.rowRedo=[];}
 function inferChecked(text,previous,t){return legacyTools.commandState(text,previous,t.party,data.characters);}

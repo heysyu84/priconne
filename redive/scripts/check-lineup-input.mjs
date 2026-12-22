@@ -51,4 +51,39 @@ check('pasted names still apply immediately and subsequent valid edits update al
   type([...names].reverse().join(' '));assert.deepEqual(selects.map(select=>select.value),[...names].reverse());
 });
 
+check('Japanese full names paste into the converter and fill all five original-name inputs',()=>{
+  const {app,selects,feedback,type}=setup('converter');
+  const jp=['サレン（サマー）','エリコ(サマー)','ミミ（サマー）','ペコリーヌ（サマー）','ルカ（サラサリア）'];
+  type(jp.join(' '),false);
+  assert.deepEqual(selects.map(select=>select.value),names);assert.equal(feedback.textContent,'편성에 적용됨');
+  assert.deepEqual(Array.from(app.ext.converterAliases),['サレン（サマー）','エリコ（サマー）','ミミ（サマー）','ペコリーヌ（サマー）','ルカ（サラサリア）']);
+});
+check('selecting or replacing a converter character fills the Japanese name before source text is entered',()=>{
+  const {app,selects}=setup('converter');
+  const alias=app.document.getElementById('convert-alias-0');
+  const refresh=()=>app.evaluate('refreshConverter()');
+  selects[0].value='수사렌';refresh();assert.equal(alias.value,'サレン（サマー）');
+  alias.value='水サレ';refresh();assert.equal(alias.value,'水サレ');
+  selects[0].value='수리코';refresh();assert.equal(alias.value,'エリコ（サマー）');
+  selects[0].value='';refresh();assert.equal(alias.value,'');
+});
+check('custom source names follow their character when the party is reordered',()=>{
+  const {app,type}=setup('converter');type(names.join(' '),false);
+  app.document.getElementById('convert-alias-0').value='水サレ';
+  app.evaluate('refreshConverter()');
+  type([...names].reverse().join(' '),false);
+  assert.equal(app.ext.converterNames[4],'수사렌');assert.equal(app.ext.converterAliases[4],'水サレ');
+  assert.equal(app.ext.converterAliases[0],'ルカ（サラサリア）');
+});
+
+check('converter uses the catalog even when the source-name input is empty',()=>{
+  const {app,type}=setup('converter');type(names.join(' '),false);
+  const source=app.document.getElementById('converter-source');
+  app.document.getElementById('convert-alias-0').value='';
+  source.value='1:30 全SET AUTO OFF\n1:12 サレン（サマー） OFF';
+  app.evaluate('refreshConverter()');
+  assert.match(app.ext.converterResult.text,/수사렌 OFF/);
+  assert.deepEqual(Array.from(app.ext.converterResult.rows.at(-1).checked),[false,true,true,true,true,false]);
+  assert.equal(app.ext.converterResult.unmappedActors.length,0);
+});
 console.log(`${checks} live lineup input checks passed`);

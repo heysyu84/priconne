@@ -1,5 +1,5 @@
 import {replayMonth as engineReplay,bossProgress as engineProgress,contribution as engineContribution,estimateCarry as engineEstimate} from './battle-engine.mjs?v=20261027-carry-link02';
-import {convertForeignTactic,foreignSuggestions} from './tactic-parser.mjs?v=20261130-exclusion-state01';
+import {convertForeignTactic,foreignSuggestions} from './tactic-parser.mjs?v=20261222-jp-alias01';
 import * as partyTools from './party-tools.mjs?v=20261026-log-keys01';
 import * as logOrder from './log-order.mjs';
 import * as legacyTools from './legacy-tools.mjs?v=20261130-exclusion-state01';
@@ -610,7 +610,25 @@ const damage=!result.error&&[hp,first,second].every(Number.isSafeInteger)&&hp>fi
 function completeExternal(){return `<div class="external-controls"><div class="field"><label for="external-carry">이월 받은 시간</label><input id="external-carry" data-input="v2-external" value="${fmtTime(ext.externalSeconds||90)}" inputmode="numeric"></div>${simpleButton('초기화','v2-external-reset')}${simpleButton('복사','copy-external')}</div><div class="external-columns"><div class="field"><label for="external-text">원문</label><textarea id="external-text" data-input="v2-external" rows="18" spellcheck="false">${X(ext.externalText||'')}</textarea></div><div class="field"><label>이월 적용</label><pre id="external-output" class="code-output"></pre></div></div><p class="field-help">행동·순서·줄바꿈은 유지하며 시간만 변경합니다. 전투가 끝난 뒤의 시각은 —로 표시합니다.</p>`;}
 function updateExternal(){const source=document.getElementById('external-text'),output=document.getElementById('external-output');if(!source||!output)return;ext.externalText=source.value;ext.externalBase=90;ext.externalSeconds=timeToSec(document.getElementById('external-carry').value);if(!(ext.externalBase>0&&ext.externalSeconds>0&&ext.externalSeconds<=ext.externalBase)){output.textContent='입력한 시간을 확인하세요.';return;}output.textContent=adjustedWithBase(source.value,ext.externalSeconds,ext.externalBase);}
 function completeConverter(){return `<div class="converter-lineup">${Array.from({length:5},(_,i)=>`<div><label for="convert-name-${i}">${i+1}번 캐릭터</label><select id="convert-name-${i}" data-input="v2-converter"><option value="">선택</option>${data.characters.map(c=>`<option value="${X(c.name)}" ${ext.converterNames[i]===c.name?'selected':''}>${X(c.name)}</option>`).join('')}</select><input id="convert-alias-${i}" data-input="v2-converter" aria-label="${i+1}번 원문 이름" placeholder="원문 이름·별칭" value="${X(ext.converterAliases[i]||'')}"></div>`).join('')}</div><div class="external-columns"><div class="field"><label for="converter-source">해외 택틱 원문</label><textarea id="converter-source" data-input="v2-converter" rows="16" spellcheck="false">${X(ext.converterRaw)}</textarea></div><div class="field"><label>정리 결과</label><pre id="converter-output" class="code-output"></pre><div id="converter-warnings"></div></div></div><div class="toolbar"><div class="toolbar-left">${simpleButton('결과 복사','v2-copy-converted')}${simpleButton('SET 포함 복사','v2-copy-converted-set')}${simpleButton('작업실에 등록','v2-save-converted','','primary')}</div><div class="toolbar-right">${simpleButton('초기화','v2-reset-converter')}</div></div>`;}
-function refreshConverter(){const source=document.getElementById('converter-source');if(!source)return;ext.converterRaw=source.value;ext.converterNames=Array.from({length:5},(_,i)=>document.getElementById('convert-name-'+i).value);ext.converterAliases=Array.from({length:5},(_,i)=>document.getElementById('convert-alias-'+i).value);if(!source.value.trim()){document.getElementById('converter-output').textContent='';document.getElementById('converter-warnings').innerHTML='';return;}const result=convertForeignTactic(source.value,ext.converterNames,ext.converterAliases,data.bossSettings.map(b=>b.name),data.characters.map(c=>c.name));ext.converterResult=result;document.getElementById('converter-output').textContent=result.text;document.getElementById('converter-warnings').innerHTML=(result.warnings||[]).map(w=>`<p class="field-help danger">${X(w)}</p>`).join('');}
+function refreshConverter(){
+ const source=document.getElementById('converter-source');if(!source)return;
+ const previousNames=ext.converterNames||[],previousAliases=ext.converterAliases||[];
+ const names=Array.from({length:5},(_,i)=>document.getElementById('convert-name-'+i).value);
+ ext.converterRaw=source.value;
+ ext.converterAliases=names.map((name,i)=>{
+   const field=document.getElementById('convert-alias-'+i);
+   if(name!==(previousNames[i]||'')){
+     const previousIndex=previousNames.indexOf(name);
+     field.value=name?(previousIndex>=0?previousAliases[previousIndex]??foreignSuggestions(name,data.characters):foreignSuggestions(name,data.characters)):'';
+   }
+   return field.value;
+ });
+ ext.converterNames=names;
+ if(!source.value.trim()){ext.converterResult=null;document.getElementById('converter-output').textContent='';document.getElementById('converter-warnings').innerHTML='';return;}
+ const userAliases=ext.converterAliases.map((alias,i)=>alias===foreignSuggestions(names[i],data.characters)?'':alias);
+ const result=convertForeignTactic(source.value,names,userAliases,data.bossSettings,data.characters);
+ ext.converterResult=result;document.getElementById('converter-output').textContent=result.text;document.getElementById('converter-warnings').innerHTML=(result.warnings||[]).map(w=>`<p class="field-help danger">${X(w)}</p>`).join('');
+}
 function saveGridText(t){t.text=tacticRows(t).map(r=>r.text).join('\n');t.title=t.party.join(' ');persist();const status=document.getElementById('tactic-save-state');if(status)status.textContent='저장됨';}
 function rememberRows(t){ext.rowUndo.push({id:t.id,rows:structuredClone(tacticRows(t))});if(ext.rowUndo.length>60)ext.rowUndo.shift();ext.rowRedo=[];}
 function inferChecked(text,previous,t){return legacyTools.commandState(text,previous,t.party,data.characters);}
@@ -1623,7 +1641,7 @@ document.addEventListener('click',async event=>{const button=event.target.closes
  if(action==='v2-apply-remaining'){const seconds=timeToSec(document.getElementById('carry-remaining').value);if(!(seconds>=0&&seconds<=90)){toast('시간을 확인하세요.');return;}ui.carry=Math.min(90,seconds+20);nav('tactics','workspace');return;}
  if(action==='v2-external-reset'){ext.externalBase=90;ext.externalSeconds=90;render();return;}
  if(action==='v2-copy-converted'||action==='v2-copy-converted-set'){if(!ext.converterResult)return;await copyText(action.endsWith('-set')?ext.converterResult.pasteText:ext.converterResult.text);return;}
- if(action==='v2-reset-converter'){ext.converterRaw='';ext.converterNames=[];ext.converterAliases=[];ext.converterResult=null;render();return;}
+ if(action==='v2-reset-converter'){ext.converterRaw='';ext.converterLineupText='';ext.converterNames=[];ext.converterAliases=[];ext.converterResult=null;render();return;}
  if(action==='v2-save-converted'){if(!ensureEdit()||!ext.converterResult?.rows.length)return;checkpoint();const party=Array.from({length:5},(_,i)=>ext.converterNames[i]||'캐릭터 '+(i+1)),t={id:uid(),boss:ui.boss||0,stage:4,category:'main',title:party.join(' '),party,stars:defaultCharacterStars(party),support:-1,damage:0,hands:0,tp:'',duration:90,hidden:false,video:'',note:'',links:[],text:ext.converterResult.text,rows:ext.converterResult.rows.map(r=>({id:uid(),text:r.text,checked:r.checked}))};data.tactics.push(t);ui.selectedTactic=t.id;ui.carry=defaultReceivedTime(t);ext.workGroup='main';ext.stage=4;ui.boss=0;persist();nav('tactics','workspace');toast('택틱 등록',true);return;}
  if(action==='v2-import-carry'){carryImportDialog();return;}if(action==='v2-carry-template'){downloadCsv([['보스','편성','성급','손컨','TP','기대딜','원본시간','본문','영상','메모'],['1','유이 콧코로 페코린느 레이 사렌','55655','0','4.2','1.8','1:00','1:00 AUTO 오프\n0:30 전원 SET','','']],'이월택틱_양식.csv');return;}
  if(action==='v2-preview-carry'){try{ext.carryImport=parseCarrySheet(document.getElementById('carry-sheet-paste').value.split('\n').filter(Boolean).map(line=>line.split('\t')));renderCarryPreview();}catch(error){toast(error.message);}return;}
@@ -2053,7 +2071,7 @@ function setLineupNames(kind,names,stars=null){
       const star=select?.form?.querySelector(`[name="star-${i}"]`);if(star)star.value=String(stars?.[i]||defaultCharacterStars([names[i]])[0]);
     }
   }
-  if(kind==='converter'){ext.converterNames=[...names];for(let i=0;i<5;i++){const alias=document.getElementById('convert-alias-'+i);if(alias&&!alias.value)alias.value=characterReference(names[i])?.aliases?.find(value=>/[ぁ-ヿ一-龯]/.test(value))||'';}refreshConverter();}
+  if(kind==='converter')refreshConverter();
   updateLineupPreview(kind);
 }
 function updateLineupPreview(kind){
@@ -2138,7 +2156,7 @@ document.addEventListener('submit',event=>{
 },true);
 document.addEventListener('input',event=>{if(event.target.dataset.input==='u-lineup-text')applyLineupText(event.target,event.isComposing);});
 document.addEventListener('compositionend',event=>{if(event.target.dataset.input==='u-lineup-text')applyLineupText(event.target);});
-document.addEventListener('change',event=>{if(event.target.id?.startsWith('party-')||event.target.name?.startsWith('star-'))updateLineupPreview('tactic');if(event.target.id?.startsWith('convert-name-'))updateLineupPreview('converter');});
+document.addEventListener('change',event=>{if(event.target.id?.startsWith('party-')||event.target.name?.startsWith('star-'))updateLineupPreview('tactic');if(event.target.id?.startsWith('convert-name-')){refreshConverter();updateLineupPreview('converter');}});
 document.addEventListener('toggle',event=>{if(event.target.matches?.('.calculator-popover')&&event.target.open)updateEstimator();},true);
 document.addEventListener('click',event=>{for(const popover of document.querySelectorAll?.('.calculator-popover[open]')||[])if(!popover.contains(event.target))popover.open=false;});
 document.addEventListener('keydown',event=>{if(event.key==='Escape')for(const popover of document.querySelectorAll?.('.calculator-popover[open]')||[])popover.open=false;});

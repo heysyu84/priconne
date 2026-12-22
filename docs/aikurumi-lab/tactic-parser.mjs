@@ -1,4 +1,6 @@
 // 해외 클랜전 택틱 변환기: 당고 O/X·〇/ー, 일본식 SET/切 명령을 지원합니다.
+import {japanesePartyAliases,VERIFIED_SOURCE_ALIASES} from './aikurumi-character-matcher.mjs';
+
 const trim=s=>String(s??'').trim();
 const reg=s=>s.replace(/[.*+?^$()|[\]{}]/g,'\\$&');
 // A creator may publish both a prose TL and an O/X (dango) TL.
@@ -23,7 +25,28 @@ const suggested={
  '수네아':['ネア'],'라비':['ラビリスタ','ラビ'],'리리컬':['リリカル','페리컬'],
  '바이올렛':['ヴァイオレット','スミレ']
 };
-export const foreignSuggestions=name=>(suggested[trim(name)]||[])[0]||'';
+const hasKana=value=>/[ぁ-ヿ\uFF66-\uFF9F]/u.test(value);
+const catalogCharacter=(name,characters)=>characters.find(c=>c?.name===name)
+  ||characters.find(c=>c?.aliases?.includes(name));
+export function foreignSuggestions(name,characters=[]){
+ const key=trim(name),entry=catalogCharacter(key,characters);
+ return (entry?.aliases||[]).map(trim).find(hasKana)||(suggested[key]||[])[0]||'';
+}
+// Keep original spelling as well as half/full-width JP name variants. Do not
+// normalize numeric slot symbols such as ① into potentially ambiguous digits.
+const aliasVariants=value=>{
+ const alias=trim(value);if(!alias)return [];
+ if(!hasKana(alias))return [alias];
+ const normal=alias.normalize('NFKC');
+ return [...new Set([alias,normal,normal.replace(/\(/g,'（').replace(/\)/g,'）')])];
+};
+function catalogAliases(name,characters){
+ const entry=catalogCharacter(name,characters);
+ if(!entry)return [];
+ const names=(entry.aliases||[]).map(trim).filter(Boolean);
+ return [entry.name,...names,...names.filter(hasKana).flatMap(japanesePartyAliases),
+  ...(VERIFIED_SOURCE_ALIASES[String(entry.unitId)]||[])];
+}
 export function convertForeignTactic(raw, koreanNames=[], foreignNames=[], bossNames=[], characterNames=[]) {
  const ko=Array.from({length:5},(_,i)=>trim(koreanNames[i])||'캐릭터 '+(i+1));
  const label=ko.map(n=>({'네피네라':'네피'}[n]||n));
@@ -32,7 +55,20 @@ export function convertForeignTactic(raw, koreanNames=[], foreignNames=[], bossN
    const n=i+1, circled=['①','②','③','④','⑤'][i];
    return ['캐릭터 '+n,'캐릭터'+n,'캐릭'+n,'キャラ'+n,'キャラ '+n,'角色'+n,'角色 '+n,n+'番',n+'号',n+'번',circled];
  };
- const aliases=ko.map((x,i)=>[...trim(foreignNames[i]).split(/[,，|]/),x,...(suggested[x]||[]),...slotAlias(i)].map(trim).filter(Boolean));
+ // Keep explicit aliases and slot names authoritative; automatic short JP
+ // names are only assigned if exactly one selected character can own them.
+ const primary=ko.map((x,i)=>[...trim(foreignNames[i]).split(/[,，|]/),x,...slotAlias(i)].flatMap(aliasVariants));
+ const automatic=ko.map(x=>[...(suggested[x]||[]),...catalogAliases(x,characterNames)].flatMap(aliasVariants));
+ const owners=lists=>{
+   const map=new Map();
+   lists.forEach((names,i)=>names.forEach(name=>{if(!map.has(name))map.set(name,new Set());map.get(name).add(i);}));
+   return map;
+ };
+ const explicitOwners=owners(primary),allOwners=owners(primary.map((names,i)=>[...names,...automatic[i]]));
+ const aliases=ko.map((_,i)=>[...new Set([...primary[i],...automatic[i]])].filter(name=>{
+   const slots=explicitOwners.get(name)||allOwners.get(name);
+   return slots?.size===1&&slots.has(i);
+ }));
  // Names can be understood without assigning them to a party slot. Never infer
  // the left-to-right party order from UB appearance order in the source text.
  // An explicit "name SET/ON/OFF" also identifies an unregistered source name.
@@ -84,7 +120,7 @@ export function convertForeignTactic(raw, koreanNames=[], foreignNames=[], bossN
  let src=trim(raw).replace(/\[(\d{1,2}:[0-5]\d)\]\(https?:\/\/[^)]*\)/g,'$1').replace(/https?:\/\/\S+/g,'');
  const preferredDango=selectPreferredDangoTimeline(src);
  src=preferredDango.text;
- src=src.replace(/[\uFE0E\uFE0F\u200D]/g,'');
+ src=src.replace(/[\uFE0E\uFE0F\u200D]/g,'').replace(/[\uFF61-\uFF9F]+/g,value=>value.normalize('NFKC'));
  const dango=/[OX〇○◯●⭕❌✕×✖✗ー－—-]{5}/i.test(src);
  const format=dango?'dango':'commands';
  src=src.replace(/\u00a0/g,' ').replace(/[ \u3000]+(\d{1,2}:[0-5]\d)(?=[ \u3000\t]|$)/g,'\n$1 ');
@@ -213,7 +249,7 @@ export function convertForeignTactic(raw, koreanNames=[], foreignNames=[], bossN
    const segments=merged.split(/\s*(?:➡|→|➜|⇒|⟶)\s*/);
    if(segments.length<2||!segments.every(x=>/[OX〇○◯●⭕❌✕×✖✗ー－—-]{5}/i.test(x)))return false;
    const first=segments[0].match(/[OX〇○◯●⭕❌✕×✖✗ー－—-]{5}/i);
-   const rawActor=cleanActor(segments[0].slice(0,first.index)).replace(/[\[\]【】()（）]/g,' ').trim();
+   const rawActor=cleanActor(segments[0].slice(0,first.index)).replace(/[\[\]【】]/g,' ').trim();
    const actor=actorStart(rawActor)?.name||rawActor;
    const previousTime=lastTime;
    const actions=[],autoActions=[],unresolved=[];
@@ -335,7 +371,7 @@ export function convertForeignTactic(raw, koreanNames=[], foreignNames=[], bossN
      if(arrowDango(merged))return;
      const s=merged.match(/[OX〇○◯●⭕❌✕×✖✗ー－—-]{5}/i);
      if(s){
-       const rawActor=cleanActor(merged.slice(0,s.index)).replace(/[\[\]【】()（）]/g,' ').trim().replace(/^(?:시작|초동|初動|開始|开始|开局|初始|START)$/i,'');
+       const rawActor=cleanActor(merged.slice(0,s.index)).replace(/[\[\]【】]/g,' ').trim().replace(/^(?:시작|초동|初動|開始|开始|开局|初始|START)$/i,'');
        const a=actorStart(rawActor);
        const actor=a?.name||rawActor;
        if(!rows.length&&!actor&&(time==='1:30'||!t))time='';

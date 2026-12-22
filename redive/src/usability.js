@@ -225,7 +225,7 @@ function setLineupNames(kind,names,stars=null){
       const star=select?.form?.querySelector(`[name="star-${i}"]`);if(star)star.value=String(stars?.[i]||defaultCharacterStars([names[i]])[0]);
     }
   }
-  if(kind==='converter'){ext.converterNames=[...names];for(let i=0;i<5;i++){const alias=document.getElementById('convert-alias-'+i);if(alias&&!alias.value)alias.value=characterReference(names[i])?.aliases?.find(value=>/[ぁ-ヿ一-龯]/.test(value))||'';}refreshConverter();}
+  if(kind==='converter')refreshConverter();
   updateLineupPreview(kind);
 }
 function updateLineupPreview(kind){
@@ -310,7 +310,7 @@ document.addEventListener('submit',event=>{
 },true);
 document.addEventListener('input',event=>{if(event.target.dataset.input==='u-lineup-text')applyLineupText(event.target,event.isComposing);});
 document.addEventListener('compositionend',event=>{if(event.target.dataset.input==='u-lineup-text')applyLineupText(event.target);});
-document.addEventListener('change',event=>{if(event.target.id?.startsWith('party-')||event.target.name?.startsWith('star-'))updateLineupPreview('tactic');if(event.target.id?.startsWith('convert-name-'))updateLineupPreview('converter');});
+document.addEventListener('change',event=>{if(event.target.id?.startsWith('party-')||event.target.name?.startsWith('star-'))updateLineupPreview('tactic');if(event.target.id?.startsWith('convert-name-')){refreshConverter();updateLineupPreview('converter');}});
 document.addEventListener('toggle',event=>{if(event.target.matches?.('.calculator-popover')&&event.target.open)updateEstimator();},true);
 document.addEventListener('click',event=>{for(const popover of document.querySelectorAll?.('.calculator-popover[open]')||[])if(!popover.contains(event.target))popover.open=false;});
 document.addEventListener('keydown',event=>{if(event.key==='Escape')for(const popover of document.querySelectorAll?.('.calculator-popover[open]')||[])popover.open=false;});
