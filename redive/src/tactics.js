@@ -106,7 +106,7 @@ function renderTacticGrid(t,editing=false){
 }
 function tacticReadingHeader(t,canEdit=adminMode(),controls=''){
   const note=displayTacticNote(t);
-  const links=(t.links||[]).filter(link=>/^https?:\/\//i.test(link.url||''));
+  const links=(t.links||[]).filter(link=>/^https?:\/\//i.test(link.url||'')&&(adminMode()||!/^원본\s*시트$/.test(String(link.label||'').trim())));
   const sources=links.length?`<div class="tactic-intro-links">${links.map(link=>`<a class="button source-link" href="${X(link.url)}" target="_blank" rel="noopener noreferrer">${X(link.label)}</a>`).join('')}</div>`:'';
   return `<div class="work-editor-head tactic-reading-head tactic-reference-head"><div class="tactic-reference-top"><div class="tactic-identity"><div class="tactic-title-line"><div class="tactic-reference-title">${t.boss?bossFace(t.boss,'tactic-reference-boss'):'' }<h2>${t.boss?X(t.boss+'넴 · '+bossBy(t.boss).name):'미분류'}</h2><span class="tactic-stage-badge">${t.stage}단계</span></div></div><dl class="tactic-specs"><div><dt>기대딜</dt><dd>${tacticDamageLabel(t)}<small>억</small></dd></div><div><dt>손컨</dt><dd class="${t.hands?'danger':''}">${tacticHands(t)}</dd></div><div><dt>TP</dt><dd class="${tacticTpClass(t.tp)}">${X(t.tp||'—')}</dd></div></dl></div><div class="tactic-header-party">${newParty(t,true)}</div>${sources}${note?`<div class="tactic-note tactic-reading-note">${X(note).replace(/\n/g,'<br>')}</div>`:''}${canEdit?`<div class="work-actions">${simpleButton('편성 수정','edit-tactic',t.id)}${simpleButton(t.hidden?'다시 표시':'숨기기','hide-tactic',t.id)}${simpleButton('복제','duplicate-tactic',t.id)}${simpleButton('삭제','delete-tactic',t.id,'danger')}</div>`:''}</div>${controls}</div>`;
 }

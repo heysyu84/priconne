@@ -48,6 +48,24 @@ await check('source links distinguish videos, documents and absent or unsafe lin
   t.video='https://docs.google.com/document/d/example';const doc=app.videoButton(t,false,'combo');assert.ok(doc.includes('class="source-document"'));assert.ok(!doc.includes('class="video-play"'));
   for(const url of ['', 'javascript:alert(1)']){t.video=url;const blank=app.videoButton(t,false,'combo');assert.ok(blank.includes('combo-source-box missing'));assert.ok(!blank.includes('href='));}
 });
+await check('original sheet buttons require administrator mode without hiding other links',()=>{
+  const q=runtimeFixture(),d=q.get();
+  const t={...d.tactics[0],links:[
+    {label:'원본 시트',url:'https://purikonekrsemi.github.io/PurikoneKrSheet/data/semi_auto/example.html'},
+    {label:'원본시트',url:'https://docs.google.com/spreadsheets/d/example'},
+    {label:'공략 자료',url:'https://example.com/guide'}
+  ]};
+  d.settings.editable=false;
+  assert.doesNotMatch(q.tacticReadingHeader(t),/>원본\s*시트<|PurikoneKrSheet|spreadsheets/);
+  assert.match(q.tacticReadingHeader(t),/>공략 자료</);
+  d.settings.editable=true;
+  assert.match(q.tacticReadingHeader(t),/>원본 시트</);
+  assert.match(q.tacticReadingHeader(t),/>원본시트</);
+  q.sync.started=true;q.sync.ready=true;q.sync.canEdit=false;
+  assert.doesNotMatch(q.tacticReadingHeader(t),/>원본\s*시트</);
+  q.sync.canEdit=true;
+  assert.match(q.tacticReadingHeader(t),/>원본 시트</);
+});
 await check('a clan-wide profile survives polling and an intentional member selection remains selected',()=>{
   const q=runtimeFixture(),d=q.get();assert.equal(q.ui.profile,'__clan__');q.applySharedDocument(q.sharedDocument());assert.equal(q.ui.profile,'__clan__');
   q.ui.profile=d.members[0].id;q.applySharedDocument(q.sharedDocument());assert.equal(q.ui.profile,d.members[0].id);
