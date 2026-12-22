@@ -4,8 +4,8 @@
   "source": "YouTube Data API v3",
   "readOnly": true,
   "registrationAllowed": false,
-  "fetchedAt": "2026-12-22T03:56:15.601Z",
-  "expiresAt": "2027-01-19T03:56:15.601Z",
+  "fetchedAt": "2026-12-22T13:28:48.474Z",
+  "expiresAt": "2027-01-19T13:28:48.474Z",
   "videoCount": 69,
   "requestedVideoCount": 72,
   "missingVideoCount": 3,
@@ -3139,7 +3139,7 @@
         },
         {
           "time": "1:30",
-          "text": "1:30 AUTO 온, 피오 OFF",
+          "text": "1:30 시작( 후 AUTO 온, 피오 OFF",
           "checked": [
             false,
             true,
@@ -3604,8 +3604,8 @@
       "warnings": [],
       "rows": [
         {
-          "time": null,
-          "text": "AUTO 오프, 수사렌 SET",
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 수사렌 SET",
           "checked": [
             false,
             false,
@@ -4105,8 +4105,8 @@
       "warnings": [],
       "rows": [
         {
-          "time": null,
-          "text": "AUTO 온, 피오 제외 SET",
+          "time": "1:30",
+          "text": "1:30 시작( 후 AUTO 온, 피오 제외 SET",
           "checked": [
             false,
             true,
@@ -4197,7 +4197,7 @@
         },
         {
           "time": "1:09",
-          "text": "ㄴ →수레시아 후 시나츠 ON",
+          "text": "ㄴ →수레시아 ( 후 시나츠 ON",
           "checked": [
             false,
             true,
@@ -4396,8 +4396,8 @@
       "warnings": [],
       "rows": [
         {
-          "time": null,
-          "text": "AUTO 오프, 시나츠 제외 SET",
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 시나츠 제외 SET",
           "checked": [
             true,
             true,
@@ -4683,7 +4683,7 @@
         },
         {
           "time": "0:48",
-          "text": "ㄴ →편오이 후 시나츠 ON",
+          "text": "ㄴ →편오이 ( 후 시나츠 ON",
           "checked": [
             false,
             true,
@@ -6380,8 +6380,8 @@
       "warnings": [],
       "rows": [
         {
-          "time": null,
-          "text": "AUTO 온, 아이라 제외 SET",
+          "time": "1:30",
+          "text": "1:30 시작( 후 AUTO 온, 아이라 제외 SET",
           "checked": [
             true,
             true,
@@ -6580,8 +6580,8 @@
       "warnings": [],
       "rows": [
         {
-          "time": null,
-          "text": "AUTO 온, 아이라 제외 SET",
+          "time": "1:30",
+          "text": "1:30 시작( 후 AUTO 온, 아이라 제외 SET",
           "checked": [
             true,
             true,
@@ -7392,8 +7392,8 @@
       "warnings": [],
       "rows": [
         {
-          "time": null,
-          "text": "AUTO 오프, 전부 SET",
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 전부 SET",
           "checked": [
             true,
             true,
@@ -9742,8 +9742,8 @@
       "warnings": [],
       "rows": [
         {
-          "time": null,
-          "text": "AUTO 오프, 루카, 수사렌 SET",
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 루카, 수사렌 SET",
           "checked": [
             true,
             false,
@@ -9877,8 +9877,8 @@
       "warnings": [],
       "rows": [
         {
-          "time": null,
-          "text": "AUTO 오프, 전부 SET",
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 전부 SET",
           "checked": [
             true,
             true,
@@ -10025,8 +10025,8 @@
       "warnings": [],
       "rows": [
         {
-          "time": null,
-          "text": "AUTO 오프, 전부 SET",
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 전부 SET",
           "checked": [
             true,
             true,
@@ -11123,8 +11123,8 @@
       "warnings": [],
       "rows": [
         {
-          "time": null,
-          "text": "AUTO 오프, 루카, 수사렌 SET",
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 루카, 수사렌 SET",
           "checked": [
             true,
             false,
@@ -11254,7 +11254,7 @@
         },
         {
           "time": "1:30",
-          "text": "1:30 성야네, 프셰피, 수리코 OFF",
+          "text": "1:30 시작( 후 성야네, 프셰피, 수리코 OFF",
           "checked": [
             true,
             false,
@@ -11473,8 +11473,8 @@
       "warnings": [],
       "rows": [
         {
-          "time": null,
-          "text": "AUTO 오프, 뉴사렌 제외 SET",
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 뉴사렌 제외 SET",
           "checked": [
             true,
             true,
@@ -11565,7 +11565,7 @@
         },
         {
           "time": "1:11",
-          "text": "ㄴ →뉴츠네 후 뉴사렌 ON",
+          "text": "ㄴ →뉴츠네 ( 후 뉴사렌 ON",
           "checked": [
             true,
             false,
@@ -12017,8 +12017,8 @@
       "warnings": [],
       "rows": [
         {
-          "time": null,
-          "text": "AUTO 오프, 엔요리, 수네모네 SET",
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 엔요리, 수네모네 SET",
           "checked": [
             false,
             false,
@@ -12122,7 +12122,7 @@
         },
         {
           "time": "1:09",
-          "text": "ㄴ →뉴츠네 후 뉴사렌 ON",
+          "text": "ㄴ →뉴츠네 ( 후 뉴사렌 ON",
           "checked": [
             true,
             false,
@@ -12213,7 +12213,7 @@
         },
         {
           "time": "0:52",
-          "text": "ㄴ →뉴츠네 후 뉴사렌 ON",
+          "text": "ㄴ →뉴츠네 ( 후 뉴사렌 ON",
           "checked": [
             true,
             true,
@@ -12535,8 +12535,8 @@
       "warnings": [],
       "rows": [
         {
-          "time": null,
-          "text": "AUTO 오프, 리리컬 제외 SET",
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 리리컬 제외 SET",
           "checked": [
             true,
             true,
@@ -12562,7 +12562,7 @@
         },
         {
           "time": "1:21",
-          "text": "ㄴ →파오이 후 리리컬 ON",
+          "text": "ㄴ →파오이 ( 후 리리컬 ON",
           "checked": [
             true,
             true,
@@ -12601,7 +12601,7 @@
         },
         {
           "time": "1:21",
-          "text": "ㄴ →수네모네 후 리조미, 리리컬, 수네모네 OFF",
+          "text": "ㄴ →수네모네 ( 후 리조미, 리리컬, 수네모네 OFF",
           "checked": [
             false,
             true,
@@ -12718,7 +12718,7 @@
         },
         {
           "time": "1:01",
-          "text": "ㄴ →리조미 후 수렘, 수네모네 ON",
+          "text": "ㄴ →리조미 ( 후 수렘, 수네모네 ON",
           "checked": [
             true,
             true,
@@ -12800,8 +12800,8 @@
       "warnings": [],
       "rows": [
         {
-          "time": null,
-          "text": "AUTO 오프, 수렘, 리조미, 파오이 SET",
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 수렘, 리조미, 파오이 SET",
           "checked": [
             false,
             true,
@@ -12827,7 +12827,7 @@
         },
         {
           "time": "1:21",
-          "text": "ㄴ →파오이 후 리리컬 ON",
+          "text": "ㄴ →파오이 ( 후 리리컬 ON",
           "checked": [
             false,
             true,
@@ -12840,7 +12840,7 @@
         },
         {
           "time": "1:21",
-          "text": "ㄴ →리리컬 후 리조미, 리리컬 OFF",
+          "text": "ㄴ →리리컬 ( 후 리조미, 리리컬 OFF",
           "checked": [
             false,
             true,
@@ -16824,8 +16824,8 @@
       "warnings": [],
       "rows": [
         {
-          "time": null,
-          "text": "AUTO 오프, 리리컬 제외 SET",
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 리리컬 제외 SET",
           "checked": [
             true,
             true,
@@ -16851,7 +16851,7 @@
         },
         {
           "time": "1:21",
-          "text": "ㄴ →파오이 후 리리컬 ON",
+          "text": "ㄴ →파오이 ( 후 리리컬 ON",
           "checked": [
             true,
             true,
@@ -16864,7 +16864,7 @@
         },
         {
           "time": "1:21",
-          "text": "ㄴ →리리컬 후 리리컬, 파오이 OFF",
+          "text": "ㄴ →리리컬 ( 후 리리컬, 파오이 OFF",
           "checked": [
             true,
             false,
@@ -18476,8 +18476,8 @@
       "warnings": [],
       "rows": [
         {
-          "time": null,
-          "text": "AUTO 오프, 전부 SET",
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 전부 SET",
           "checked": [
             true,
             true,
@@ -19183,8 +19183,8 @@
       "warnings": [],
       "rows": [
         {
-          "time": null,
-          "text": "AUTO 오프, 드마호, 뉴사렌 SET",
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 드마호, 뉴사렌 SET",
           "checked": [
             false,
             true,
@@ -19288,7 +19288,7 @@
         },
         {
           "time": "1:11",
-          "text": "ㄴ →수네모네 후 수네모네 OFF",
+          "text": "ㄴ →수네모네 ( 후 수네모네 OFF",
           "checked": [
             true,
             true,
