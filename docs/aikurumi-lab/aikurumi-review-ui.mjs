@@ -1,5 +1,5 @@
 import {buildReviewItems,reviewDraft,stage3LineupDraft,validateReviewDraft,damageLabel,floorDamage,findImportedTactic,safeUrl,isYouTube} from './aikurumi-review-model.mjs?v=20261130-exclusion-state01';
-import {findNonOverlappingStage3} from './aikurumi-stage3-composer.mjs';
+import {findNonOverlappingStage3} from './aikurumi-stage3-composer.mjs?v=20261223-stage3-diversity01';
 import {recalculateSetRows} from './tactic-set-state.mjs?v=20261130-exclusion-state01';
 import {previewAikurumiTactic} from './aikurumi-tactic-review.mjs?v=20261130-exclusion-state01';
 
@@ -219,7 +219,7 @@ class ReviewWorkspace{
    +result.solutions.map((solution,index)=>{
     const items=solution.lineup.map(row=>this.items.find(i=>i.stage===3&&i.operation==='full-auto'&&i.boss===row.boss&&i.task.id===row.taskId&&String(i.link.index)===String(row.sourceLinkIndex)&&String(i.link.link||'')===row.sourceLink&&String(i.link.name||'')===row.sourceTitle));
     this.solutions.push(items);const verified=items.filter(i=>i&&this.draft(i).confirmed).length;
-     return '<section class="review-compose-result"><div class="review-section-heading"><h4>'+(index?'대체 조합 '+index:'우선 추천')+'</h4><span>풀오토 · 5개 편성</span></div><div class="review-compose-bosses">'
+     return '<section class="review-compose-result"><div class="review-section-heading"><h4>'+(index?'대체 조합 '+index:'우선 추천')+'</h4><span>풀오토 · '+(index?'새 편성 '+solution.newPartyCount+'/5':'5개 편성')+'</span></div><div class="review-compose-bosses">'
      +solution.lineup.map((row,n)=>'<div><b class="review-boss review-boss-'+row.boss+'">'+row.boss+'넴</b><strong>'+escape(row.characterNames.join(' · '))+'</strong><span>풀오토 · 예상 이월 '+time(row.carry?.seconds)+'</span><span>성급 '+escape(items[n]?.stars.join('')||'미표기')+' · TP '+escape(items[n]?this.draft(items[n]).tp||'미표기':'미표기')+'</span>'
       +(items[n]?button('조건 보기','select','data-key="'+escape(items[n].key)+'"'):'')+'</div>').join('')+'</div>'
      +(this.canApply()?'<p>'+snapshot.krMonth.replace('-','.')+' 추천조합에 편성·성급·TP 조건·예상 이월을 등록합니다.</p>'

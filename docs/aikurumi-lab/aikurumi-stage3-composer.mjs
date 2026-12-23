@@ -49,41 +49,85 @@ export function findNonOverlappingStage3(snapshot,{operation='full-auto',limit=5
   const eligiblePerBoss=groups.map(g=>({boss:g.boss,count:g.candidates.length}));
   if(groups.some(g=>!g.candidates.length))
     return {status:'missing-boss',solutions:[],eligiblePerBoss};
-  const sortedGroups=groups.toSorted((a,b)=>a.candidates.length-b.candidates.length);
-  const remainingMax=Array.from({length:6},()=>0);
-  for(let i=4;i>=0;i--)remainingMax[i]=remainingMax[i+1]+sortedGroups[i].candidates[0].score;
-  const results=[],used=new Set(),chosen=[];
+  // Identity is the five actual units, not the source task/video or alias.
+  const partyKey=row=>row.characterIds.toSorted((a,b)=>a-b).join(',');
+  const sortedGroups=groups.map(g=>{
+    const unique=new Map();
+    // Candidates are already ordered by damage, then known/longer carry.
+    for(const row of g.candidates){
+      const key=partyKey(row);
+      if(!unique.has(key))unique.set(key,{row,key});
+    }
+    return {boss:g.boss,candidates:[...unique.values()]};
+  }).toSorted((a,b)=>a.candidates.length-b.candidates.length||a.boss-b.boss);
+  const seenByBoss=new Map(groups.map(g=>[g.boss,new Set()]));
+  const results=[];
   let inspected=0;
   const maxResults=Math.max(1,Math.min(20,Math.floor(Number(limit)||5)));
-  function visit(depth,score){
-    if(depth===5){
-      const selection=chosen.toSorted((a,b)=>a.boss-b.boss);
-      const knownCarry=selection.filter(row=>row.carrySeconds!==null);
-      const entry={totalDamage:score,lineup:selection,uniqueCharacters:25,
-        totalCarrySeconds:knownCarry.reduce((sum,row)=>sum+row.carrySeconds,0),
-        knownCarryCount:knownCarry.length,
-        unknownCarryCount:5-knownCarry.length};
-      results.push(entry);
-      results.sort((a,b)=>b.totalDamage-a.totalDamage||
-        b.knownCarryCount-a.knownCarryCount||
-        b.totalCarrySeconds-a.totalCarrySeconds||
-        a.lineup.map(x=>x.taskId).join(',').localeCompare(b.lineup.map(x=>x.taskId).join(',')));
-      if(results.length>maxResults)results.length=maxResults;
-      return;
+  const compareRank=(a,b)=>{
+    for(let n=0;n<a.length;n++)if(a[n]!==b[n])return a[n]-b[n];
+    return 0;
+  };
+  const plus=(a,b)=>a.map((value,n)=>value+b[n]);
+  // Keep the first recommendation at the best damage/carry score. Every
+  // subsequent recommendation still prioritizes damage, but maximizes new
+  // formations before any carry-time tie-break. With equal novelty, give the
+  // less-covered boss the new deck, so alternatives do not cluster on one boss.
+  function nextSolution(){
+    const maxCovered=Math.max(...[...seenByBoss.values()].map(set=>set.size));
+    const choices=sortedGroups.map(g=>{
+      const seen=seenByBoss.get(g.boss),weight=1+maxCovered-seen.size;
+      return g.candidates.map(option=>{
+        const row=option.row,novel=Number(!seen.has(option.key));
+        return {...option,rank:[row.score,novel,novel*weight,
+          Number(row.carrySeconds!==null),row.carrySeconds??0]};
+      }).sort((a,b)=>compareRank(b.rank,a.rank)||Number(a.row.taskId)-Number(b.row.taskId));
+    });
+    // Independent component maxima provide a safe optimistic bound even
+    // when the same candidate cannot attain all five maxima at once.
+    const remaining=Array.from({length:6},()=>[0,0,0,0,0]);
+    for(let i=4;i>=0;i--){
+      remaining[i]=plus(remaining[i+1],remaining[i].map((_,n)=>Math.max(...choices[i].map(o=>o.rank[n]))));
     }
-    if(results.length>=maxResults&&score+remainingMax[depth]<results.at(-1).totalDamage)return;
-    for(const option of sortedGroups[depth].candidates){
-      inspected++;
-      if(results.length>=maxResults&&score+option.score+remainingMax[depth+1]<results.at(-1).totalDamage)break;
-      if(option.characterIds.some(id=>used.has(id)))continue;
-      option.characterIds.forEach(id=>used.add(id));
-      chosen.push(option);
-      visit(depth+1,score+option.score);
-      chosen.pop();
-      option.characterIds.forEach(id=>used.delete(id));
+    const used=new Set(),chosen=[];
+    let best=null;
+    function visit(depth,rank){
+      if(best&&compareRank(plus(rank,remaining[depth]),best.rank)<0)return;
+      if(depth===5){
+        // A repeated set of previously offered boss parties is not a useful
+        // alternative, even when it has different video IDs or link metadata.
+        if(!rank[1])return;
+        const ordered=chosen.toSorted((a,b)=>a.row.boss-b.row.boss);
+        const tie=ordered.map(x=>x.row.taskId).join(',');
+        if(!best||compareRank(rank,best.rank)>0||(compareRank(rank,best.rank)===0&&tie.localeCompare(best.tie)<0))
+          best={ordered,rank,tie};
+        return;
+      }
+      for(const option of choices[depth]){
+        inspected++;
+        if(best&&rank[0]+option.rank[0]+remaining[depth+1][0]<best.rank[0])break;
+        if(option.row.characterIds.some(id=>used.has(id)))continue;
+        const score=plus(rank,option.rank);
+        if(best&&compareRank(plus(score,remaining[depth+1]),best.rank)<0)continue;
+        option.row.characterIds.forEach(id=>used.add(id));
+        chosen.push(option);
+        visit(depth+1,score);
+        chosen.pop();
+        option.row.characterIds.forEach(id=>used.delete(id));
+      }
     }
+    visit(0,[0,0,0,0,0]);
+    return best;
   }
-  visit(0,0);
+  for(let n=0;n<maxResults;n++){
+    const best=nextSolution();
+    if(!best)break;
+    const lineup=best.ordered.map(option=>option.row);
+    const [totalDamage,newPartyCount,,knownCarryCount,totalCarrySeconds]=best.rank;
+    results.push({totalDamage,lineup,uniqueCharacters:25,totalCarrySeconds,knownCarryCount,
+      unknownCarryCount:5-knownCarryCount,newPartyCount});
+    for(const option of best.ordered)seenByBoss.get(option.row.boss).add(option.key);
+  }
   return {status:results.length?'solved':'no-zero-overlap',solutions:results,
     eligiblePerBoss,inspected,operation};
 }

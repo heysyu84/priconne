@@ -89,3 +89,42 @@ test('two source links for same party prefer longer carry with equal damage',()=
  assert.equal(out.solutions[0].lineup[0].carrySeconds,90);
  assert.equal(out.solutions[0].lineup[0].sourceLinkIndex,1);
 });
+
+const partyKey=row=>row.characterIds.toSorted((a,b)=>a-b).join(',');
+function fixtureStage3(counts){
+ return {stage:3,bosses:counts.map((count,i)=>({index:i+1,unitName:'Boss '+(i+1),
+   tasks:Array.from({length:count},(_,j)=>({id:(i+1)*100+j,stage:3,type:2,canAuto:[20],autoDamage:7000,
+     links:[{index:0,type:20,damage:7000,name:j===0?'满补':'余'+(65-j*5)+'+20s',link:'https://example.com/'+i+'/'+j}],
+     charas:Array.from({length:5},(_,k)=>({prefabId:(i+1)*10000+j*100+k+1,unitName:'Unit '+i+'/'+j+'/'+k}))}))}))};
+}
+test('diversity comes before carry time for alternatives across all five bosses',()=>{
+ const snapshot=fixtureStage3([3,3,3,3,3]);
+ // Another publication of the exact same party must not inflate diversity.
+ const repeated=JSON.parse(JSON.stringify(snapshot.bosses[3].tasks[0]));
+ repeated.id=999;repeated.charas.reverse();snapshot.bosses[3].tasks.push(repeated);
+ const response=findNonOverlappingStage3(snapshot,{operation:'full-auto',limit:3});
+ assert.equal(response.status,'solved');assert.equal(response.solutions.length,3);
+ assert.deepEqual(response.solutions.map(s=>s.newPartyCount),[5,5,5]);
+ assert.equal(response.solutions[0].totalCarrySeconds,450);
+ assert.ok(response.solutions[1].totalCarrySeconds<450);
+ for(let b=1;b<=5;b++)assert.equal(new Set(response.solutions.map(s=>partyKey(s.lineup[b-1]))).size,3);
+ for(const solution of response.solutions){
+   assert.equal(new Set(solution.lineup.flatMap(t=>t.characterIds)).size,25);
+   assert.equal(solution.totalDamage,35000);
+ }
+});
+test('when a boss has fewer eligible parties, other bosses still receive new alternatives',()=>{
+ const result=findNonOverlappingStage3(fixtureStage3([1,2,3,3,3]),{limit:3});
+ assert.equal(result.status,'solved');assert.equal(result.solutions.length,3);
+ assert.deepEqual(result.solutions.map(s=>s.newPartyCount),[5,4,3]);
+ assert.deepEqual([0,1,2,3,4].map(i=>new Set(result.solutions.map(s=>partyKey(s.lineup[i]))).size),[1,2,3,3,3]);
+ assert.ok(result.solutions.every(s=>new Set(s.lineup.flatMap(t=>t.characterIds)).size===25));
+});
+test('duplicate publications do not create fake alternatives when each boss has one distinct party',()=>{
+ const snapshot=fixtureStage3([1,1,1,1,1]);
+ for(const boss of snapshot.bosses){
+   const repeated=JSON.parse(JSON.stringify(boss.tasks[0]));repeated.id+=900;repeated.charas.reverse();boss.tasks.push(repeated);
+ }
+ const result=findNonOverlappingStage3(snapshot,{limit:20});
+ assert.equal(result.solutions.length,1);assert.equal(result.solutions[0].newPartyCount,5);
+});
