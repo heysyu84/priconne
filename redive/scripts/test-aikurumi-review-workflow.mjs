@@ -9,20 +9,39 @@ const snapshots=[load('aikurumi-snapshot-stage3.json'),load('aikurumi-snapshot.j
 const items=snapshots.flatMap(s=>model.buildReviewItems(s,youtube));
 function reviewed(item){const d=model.reviewDraft(item);d.confirmed=true;d.rows=[{text:'1:30 전부 SET, AUTO 온',checked:[true,true,true,true,true,true]}];if(item.damage.ambiguous)d.damage=item.damage.options[0];return d;}
 function fixture(){const f=runtimeFixture(),context=f.evaluate('this');context.model=model;f.evaluate('externalReviewModule=this.model; data.settings.editable=true;');return f;}
-test('loading saved automatic exclusion states repairs readers immediately and saves once only in editable admin mode',()=>{
- const f=runtimeFixture(),t=structuredClone(f.get().tactics[0]);
- Object.assign(t,{party:['메두사','사쿠라','그레이스','알리스','할무기'],rows:[
-  {id:'old-grace',text:'AUTO 온, 그레이스 제외 SET',checked:[false,false,true,false,false,true],manualChecks:false},
-  {id:'next-grace',text:'1:12 메두사 후 그레이스 ON',checked:[false,false,true,false,false,true],manualChecks:false}
- ]});
- f.get().tactics=[t];f.get().result.sealed=false;
- f.evaluate('syncState.started=true;syncState.ready=true;syncState.status="saved";syncState.canEdit=false;data.settings.editable=false;importedDangoCheckedSeasons=data.seasons;fixture.repairSaves=0;persist=()=>fixture.repairSaves++;');
- f.evaluate('synchronizeSavedExcludedSets()');
- assert.deepEqual(Array.from(t.rows[0].checked),[true,true,false,true,true,true]);
- assert.deepEqual(Array.from(t.rows[1].checked),[true,true,true,true,true,true]);
- assert.equal(f.evaluate('fixture.repairSaves'),0);
- f.evaluate('syncState.canEdit=true;data.settings.editable=true;synchronizeSavedExcludedSets();synchronizeSavedExcludedSets();');
- assert.equal(f.evaluate('fixture.repairSaves'),1);
+test('list and workspace render saved SET flags even when a local interpretation would differ',()=>{
+ const f=runtimeFixture(),doc=structuredClone(f.sharedDocument()),season=doc.seasons[doc.activeMonth];
+ const rows=[
+  {id:'start',text:'AUTO 온, 전부 SET',checked:[true,true,true,true,true,true],manualChecks:false},
+  {id:'off',text:'1:09 호마레 후 호마레 OFF',checked:[true,true,true,false,true,true],manualChecks:false},
+  {id:'homare',text:'0:56 미소라 후 호마레 제외 OFF',checked:[false,false,false,true,false,true],manualChecks:false},
+  {id:'next',text:'0:52 와이번 후 란파 ON',checked:[false,true,false,true,false,true],manualChecks:false}
+ ];
+ const tactic={...season.tactics[0],id:'boss5',stage:4,boss:5,category:'main',hidden:false,deletedAt:null,
+  party:['에리스','란파','미소라','호마레','바이올렛'],rows,text:rows.map(r=>r.text).join('\n')};
+ season.tactics=[tactic];season.result.sealed=false;
+ Object.assign(f.sync,{started:true,ready:true,status:'saved'});
+ Object.assign(f.ui,{section:'tactics',selectedTactic:tactic.id,boss:5});
+ f.ext.workGroup='main';
+ f.evaluate('fixture.saves=0;persist=()=>fixture.saves++;fixture.tasks=[];globalThis.queueMicrotask=fn=>fixture.tasks.push(fn)');
+ // The second response deliberately disagrees with the parser. A refresh must
+ // replace the previous flags with exactly what the server sent, even for automatic rows.
+ for(const homare of [true,false]){
+  rows[2].checked[3]=homare;
+  f.applySharedDocument(doc);
+  for(const editable of [false,true]){
+   f.sync.canEdit=editable;f.get().settings.editable=editable;
+   for(const tab of ['accordion','workspace']){
+    f.ui.tabs.tactics=tab;f.ext.accordionOpen=true;f.evaluate('render()');
+    const inputs=[...f.elements.app.innerHTML.matchAll(/<input [^>]*data-input="v2-row-check"[^>]*>/g)];
+    assert.deepEqual(inputs.map(([tag])=>/\bchecked\b/.test(tag)),rows.flatMap(r=>r.checked),tab);
+    assert.deepEqual(f.get().tactics[0].rows,rows);
+    assert.deepEqual(f.get().seasons[doc.activeMonth].tactics[0].rows,rows);
+   }
+  }
+ }
+ assert.equal(f.evaluate('fixture.saves'),0);
+ assert.equal(f.evaluate('fixture.tasks.length'),0);
 });
 test('video damage labels and initial imports floor to one decimal while retaining precise source matching values',()=>{
  for(const [value,label]of [[3.24,'3.2억'],[3.29,'3.2억'],[3.3,'3.3억'],[4.5172,'4.5억'],[4,'4.0억']])assert.equal(model.damageLabel(value),label);
