@@ -4,6 +4,7 @@ import {readFileSync} from 'node:fs';
 import {createExternalReview} from '../public/aikurumi-review-ui.mjs';
 
 const manifest=JSON.parse(readFileSync(new URL('../public/aikurumi-months/index.json',import.meta.url),'utf8'));
+const throughDecember=()=>({...manifest,months:manifest.months.filter(m=>m.month<='2026-12')});
 function fixture({currentMonth='2026-11',index=()=>manifest,fail=()=>false}={}){
  const requests=[],writes=[],seasons={[currentMonth]:{tactics:[],recommendations:[]}};
  const root={isConnected:true,innerHTML:'',addEventListener(){},querySelector(){return null;}};
@@ -47,7 +48,7 @@ test('next month refreshes the manifest so newly published data can be loaded im
 });
 
 test('December rolls to January and unavailable months retain the current data and manual draft',async()=>{
- const {workspace,root,writes,requests}=fixture({currentMonth:'2026-12'});await workspace.load();
+ const {workspace,root,writes,requests}=fixture({currentMonth:'2026-12',index:throughDecember});await workspace.load();
  assert.equal(workspace.month,'2026-12');assert.equal(workspace.nextMonth(),'2027-01');
  const item=workspace.current(),draft=workspace.draft(item),items=workspace.items,snapshots=workspace.snapshots,selected=workspace.selected;
  draft.note='다음 달 확인 중 직접 작성';draft.edited=true;draft.confirmed=true;
@@ -60,7 +61,7 @@ test('December rolls to January and unavailable months retain the current data a
 });
 
 test('an explicit missing month never silently falls back to the latest published month',async()=>{
- const {workspace,writes}=fixture();await workspace.load();const items=workspace.items;
+ const {workspace,writes}=fixture({index:throughDecember});await workspace.load();const items=workspace.items;
  await workspace.load('2027-02',{refreshIndex:true});
  assert.equal(workspace.month,'2026-11');assert.equal(workspace.items,items);assert.equal(workspace.ready,true);
  assert.match(workspace.error,/2027\.02/);assert.equal(writes.length,0);
