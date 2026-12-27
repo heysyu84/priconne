@@ -57,7 +57,7 @@ function seed(){
  return {version:1,settings:{theme:'light',large:false,compact:true,editable:true,days:5,daily:3,defaultDay:3},members,bosses,logs,tactics,rates:[[1.8,1.8,1.8,1.8,1.8],[2.4,2.4,2.4,2.4,2.4],[3.5,3.6,3.7,3.8,3.9]]};
 }
 let data;try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');data=saved?.version===1?saved:seed();}catch{data=seed();}
-const ui={section:'overview',tabs:{overview:'bosses',tactics:'workspace',records:'ranking',clan:'members'},day:data.settings.defaultDay,month:'2026-10',boss:0,query:'',logType:'all',page:1,memberSort:'remaining',sortDir:-1,rankSort:'contribution',profile:'__clan__',selectedTactic:data.tactics.find(t=>!t.hidden)?.id,library:'all',carry:90,settingsTab:'display',memberFilter:'active',toolTab:'calculator',logReturn:null,libraryOpen:true};
+const ui={section:'overview',tabs:{overview:'bosses',tactics:'workspace',records:'ranking',clan:'rates'},day:data.settings.defaultDay,month:'2026-10',boss:0,query:'',logType:'all',page:1,memberSort:'remaining',sortDir:-1,rankSort:'contribution',profile:'__clan__',selectedTactic:data.tactics.find(t=>!t.hidden)?.id,library:'all',carry:90,settingsTab:'display',memberFilter:'active',toolTab:'calculator',logReturn:null,libraryOpen:true};
 let undoState=null,toastTimer;
 const app=document.getElementById('app'),drawer=document.getElementById('drawer');
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(data));}catch{toast('이 브라우저에서는 저장 공간을 사용할 수 없습니다.');}applyAppearance();}
@@ -454,7 +454,16 @@ function completeRoster(alumni=false){
  return `<div class="toolbar"><div class="toolbar-left"><input class="search-input" id="roster-search" data-input="v2-roster-query" aria-label="클랜원 검색" placeholder="이름 · 초성 · UID" value="${X(ext.rosterQuery)}"><span>${members.length}명</span></div>${simpleButton('추가','add-member')}</div>`+rowTable(['클랜원','상태',''],page.rows.map(m=>`<tr class="${m.status==='graduated'?'graduated':''}"><td>${memberLink(m)}</td><td class="center">${m.status==='active'?'재적':'탈퇴'}</td><td class="right">${simpleButton('정보','v3-member-info',m.id,'quiet')}</td></tr>`),'roster-table dense-table')+page.footer;
 }
 
-function fullClan(){return titleBar(ui.tabs.clan==='settings'?'설정':'클랜 DB')+pageTabs([['members','클랜원'],['alumni','역대 클랜원'],['rates','기여도'],['characters','캐릭터·초상화'],['settings','설정']])+({members:()=>completeRoster(false),alumni:()=>completeRoster(true),rates:completeRates,characters:characterLibrary,settings:completeSettings}[ui.tabs.clan]||(()=>completeRoster(false)))();}
+function fullClan(){
+  const admin=adminMode();
+  if(ui.tabs.clan==='characters'&&!admin)ui.tabs.clan='members';
+  const tabs=[['rates','기여도'],['members','클랜원'],['alumni','역대 클랜원'],['future','미래 보스']];
+  if(admin)tabs.push(['characters','캐릭터·초상화']);
+  tabs.push(['settings','설정']);
+  const views={rates:completeRates,members:()=>completeRoster(false),alumni:()=>completeRoster(true),
+    future:futureBossSettings,characters:characterLibrary,settings:completeSettings};
+  return titleBar(ui.tabs.clan==='settings'?'설정':'클랜 DB')+pageTabs(tabs)+(views[ui.tabs.clan]||views.members)();
+}
 
 
 function completeBossFilter(){const values=[0,1,2,3,4,5,...(ui.section==='tactics'&&['workspace','accordion'].includes(ui.tabs.tactics)&&ext.stage===4?[-1]:[])];return `<div class="filter-group boss-filter" role="group" aria-label="보스 필터">${values.map(n=>`<button data-action="boss-filter" data-value="${n}" class="${ui.boss===n?'active':''}" style="${n>0?bossStyle(n):''}" aria-pressed="${ui.boss===n}">${n===0?'전체':n===-1?'미분류':n+'넴'}</button>`).join('')}</div>`;}
@@ -1559,7 +1568,6 @@ completeSettings=()=>{
   if(!tabs.some(([key])=>key===ext.settingsPage))ext.settingsPage='display';
   return `<div class="settings-navigation">${tabs.map(([key,name])=>`<button class="${ext.settingsPage===key?'active':''}" data-action="v2-settings-page" data-value="${key}">${name}</button>`).join('')}</div>`+({display:settingsDisplay,rules:settingsRules,future:futureBossSettings,copy:settingsCopy,data:settingsData,access:settingsAccess,links:settingsLinks}[ext.settingsPage]||settingsDisplay)();
 };
-fullClan=()=>titleBar(ui.tabs.clan==='settings'?'설정':'클랜 DB')+pageTabs([['members','클랜원'],['alumni','역대 클랜원'],['rates','기여도'],['future','미래 보스'],['characters','캐릭터·초상화'],['settings','설정']])+({members:()=>completeRoster(false),alumni:()=>completeRoster(true),rates:completeRates,future:futureBossSettings,characters:characterLibrary,settings:completeSettings}[ui.tabs.clan]||(()=>completeRoster(false)))();
 document.addEventListener('click',async event=>{
   const button=event.target.closest('[data-action]');if(!button||button.disabled)return;const action=button.dataset.action;if(!['copy-edit','copy-pick-start','copy-pick-stop','copy-reset'].includes(action)&&!action.startsWith('future-'))return;
   event.preventDefault();event.stopImmediatePropagation();
@@ -1900,10 +1908,6 @@ function fullTactics(){
 subpageNames.tactics.stage3='3단계 분배';
 subpageNames.tactics.accordion='택틱 목록';
 
-fullClan=()=>{
-  if(ui.tabs.clan==='characters'&&!adminMode())ui.tabs.clan='members';
-  return titleBar(ui.tabs.clan==='settings'?'설정':'클랜 DB')+pageTabs([['members','클랜원'],['alumni','역대 클랜원'],['rates','기여도'],['future','미래 보스'],...(adminMode()?[['characters','캐릭터·초상화']]:[]),['settings','설정']])+({members:()=>completeRoster(false),alumni:()=>completeRoster(true),rates:completeRates,future:futureBossSettings,characters:characterLibrary,settings:completeSettings}[ui.tabs.clan]||(()=>completeRoster(false)))();
-};
 fullRecords=()=>{
   if(ui.tabs.records==='hall'){ui.tabs.records='history';ext.honorsView='counts';history.replaceState(null,'','#records/history/counts');}
   return titleBar('기록·통계',ui.tabs.records==='profile'?'':simpleButton('인쇄','print'))+pageTabs([['ranking','월간 순위'],['profile','개인 이력'],['archive','과거 기록'],['history','명예의 전당'],['chronicle','아카이브']])+({ranking:completeRanking,profile:completeProfile,archive:completeArchive,history:completeHonors,chronicle:completeClanArchive}[ui.tabs.records]||completeRanking)();

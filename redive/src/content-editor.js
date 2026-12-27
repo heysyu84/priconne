@@ -84,7 +84,6 @@ completeSettings=()=>{
   if(!tabs.some(([key])=>key===ext.settingsPage))ext.settingsPage='display';
   return `<div class="settings-navigation">${tabs.map(([key,name])=>`<button class="${ext.settingsPage===key?'active':''}" data-action="v2-settings-page" data-value="${key}">${name}</button>`).join('')}</div>`+({display:settingsDisplay,rules:settingsRules,future:futureBossSettings,copy:settingsCopy,data:settingsData,access:settingsAccess,links:settingsLinks}[ext.settingsPage]||settingsDisplay)();
 };
-fullClan=()=>titleBar(ui.tabs.clan==='settings'?'설정':'클랜 DB')+pageTabs([['members','클랜원'],['alumni','역대 클랜원'],['rates','기여도'],['future','미래 보스'],['characters','캐릭터·초상화'],['settings','설정']])+({members:()=>completeRoster(false),alumni:()=>completeRoster(true),rates:completeRates,future:futureBossSettings,characters:characterLibrary,settings:completeSettings}[ui.tabs.clan]||(()=>completeRoster(false)))();
 document.addEventListener('click',async event=>{
   const button=event.target.closest('[data-action]');if(!button||button.disabled)return;const action=button.dataset.action;if(!['copy-edit','copy-pick-start','copy-pick-stop','copy-reset'].includes(action)&&!action.startsWith('future-'))return;
   event.preventDefault();event.stopImmediatePropagation();

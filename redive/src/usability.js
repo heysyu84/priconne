@@ -54,10 +54,6 @@ function fullTactics(){
 subpageNames.tactics.stage3='3단계 분배';
 subpageNames.tactics.accordion='택틱 목록';
 
-fullClan=()=>{
-  if(ui.tabs.clan==='characters'&&!adminMode())ui.tabs.clan='members';
-  return titleBar(ui.tabs.clan==='settings'?'설정':'클랜 DB')+pageTabs([['members','클랜원'],['alumni','역대 클랜원'],['rates','기여도'],['future','미래 보스'],...(adminMode()?[['characters','캐릭터·초상화']]:[]),['settings','설정']])+({members:()=>completeRoster(false),alumni:()=>completeRoster(true),rates:completeRates,future:futureBossSettings,characters:characterLibrary,settings:completeSettings}[ui.tabs.clan]||(()=>completeRoster(false)))();
-};
 fullRecords=()=>{
   if(ui.tabs.records==='hall'){ui.tabs.records='history';ext.honorsView='counts';history.replaceState(null,'','#records/history/counts');}
   return titleBar('기록·통계',ui.tabs.records==='profile'?'':simpleButton('인쇄','print'))+pageTabs([['ranking','월간 순위'],['profile','개인 이력'],['archive','과거 기록'],['history','명예의 전당'],['chronicle','아카이브']])+({ranking:completeRanking,profile:completeProfile,archive:completeArchive,history:completeHonors,chronicle:completeClanArchive}[ui.tabs.records]||completeRanking)();

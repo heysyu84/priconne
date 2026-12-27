@@ -51,7 +51,7 @@ function seed(){
  return {version:1,settings:{theme:'light',large:false,compact:true,editable:true,days:5,daily:3,defaultDay:3},members,bosses,logs,tactics,rates:[[1.8,1.8,1.8,1.8,1.8],[2.4,2.4,2.4,2.4,2.4],[3.5,3.6,3.7,3.8,3.9]]};
 }
 let data;try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');data=saved?.version===1?saved:seed();}catch{data=seed();}
-const ui={section:'overview',tabs:{overview:'bosses',tactics:'workspace',records:'ranking',clan:'members'},day:data.settings.defaultDay,month:'2026-10',boss:0,query:'',logType:'all',page:1,memberSort:'remaining',sortDir:-1,rankSort:'contribution',profile:'__clan__',selectedTactic:data.tactics.find(t=>!t.hidden)?.id,library:'all',carry:90,settingsTab:'display',memberFilter:'active',toolTab:'calculator',logReturn:null,libraryOpen:true};
+const ui={section:'overview',tabs:{overview:'bosses',tactics:'workspace',records:'ranking',clan:'rates'},day:data.settings.defaultDay,month:'2026-10',boss:0,query:'',logType:'all',page:1,memberSort:'remaining',sortDir:-1,rankSort:'contribution',profile:'__clan__',selectedTactic:data.tactics.find(t=>!t.hidden)?.id,library:'all',carry:90,settingsTab:'display',memberFilter:'active',toolTab:'calculator',logReturn:null,libraryOpen:true};
 let undoState=null,toastTimer;
 const app=document.getElementById('app'),drawer=document.getElementById('drawer');
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(data));}catch{toast('이 브라우저에서는 저장 공간을 사용할 수 없습니다.');}applyAppearance();}

@@ -3,6 +3,16 @@ import {runtimeFixture} from './runtime-fixture.mjs';
 
 const app=runtimeFixture();
 const data=app.get();
+app.evaluate("nav('clan')");
+assert.equal(app.ui.tabs.clan,'rates','Opening the clan database should immediately show contribution rates');
+for(const editable of [false,true]){
+  data.settings.editable=editable;
+  const tabs=[...app.fullClan().matchAll(/data-group="clan" data-value="([^"]+)"/g)].map(m=>m[1]);
+  assert.deepEqual(tabs,['rates','members','alumni','future',...(editable?['characters']:[]),'settings']);
+}
+data.settings.editable=false;
+app.evaluate("nav('clan','members');nav('overview');nav('clan')");
+assert.equal(app.ui.tabs.clan,'members','Returning to the clan database should keep the selected tab');
 const initial=app.ui.month,november='2026-11',december='2026-12';
 data.seasons[november]=structuredClone(data.seasons[initial]);
 data.seasons[december]=structuredClone(data.seasons[initial]);

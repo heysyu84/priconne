@@ -67,4 +67,13 @@ function completeRoster(alumni=false){
  return `<div class="toolbar"><div class="toolbar-left"><input class="search-input" id="roster-search" data-input="v2-roster-query" aria-label="클랜원 검색" placeholder="이름 · 초성 · UID" value="${X(ext.rosterQuery)}"><span>${members.length}명</span></div>${simpleButton('추가','add-member')}</div>`+rowTable(['클랜원','상태',''],page.rows.map(m=>`<tr class="${m.status==='graduated'?'graduated':''}"><td>${memberLink(m)}</td><td class="center">${m.status==='active'?'재적':'탈퇴'}</td><td class="right">${simpleButton('정보','v3-member-info',m.id,'quiet')}</td></tr>`),'roster-table dense-table')+page.footer;
 }
 
-function fullClan(){return titleBar(ui.tabs.clan==='settings'?'설정':'클랜 DB')+pageTabs([['members','클랜원'],['alumni','역대 클랜원'],['rates','기여도'],['characters','캐릭터·초상화'],['settings','설정']])+({members:()=>completeRoster(false),alumni:()=>completeRoster(true),rates:completeRates,characters:characterLibrary,settings:completeSettings}[ui.tabs.clan]||(()=>completeRoster(false)))();}
+function fullClan(){
+  const admin=adminMode();
+  if(ui.tabs.clan==='characters'&&!admin)ui.tabs.clan='members';
+  const tabs=[['rates','기여도'],['members','클랜원'],['alumni','역대 클랜원'],['future','미래 보스']];
+  if(admin)tabs.push(['characters','캐릭터·초상화']);
+  tabs.push(['settings','설정']);
+  const views={rates:completeRates,members:()=>completeRoster(false),alumni:()=>completeRoster(true),
+    future:futureBossSettings,characters:characterLibrary,settings:completeSettings};
+  return titleBar(ui.tabs.clan==='settings'?'설정':'클랜 DB')+pageTabs(tabs)+(views[ui.tabs.clan]||views.members)();
+}
