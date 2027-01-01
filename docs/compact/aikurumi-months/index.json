@@ -25,7 +25,15 @@
       "stage4": "aikurumi-months/2027-01/stage4.json",
       "youtube": "aikurumi-months/2027-01/youtube.json",
       "source": "aikurumi.cn",
-      "collectedAt": "2026-12-31T10:50:41.819Z"
+      "collectedAt": "2027-01-01T11:00:15.887Z"
+    },
+    {
+      "month": "2027-02",
+      "stage3": "aikurumi-months/2027-02/stage3.json",
+      "stage4": "aikurumi-months/2027-02/stage4.json",
+      "youtube": "aikurumi-months/2027-02/youtube.json",
+      "source": "aikurumi.cn",
+      "collectedAt": "2027-01-01T11:00:23.844Z"
     }
   ]
 }

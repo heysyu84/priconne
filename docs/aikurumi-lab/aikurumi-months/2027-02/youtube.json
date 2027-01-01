@@ -1,0 +1,3831 @@
+{
+  "schema": "nyang-youtube-tactic-candidates-v1",
+  "extractionVersion": "20261030-except01",
+  "source": "YouTube Data API v3",
+  "readOnly": true,
+  "registrationAllowed": false,
+  "fetchedAt": "2027-01-01T11:00:24.845Z",
+  "expiresAt": "2027-01-29T11:00:24.845Z",
+  "videoCount": 22,
+  "requestedVideoCount": 26,
+  "missingVideoCount": 4,
+  "totalReferences": 124,
+  "statuses": {
+    "no-youtube-tl": 100,
+    "video-unavailable": 4,
+    "partial": 11,
+    "video-timeline-only": 7,
+    "empty-description": 1,
+    "needs-source-check": 1
+  },
+  "references": [
+    {
+      "stage": 3,
+      "boss": 1,
+      "taskId": 15088,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zVfPXRxDdD4",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 1,
+      "taskId": 15093,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zVfPXRxDdD4",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 1,
+      "taskId": 15097,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zVfPXRxDdD4",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 1,
+      "taskId": 15099,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zVfPXRxDdD4",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 1,
+      "taskId": 15116,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "6wBzvyXbcuQ",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 1,
+      "taskId": 15122,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "6wBzvyXbcuQ",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 1,
+      "taskId": 15127,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "6wBzvyXbcuQ",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 1,
+      "taskId": 15129,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "6wBzvyXbcuQ",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 1,
+      "taskId": 15308,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 1,
+      "taskId": 15309,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 1,
+      "taskId": 15310,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 1,
+      "taskId": 15311,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 1,
+      "taskId": 15330,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "COzMS0rkhEU",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=COzMS0rkhEU",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 1,
+      "taskId": 15331,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "COzMS0rkhEU",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=COzMS0rkhEU",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 1,
+      "taskId": 15332,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "COzMS0rkhEU",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=COzMS0rkhEU",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 2,
+      "taskId": 15090,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zVfPXRxDdD4",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 2,
+      "taskId": 15095,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zVfPXRxDdD4",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 2,
+      "taskId": 15100,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zVfPXRxDdD4",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 2,
+      "taskId": 15118,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "6wBzvyXbcuQ",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 2,
+      "taskId": 15121,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "6wBzvyXbcuQ",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 2,
+      "taskId": 15128,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "6wBzvyXbcuQ",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 2,
+      "taskId": 15130,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "6wBzvyXbcuQ",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 2,
+      "taskId": 15312,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 2,
+      "taskId": 15313,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 2,
+      "taskId": 15314,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 2,
+      "taskId": 15315,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 3,
+      "taskId": 15092,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zVfPXRxDdD4",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 3,
+      "taskId": 15094,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zVfPXRxDdD4",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 3,
+      "taskId": 15120,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "6wBzvyXbcuQ",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 3,
+      "taskId": 15131,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "6wBzvyXbcuQ",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 3,
+      "taskId": 15316,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 3,
+      "taskId": 15317,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 3,
+      "taskId": 15318,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 3,
+      "taskId": 15319,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 4,
+      "taskId": 15091,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zVfPXRxDdD4",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 4,
+      "taskId": 15098,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zVfPXRxDdD4",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 4,
+      "taskId": 15101,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zVfPXRxDdD4",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 4,
+      "taskId": 15119,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "6wBzvyXbcuQ",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 4,
+      "taskId": 15132,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "6wBzvyXbcuQ",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 4,
+      "taskId": 15320,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 4,
+      "taskId": 15321,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 4,
+      "taskId": 15322,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 4,
+      "taskId": 15323,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 4,
+      "taskId": 15333,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "COzMS0rkhEU",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=COzMS0rkhEU",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 4,
+      "taskId": 15334,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "COzMS0rkhEU",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=COzMS0rkhEU",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 4,
+      "taskId": 15335,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "COzMS0rkhEU",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=COzMS0rkhEU",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 5,
+      "taskId": 15089,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zVfPXRxDdD4",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 5,
+      "taskId": 15096,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zVfPXRxDdD4",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 5,
+      "taskId": 15117,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "6wBzvyXbcuQ",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 5,
+      "taskId": 15324,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 5,
+      "taskId": 15325,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 5,
+      "taskId": 15326,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 3,
+      "boss": 5,
+      "taskId": 15327,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vTdUhOvH_fY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15082,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "5pY-t5aQsK4",
+      "status": "video-unavailable",
+      "matching": "no-description",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=5pY-t5aQsK4",
+      "youtubeHasTactic": null,
+      "tacticLocation": "description",
+      "commentReadStatus": "not-requested"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15109,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "_K45c-Y3kr8",
+      "status": "partial",
+      "matching": "unique-party-section",
+      "rowCount": 13,
+      "issues": [
+        "unparsed-instructions",
+        "translation-incomplete"
+      ],
+      "warnings": [],
+      "rows": [
+        {
+          "time": "1:30",
+          "text": "1:30 시작( 후 AUTO 온, 블룸, 성라엘, 마리 SET",
+          "checked": [
+            true,
+            true,
+            false,
+            true,
+            false,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:16",
+          "text": "1:16 성라엘 후 에로체 ON, 성라엘 OFF",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:16",
+          "text": "ㄴ [원문 확인: 에로체]",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:13",
+          "text": "1:13 블룸 UB",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:11",
+          "text": "1:11 성라엘 후 성라엘 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:06",
+          "text": "1:06 에로체 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:05",
+          "text": "1:05 마리 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:03",
+          "text": "1:03 성라엘 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:01",
+          "text": "1:01 오우카 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:01",
+          "text": "ㄴ [원문 확인: 블룸]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "0:59",
+          "text": "0:59 보스 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "0:56",
+          "text": "0:56 에로체 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "0:54",
+          "text": "0:54 성라엘 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": false
+        }
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=_K45c-Y3kr8",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "conditions": {
+        "tp": "",
+        "fields": []
+      },
+      "omittedRows": 0,
+      "unresolvedRows": 2,
+      "translatedRows": 11,
+      "warningCount": 2,
+      "unknownActorCount": 0,
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15110,
+      "linkIndex": 3,
+      "linkOrdinal": 1,
+      "videoId": "MG3IJiapH0w",
+      "status": "partial",
+      "matching": "unique-party-section",
+      "rowCount": 9,
+      "issues": [
+        "unparsed-instructions",
+        "translation-incomplete"
+      ],
+      "warnings": [],
+      "rows": [
+        {
+          "time": null,
+          "text": "AUTO 오프, 앤글레어, 블룸, 마리 SET",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            false,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:13",
+          "text": "1:13 블룸 후 에로체 ON, AUTO 온",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:03",
+          "text": "1:03 성유이 후 성유이 ON, AUTO 오프",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "0:32",
+          "text": "0:32 에로체 후 에로체 OFF",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "0:20",
+          "text": "0:20 アングレ 후 에로체 ON, AUTO 온, 성유이 OFF",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "0:20",
+          "text": "ㄴ [원문 확인: プリコネR関連動画はこちら↓]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "0:20",
+          "text": "ㄴ [원문 확인: ツイッター]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "0:20",
+          "text": "ㄴ [원문 확인: さんだ]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "0:20",
+          "text": "ㄴ [원문 확인: プリコネR公式]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": true
+        }
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=MG3IJiapH0w",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "conditions": {
+        "tp": "",
+        "fields": [
+          {
+            "label": "속성 레벨",
+            "value": "불 Lv1000"
+          },
+          {
+            "label": "캐릭터 레벨",
+            "value": "Lv367"
+          }
+        ]
+      },
+      "omittedRows": 0,
+      "unresolvedRows": 5,
+      "translatedRows": 4,
+      "warningCount": 4,
+      "unknownActorCount": 0,
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15211,
+      "linkIndex": 1,
+      "linkOrdinal": 0,
+      "videoId": "1hGUqN-PJnA",
+      "status": "partial",
+      "matching": "unique-party-section",
+      "rowCount": 7,
+      "issues": [
+        "translation-incomplete"
+      ],
+      "warnings": [],
+      "rows": [
+        {
+          "time": null,
+          "text": "AUTO 온, 앤글레어, 블룸, 마리 SET",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:11",
+          "text": "1:11 アングレ → 후 앤글레어 OFF",
+          "checked": [
+            true,
+            false,
+            true,
+            false,
+            false,
+            true
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:00",
+          "text": "1:00 블룸 후 에로체 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:00",
+          "text": "ㄴ 에로체 후 앤글레어 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "0:52",
+          "text": "0:52 アングレ→ 후 앤글레어 OFF",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "0:41",
+          "text": "0:41 오우카 후 오우카, 앤글레어 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "0:22",
+          "text": "0:22 오우카 후 오우카 OFF",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": false
+        }
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=1hGUqN-PJnA",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "conditions": {
+        "tp": "",
+        "fields": [
+          {
+            "label": "속성 레벨",
+            "value": "1000"
+          }
+        ]
+      },
+      "omittedRows": 0,
+      "unresolvedRows": 2,
+      "translatedRows": 5,
+      "warningCount": 0,
+      "unknownActorCount": 0,
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15211,
+      "linkIndex": 1,
+      "linkOrdinal": 1,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15240,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15241,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15242,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15243,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15244,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15245,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15246,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15247,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15248,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15249,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15250,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15251,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15263,
+      "linkIndex": 1,
+      "linkOrdinal": 1,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15284,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15285,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15337,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "MxDUKue7gRo",
+      "status": "partial",
+      "matching": "unique-party-section",
+      "rowCount": 10,
+      "issues": [
+        "unparsed-instructions",
+        "translation-incomplete"
+      ],
+      "warnings": [],
+      "rows": [
+        {
+          "time": null,
+          "text": "AUTO 온, 윈로에, 프셰피, 수리코 SET",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:07",
+          "text": "1:07 프셰피 후 시부린 ON, 수리코 OFF",
+          "checked": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "0:50",
+          "text": "0:50 수메스 후 수리코 ON, AUTO 오프",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "0:32",
+          "text": "0:32 수리코 후 수메스 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "0:14",
+          "text": "0:14 프셰피 후 윈로에, 프셰피 OFF",
+          "checked": [
+            true,
+            true,
+            false,
+            false,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "0:05",
+          "text": "0:05 보스 후 윈로에, 프셰피 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "0:05",
+          "text": "ㄴ [원문 확인: プリコネR関連動画はこちら↓]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "0:05",
+          "text": "ㄴ [원문 확인: ツイッター]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "0:05",
+          "text": "ㄴ [원문 확인: さんだ]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "0:05",
+          "text": "ㄴ [원문 확인: プリコネR公式]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        }
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=MxDUKue7gRo",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "conditions": {
+        "tp": "",
+        "fields": [
+          {
+            "label": "속성 레벨",
+            "value": "물 Lv1000"
+          },
+          {
+            "label": "캐릭터 레벨",
+            "value": "Lv367"
+          }
+        ]
+      },
+      "omittedRows": 0,
+      "unresolvedRows": 4,
+      "translatedRows": 6,
+      "warningCount": 4,
+      "unknownActorCount": 0,
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 1,
+      "taskId": 15343,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "c1_yyNipO4g",
+      "status": "video-timeline-only",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=c1_yyNipO4g",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 2,
+      "taskId": 15086,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "T_CpJIhQ7dw",
+      "status": "video-unavailable",
+      "matching": "no-description",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=T_CpJIhQ7dw",
+      "youtubeHasTactic": null,
+      "tacticLocation": "description",
+      "commentReadStatus": "not-requested"
+    },
+    {
+      "stage": 6,
+      "boss": 2,
+      "taskId": 15105,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "7MaWSc0n_kY",
+      "status": "partial",
+      "matching": "unique-party-section",
+      "rowCount": 10,
+      "issues": [
+        "unparsed-instructions",
+        "translation-incomplete"
+      ],
+      "warnings": [],
+      "rows": [
+        {
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 전부 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:18",
+          "text": "1:18 프캬루 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:12",
+          "text": "1:12 프캬루 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:11",
+          "text": "1:11 [원문 확인: ネフライトワイバーン]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:10",
+          "text": "1:10 밤피 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:05",
+          "text": "1:05 프캬루 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:02",
+          "text": "1:02 프캬루 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:01",
+          "text": "1:01 밤피 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:00",
+          "text": "1:00 알네카 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:00",
+          "text": "ㄴ [원문 확인: ネフライトワイバーン]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        }
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=7MaWSc0n_kY",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "conditions": {
+        "tp": "",
+        "fields": []
+      },
+      "omittedRows": 0,
+      "unresolvedRows": 2,
+      "translatedRows": 8,
+      "warningCount": 1,
+      "unknownActorCount": 0,
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 2,
+      "taskId": 15106,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "ASVcjF95hGY",
+      "status": "partial",
+      "matching": "unique-party-section",
+      "rowCount": 9,
+      "issues": [
+        "ambiguous-alias",
+        "unparsed-instructions",
+        "translation-incomplete"
+      ],
+      "warnings": [],
+      "rows": [
+        {
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 전부 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:18",
+          "text": "1:18 [원문 확인: キャル]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:12",
+          "text": "1:12 [원문 확인: キャル]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:11",
+          "text": "1:11 [원문 확인: ネフライトワイバーン]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:10",
+          "text": "1:10 밤피 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:05",
+          "text": "1:05 [원문 확인: キャル]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:01",
+          "text": "1:01 [원문 확인: キャル]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:00",
+          "text": "1:00 [원문 확인: ネフライトワイバーン]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "0:58",
+          "text": "0:58 밤피 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        }
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=ASVcjF95hGY",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "conditions": {
+        "tp": "",
+        "fields": []
+      },
+      "omittedRows": 0,
+      "unresolvedRows": 6,
+      "translatedRows": 3,
+      "warningCount": 2,
+      "unknownActorCount": 0,
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 2,
+      "taskId": 15153,
+      "linkIndex": 1,
+      "linkOrdinal": 1,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 2,
+      "taskId": 15252,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 2,
+      "taskId": 15253,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 2,
+      "taskId": 15254,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 2,
+      "taskId": 15255,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 2,
+      "taskId": 15286,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 2,
+      "taskId": 15287,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 2,
+      "taskId": 15288,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 2,
+      "taskId": 15289,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 2,
+      "taskId": 15344,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "c1_yyNipO4g",
+      "status": "video-timeline-only",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=c1_yyNipO4g",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 2,
+      "taskId": 15345,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "c1_yyNipO4g",
+      "status": "video-timeline-only",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=c1_yyNipO4g",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 3,
+      "taskId": 15212,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "ZS7jmg4hQOA",
+      "status": "empty-description",
+      "matching": "no-description",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=ZS7jmg4hQOA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 3,
+      "taskId": 15239,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "D1F_8rRFT58",
+      "status": "partial",
+      "matching": "unique-party-section",
+      "rowCount": 9,
+      "issues": [
+        "unparsed-instructions",
+        "translation-incomplete"
+      ],
+      "warnings": [],
+      "rows": [
+        {
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 봄쿄카 제외 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:09",
+          "text": "1:09 향코로 후 봄쿄카 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:09",
+          "text": "ㄴ [원문 확인: 봄쿄카]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:09",
+          "text": "ㄴ [원문 확인: 뉴즈루]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:09",
+          "text": "ㄴ [원문 확인: 피오]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:09",
+          "text": "ㄴ [원문 확인: 수리스]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:04",
+          "text": "1:04 보스 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:02",
+          "text": "1:02 향코로 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:02",
+          "text": "ㄴ [원문 확인: 봄쿄카]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        }
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=D1F_8rRFT58",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "conditions": {
+        "tp": "",
+        "fields": []
+      },
+      "omittedRows": 0,
+      "unresolvedRows": 5,
+      "translatedRows": 4,
+      "warningCount": 4,
+      "unknownActorCount": 0,
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 3,
+      "taskId": 15256,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 3,
+      "taskId": 15258,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 3,
+      "taskId": 15290,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 3,
+      "taskId": 15291,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 3,
+      "taskId": 15292,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 3,
+      "taskId": 15338,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zeRGWom39UY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zeRGWom39UY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 3,
+      "taskId": 15342,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zPwkamR4zQk",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zPwkamR4zQk",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 3,
+      "taskId": 15346,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "c1_yyNipO4g",
+      "status": "video-timeline-only",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=c1_yyNipO4g",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 3,
+      "taskId": 15351,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "sPYJbH7B77c",
+      "status": "partial",
+      "matching": "unique-party-section",
+      "rowCount": 9,
+      "issues": [
+        "unparsed-instructions",
+        "translation-incomplete"
+      ],
+      "warnings": [],
+      "rows": [
+        {
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 성야네, 수사렌 SET",
+          "checked": [
+            true,
+            false,
+            false,
+            true,
+            false,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:21",
+          "text": "1:21 수사렌 후 시부린, 수레이 ON, AUTO 온",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:21",
+          "text": "ㄴ [원문 확인: 시부린]",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:21",
+          "text": "ㄴ [원문 확인: 수레이]",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:19",
+          "text": "1:19 성야네 UB",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:17",
+          "text": "1:17 수리코 UB",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:12",
+          "text": "1:12 보스 UB",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:12",
+          "text": "ㄴ 성야네 UB",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:10",
+          "text": "1:10 수레이 UB",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "needsReview": false
+        }
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=sPYJbH7B77c",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "conditions": {
+        "tp": "",
+        "fields": []
+      },
+      "omittedRows": 0,
+      "unresolvedRows": 2,
+      "translatedRows": 7,
+      "warningCount": 2,
+      "unknownActorCount": 0,
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 4,
+      "taskId": 15084,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "w0NzTTJczHI",
+      "status": "video-unavailable",
+      "matching": "no-description",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=w0NzTTJczHI",
+      "youtubeHasTactic": null,
+      "tacticLocation": "description",
+      "commentReadStatus": "not-requested"
+    },
+    {
+      "stage": 6,
+      "boss": 4,
+      "taskId": 15103,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zDskVy9qbhM",
+      "status": "partial",
+      "matching": "unique-party-section",
+      "rowCount": 6,
+      "issues": [
+        "unparsed-instructions",
+        "translation-incomplete"
+      ],
+      "warnings": [],
+      "rows": [
+        {
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 메두사 제외 SET",
+          "checked": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:21",
+          "text": "1:21 수사렌 후 메두사 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:21",
+          "text": "ㄴ [원문 확인: 메두사]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:18",
+          "text": "1:18 [원문 확인: クリス]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:18",
+          "text": "ㄴ [원문 확인: 사쿠라]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:18",
+          "text": "ㄴ [원문 확인: 캬루]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        }
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=zDskVy9qbhM",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "conditions": {
+        "tp": "",
+        "fields": []
+      },
+      "omittedRows": 0,
+      "unresolvedRows": 4,
+      "translatedRows": 2,
+      "warningCount": 4,
+      "unknownActorCount": 0,
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 4,
+      "taskId": 15259,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 4,
+      "taskId": 15260,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 4,
+      "taskId": 15293,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 4,
+      "taskId": 15294,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 4,
+      "taskId": 15295,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 4,
+      "taskId": 15296,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 4,
+      "taskId": 15339,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zeRGWom39UY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zeRGWom39UY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 4,
+      "taskId": 15347,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "c1_yyNipO4g",
+      "status": "video-timeline-only",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=c1_yyNipO4g",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 4,
+      "taskId": 15348,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "c1_yyNipO4g",
+      "status": "video-timeline-only",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=c1_yyNipO4g",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 4,
+      "taskId": 15355,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "RR4jaPpj8q4",
+      "status": "needs-source-check",
+      "matching": "boss-section-not-found",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=RR4jaPpj8q4",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "diagnostics": {
+        "sections": [
+          {
+            "boss": 5,
+            "header": "正月リノ未所持、5ボス通してても組めるように作成",
+            "startSeconds": null,
+            "clockLines": 8
+          }
+        ]
+      },
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 5,
+      "taskId": 15071,
+      "linkIndex": 0,
+      "linkOrdinal": 1,
+      "videoId": "tUzoXeN_HII",
+      "status": "partial",
+      "matching": "unique-party-section",
+      "rowCount": 10,
+      "issues": [
+        "unparsed-instructions",
+        "translation-incomplete"
+      ],
+      "warnings": [],
+      "rows": [
+        {
+          "time": null,
+          "text": "AUTO 오프, 수네모네, 뉴리노, 시스미 SET",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:17",
+          "text": "1:17 뉴리노 후 쿠루루 ON, AUTO 온",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:14",
+          "text": "1:14 드마호 후 드마호 ON, 시스미 OFF, AUTO 오프",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:03",
+          "text": "1:03 드마호 후 시스미 한번만, AUTO 온",
+          "checked": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "0:50",
+          "text": "0:50 드마호 후 시스미 ON, 드마호 OFF",
+          "checked": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "0:14",
+          "text": "0:14 시스미 후 뉴리노, 시스미 OFF",
+          "checked": [
+            false,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "0:14",
+          "text": "ㄴ [원문 확인: プリコネR関連動画はこちら↓]",
+          "checked": [
+            false,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "0:14",
+          "text": "ㄴ [원문 확인: ツイッター]",
+          "checked": [
+            false,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "0:14",
+          "text": "ㄴ [원문 확인: さんだ]",
+          "checked": [
+            false,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "0:14",
+          "text": "ㄴ [원문 확인: プリコネR公式]",
+          "checked": [
+            false,
+            false,
+            false,
+            true,
+            true,
+            true
+          ],
+          "needsReview": true
+        }
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=tUzoXeN_HII",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "conditions": {
+        "tp": "",
+        "fields": [
+          {
+            "label": "속성 레벨",
+            "value": "빛 Lv1000"
+          },
+          {
+            "label": "캐릭터 레벨",
+            "value": "Lv367"
+          }
+        ]
+      },
+      "omittedRows": 0,
+      "unresolvedRows": 4,
+      "translatedRows": 6,
+      "warningCount": 4,
+      "unknownActorCount": 0,
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 5,
+      "taskId": 15083,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "vOfU1cR-kaw",
+      "status": "video-unavailable",
+      "matching": "no-description",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=vOfU1cR-kaw",
+      "youtubeHasTactic": null,
+      "tacticLocation": "description",
+      "commentReadStatus": "not-requested"
+    },
+    {
+      "stage": 6,
+      "boss": 5,
+      "taskId": 15104,
+      "linkIndex": 1,
+      "linkOrdinal": 0,
+      "videoId": "M56AixD7OKA",
+      "status": "partial",
+      "matching": "unique-party-section",
+      "rowCount": 15,
+      "issues": [
+        "unparsed-instructions",
+        "translation-incomplete"
+      ],
+      "warnings": [],
+      "rows": [
+        {
+          "time": "1:30",
+          "text": "AUTO 오프, 1:30 시작( 후 수네모네, 네네카, 드마호 SET",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:21",
+          "text": "1:21 수네모네 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:21",
+          "text": "ㄴ →네네카 ( 후 우즈키 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:21",
+          "text": "ㄴ [원문 확인: 우즈키]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:21",
+          "text": "ㄴ →드마호 ( 후 쿠루루 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:21",
+          "text": "ㄴ →쿠루루 ( 후 쿠루루, 우즈키, 수네모네 OFF",
+          "checked": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:12",
+          "text": "1:12 네네카 UB",
+          "checked": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:10",
+          "text": "1:10 드마호 후 수네모네 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:10",
+          "text": "ㄴ →수네모네 ( 후 우즈키 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:10",
+          "text": "ㄴ →우즈키 ( 후 쿠루루 ON, 수네모네 OFF",
+          "checked": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:10",
+          "text": "ㄴ [원문 확인: 쿠루루]",
+          "checked": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:05",
+          "text": "1:05 네네카 UB",
+          "checked": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:01",
+          "text": "1:01 드마호 후 수네모네 ON",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        },
+        {
+          "time": "1:01",
+          "text": "ㄴ [원문 확인: 수네모네]",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": true
+        },
+        {
+          "time": "1:00",
+          "text": "1:00 쿠루루 UB",
+          "checked": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "needsReview": false
+        }
+      ],
+      "sourceUrl": "https://www.youtube.com/watch?v=M56AixD7OKA",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "conditions": {
+        "tp": "",
+        "fields": []
+      },
+      "omittedRows": 0,
+      "unresolvedRows": 3,
+      "translatedRows": 12,
+      "warningCount": 3,
+      "unknownActorCount": 0,
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 5,
+      "taskId": 15261,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "cuifgjx_-0Q",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=cuifgjx_-0Q",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 5,
+      "taskId": 15297,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 5,
+      "taskId": 15298,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 5,
+      "taskId": 15299,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 5,
+      "taskId": 15300,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 5,
+      "taskId": 15301,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "Zi5Nq2tL7LA",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=Zi5Nq2tL7LA",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 5,
+      "taskId": 15340,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zeRGWom39UY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zeRGWom39UY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 5,
+      "taskId": 15341,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "zeRGWom39UY",
+      "status": "no-youtube-tl",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=zeRGWom39UY",
+      "youtubeHasTactic": false,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    },
+    {
+      "stage": 6,
+      "boss": 5,
+      "taskId": 15349,
+      "linkIndex": 0,
+      "linkOrdinal": 0,
+      "videoId": "c1_yyNipO4g",
+      "status": "video-timeline-only",
+      "matching": "no-description-timeline",
+      "rowCount": 0,
+      "issues": [],
+      "warnings": [],
+      "rows": [],
+      "sourceUrl": "https://www.youtube.com/watch?v=c1_yyNipO4g",
+      "youtubeHasTactic": true,
+      "tacticLocation": "description",
+      "commentReadStatus": "complete"
+    }
+  ]
+}

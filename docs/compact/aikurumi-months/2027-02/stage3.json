@@ -1,0 +1,7674 @@
+{
+  "source": "aikurumi.cn",
+  "readOnly": true,
+  "jpMonth": "2026-01",
+  "krMonth": "2027-02",
+  "stage": 3,
+  "clanBattleId": 1096,
+  "collectedAt": "2027-01-01T11:00:20.037Z",
+  "bosses": [
+    {
+      "index": 1,
+      "prefabId": 305700,
+      "unitName": "ゴブリングレート",
+      "tasks": [
+        {
+          "id": 15088,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余62+20s",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "アラクネ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "ネフィ＝ネラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130201,
+              "unitName": "フブキ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "アイラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104701,
+              "unitName": "ジュン",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 クローバー【Clover】\n余62+20s",
+              "link": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15093,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余57+20s",
+          "charas": [
+            {
+              "prefabId": 129301,
+              "unitName": "ユニ（ウィンター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117201,
+              "unitName": "ノゾミ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 181201,
+              "unitName": "シェフィ（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129401,
+              "unitName": "クロエ（ウィンター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105601,
+              "unitName": "ルカ",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 クローバー【Clover】\n余57+20s",
+              "link": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15097,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余31+20s",
+          "charas": [
+            {
+              "prefabId": 131001,
+              "unitName": "マホ（ドリームパーク）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107001,
+              "unitName": "ネネカ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "アネモネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130901,
+              "unitName": "クルル",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 クローバー【Clover】\n余31+20s",
+              "link": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15099,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": null,
+          "halfAutoDamage": 7000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "满补",
+          "charas": [
+            {
+              "prefabId": 123001,
+              "unitName": "アメス",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124601,
+              "unitName": "ミサト（ニューイヤー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 110301,
+              "unitName": "サレン（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "アヤネ（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "マコト",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "7000\n油管 クローバー【Clover】\n满补",
+              "link": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+              "remarks": "自动OFF 狼→水电→爱梅斯→圣锤→XXXOX ",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 15116,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余62+20s",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "アラクネ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "ネフィ＝ネラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107101,
+              "unitName": "クリスティーナ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "アイラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104701,
+              "unitName": "ジュン",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 スギさん\n余62+20s",
+              "link": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15122,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余54+20s",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "フィオ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 103801,
+              "unitName": "シオリ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 129601,
+              "unitName": "アネモネ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "ワカナ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "シナツ",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 スギさん\n余54+20s",
+              "link": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15127,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余59+20s",
+          "charas": [
+            {
+              "prefabId": 106801,
+              "unitName": "ラビリスタ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134601,
+              "unitName": "アオイ（パイロット）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "ノゾミ（リベレイター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105701,
+              "unitName": "ジータ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135101,
+              "unitName": "シェフィ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 スギさん\n余59+20s",
+              "link": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15129,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余67+20s",
+          "charas": [
+            {
+              "prefabId": 129701,
+              "unitName": "ネフィ＝ネラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134701,
+              "unitName": "ホウオウ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "ノゾミ（リベレイター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107101,
+              "unitName": "クリスティーナ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "アイラ",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 スギさん\n余67+20s",
+              "link": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15133,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 110601,
+              "unitName": "マホ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132801,
+              "unitName": "ライラエル（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134501,
+              "unitName": "クローチェ（エアリアル）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 112601,
+              "unitName": "ミオ（デレマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 109501,
+              "unitName": "クウカ（オーエド）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n情報会 しばいぬ\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15138,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 129701,
+              "unitName": "ネフィ＝ネラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134701,
+              "unitName": "ホウオウ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "ノゾミ（リベレイター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107101,
+              "unitName": "クリスティーナ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 134901,
+              "unitName": "カノン",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n情報会 ぽえ\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15139,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20,
+            10
+          ],
+          "damage": 7000,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oooxo 满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "サレン（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 116701,
+              "unitName": "アオイ（作業服）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107101,
+              "unitName": "クリスティーナ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 106501,
+              "unitName": "カヤ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 106101,
+              "unitName": "ムイミ",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oooxo 7000\n情報会 孝之\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15140,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "サレン（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117001,
+              "unitName": "エリコ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 181201,
+              "unitName": "シェフィ（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 119901,
+              "unitName": "ミヤコ（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 122501,
+              "unitName": "レイ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n情報会 孝之\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15173,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余66+20s",
+          "charas": [
+            {
+              "prefabId": 134701,
+              "unitName": "ホウオウ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180901,
+              "unitName": "アキノ＆サレン",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130201,
+              "unitName": "フブキ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107101,
+              "unitName": "クリスティーナ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 106101,
+              "unitName": "ムイミ",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\nX@syumunZ\n余66+20s",
+              "link": "https://x.com/syumunZ/status/2014543753021988932",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15179,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "xxoxo 余49+20s",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "アラクネ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "ネフィ＝ネラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 116701,
+              "unitName": "アオイ（作業服）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 116801,
+              "unitName": "タマキ（作業服）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134901,
+              "unitName": "カノン",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "xxoxo 7000\nX@Bura9ma\n余49+20s",
+              "link": "https://x.com/Bura9ma/status/2014702148907626689",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15185,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "ooxxo 余47+20s",
+          "charas": [
+            {
+              "prefabId": 131601,
+              "unitName": "リリ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 181201,
+              "unitName": "シェフィ（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106401,
+              "unitName": "シェフィ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 122401,
+              "unitName": "ヒヨリ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105601,
+              "unitName": "ルカ",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "ooxxo 7000\nX@Bura9ma\n余47+20s",
+              "link": "https://x.com/Bura9ma/status/2014702148907626689",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15198,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 134701,
+              "unitName": "ホウオウ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "ノゾミ（リベレイター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107101,
+              "unitName": "クリスティーナ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 116501,
+              "unitName": "イノリ（タイムトラベル）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134901,
+              "unitName": "カノン",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n情報会 クンミー\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15199,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "サレン（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107601,
+              "unitName": "コッコロ（サマー）",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 117001,
+              "unitName": "エリコ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 181201,
+              "unitName": "シェフィ（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 119901,
+              "unitName": "ミヤコ（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n情報会 クンミー\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15276,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": 5000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oooox自动off 满补",
+          "charas": [
+            {
+              "prefabId": 124801,
+              "unitName": "ノゾミ（リベレイター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104901,
+              "unitName": "シズル",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 105701,
+              "unitName": "ジータ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "アヤネ（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105601,
+              "unitName": "ルカ",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oooox自动off 7000\nX@Bura9ma\n满补",
+              "link": "https://x.com/Bura9ma/status/2015000120904102082",
+              "remarks": "圣锤无EX",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15277,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": 7000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "サレン（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 108501,
+              "unitName": "クルミ（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129901,
+              "unitName": "エリコ（コマンダー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "アヤネ（クリスマス）",
+              "currentRarity": 4,
+              "rank": 39
+            },
+            {
+              "prefabId": 124201,
+              "unitName": "ジュン（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "7000\nX@Bura9ma\n满补",
+              "link": "https://x.com/Bura9ma/status/2015000120904102082",
+              "remarks": "圣锤4星\nOXOXO 自动OFF\n120 白骑→圣锤SET",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 15278,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": 7000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "满补",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "エリス",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 110301,
+              "unitName": "サレン（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117301,
+              "unitName": "チカ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "アヤネ（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "マコト",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "7000\nX@Bura9ma\n满补",
+              "link": "https://x.com/Bura9ma/status/2015000120904102082",
+              "remarks": "全SET 自动OFF\n121 水千OFF",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 15308,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余66+20s",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "アラクネ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "ネフィ＝ネラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 127501,
+              "unitName": "サレン（サラサリア）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107101,
+              "unitName": "クリスティーナ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "アイラ",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 微課金ゲーマーch\n余66+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15309,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余69+20s",
+          "charas": [
+            {
+              "prefabId": 110601,
+              "unitName": "マホ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132801,
+              "unitName": "ライラエル（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134501,
+              "unitName": "クローチェ（エアリアル）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 181001,
+              "unitName": "アン＆グレア",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 109501,
+              "unitName": "クウカ（オーエド）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 微課金ゲーマーch\n余69+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15310,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余66+20s",
+          "charas": [
+            {
+              "prefabId": 129301,
+              "unitName": "ユニ（ウィンター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 110301,
+              "unitName": "サレン（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117001,
+              "unitName": "エリコ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 122501,
+              "unitName": "レイ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "アヤネ（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 微課金ゲーマーch\n余66+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15311,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余68+20s",
+          "charas": [
+            {
+              "prefabId": 122701,
+              "unitName": "キョウカ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131701,
+              "unitName": "アメス（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132201,
+              "unitName": "ノゾミ（アルケミスト）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133701,
+              "unitName": "ラビリスタ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126601,
+              "unitName": "ネネカ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 微課金ゲーマーch\n余68+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15330,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 129701,
+              "unitName": "ネフィ＝ネラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "ノゾミ（リベレイター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107101,
+              "unitName": "クリスティーナ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 106501,
+              "unitName": "カヤ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 106101,
+              "unitName": "ムイミ",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 ブイズ使い\n满补",
+              "link": "https://www.youtube.com/watch?v=COzMS0rkhEU",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15331,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 127201,
+              "unitName": "キャル（編入生）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 110601,
+              "unitName": "マホ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132301,
+              "unitName": "ルイズマリー",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132801,
+              "unitName": "ライラエル（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 127801,
+              "unitName": "ヴルム",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 ブイズ使い\n满补",
+              "link": "https://www.youtube.com/watch?v=COzMS0rkhEU",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15332,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 7000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 122701,
+              "unitName": "キョウカ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 115701,
+              "unitName": "カスミ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133701,
+              "unitName": "ラビリスタ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 110301,
+              "unitName": "サレン（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113401,
+              "unitName": "ハツネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 7000\n油管 ブイズ使い\n满补",
+              "link": "https://www.youtube.com/watch?v=COzMS0rkhEU",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "prefabId": 304600,
+      "unitName": "ライライ",
+      "tasks": [
+        {
+          "id": 15090,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余58+20s",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "エリス",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118101,
+              "unitName": "ランファ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "ネネカ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131801,
+              "unitName": "ホマレ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "ヴァイオレット",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 クローバー【Clover】\n余58+20s",
+              "link": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15095,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余50+20s",
+          "charas": [
+            {
+              "prefabId": 135401,
+              "unitName": "アネモネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134601,
+              "unitName": "アオイ（パイロット）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134801,
+              "unitName": "ツムギ（ジオ・ゲヘナ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126401,
+              "unitName": "クローチェ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 115801,
+              "unitName": "リマ（シンデレラ）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 クローバー【Clover】\n余50+20s",
+              "link": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15100,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": null,
+          "halfAutoDamage": 8000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "满补",
+          "charas": [
+            {
+              "prefabId": 132001,
+              "unitName": "エキドナ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "ネネカ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180601,
+              "unitName": "キャル（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104401,
+              "unitName": "イリヤ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 120901,
+              "unitName": "イリヤ（ニューイヤー）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "8000\n油管 クローバー【Clover】\n满补",
+              "link": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+              "remarks": "XOOOO 自动ON\n1:17 白猫OFF",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 15118,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余58+20s",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "エリス",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "ネネカ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180601,
+              "unitName": "キャル（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118201,
+              "unitName": "ミソラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 119101,
+              "unitName": "クウカ（ノワール）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 スギさん\n余58+20s",
+              "link": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15121,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余62+20s",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "フィオ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 103801,
+              "unitName": "シオリ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 129601,
+              "unitName": "アネモネ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "ワカナ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "シナツ",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 スギさん\n余62+20s",
+              "link": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15128,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余48+20s",
+          "charas": [
+            {
+              "prefabId": 180501,
+              "unitName": "コッコロ（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 100301,
+              "unitName": "レイ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "グレイス",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133901,
+              "unitName": "クリスティーナ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "マコト",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 スギさん\n余48+20s",
+              "link": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15130,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余69+20s",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "フィオ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135201,
+              "unitName": "プレシア（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "ワカナ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135301,
+              "unitName": "クリア（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "シナツ",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 スギさん\n余69+20s",
+              "link": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15141,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": 8000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "满补",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "フィオ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135201,
+              "unitName": "プレシア（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "ワカナ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 125201,
+              "unitName": "モニカ（カフェ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135301,
+              "unitName": "クリア（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "8000\n情報会 ふら(サブ)\n满补",
+              "link": "",
+              "remarks": "OOOXO OFF\n\n1:14 菲欧 OOOOX\n1:12 猫二力 OOOOO",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 15142,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20,
+            10,
+            40
+          ],
+          "damage": 8000,
+          "autoDamage": 8000,
+          "halfAutoDamage": 8000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 132001,
+              "unitName": "エキドナ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "ネネカ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106001,
+              "unitName": "キャル",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 180601,
+              "unitName": "キャル（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 120901,
+              "unitName": "イリヤ（ニューイヤー）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n情報会 孝之\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 2,
+              "name": "8000\nX@Bura9ma\n满补",
+              "link": "https://x.com/Bura9ma/status/2015000120904102082",
+              "remarks": "OXOOO 自动ON\n118 白猫OFF",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 15143,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": 8000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "满补",
+          "charas": [
+            {
+              "prefabId": 118101,
+              "unitName": "ランファ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132001,
+              "unitName": "エキドナ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106001,
+              "unitName": "キャル",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 180601,
+              "unitName": "キャル（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 120901,
+              "unitName": "イリヤ（ニューイヤー）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "8000\n情報会 孝之\n满补",
+              "link": "",
+              "remarks": "全部SET&自动ON开始\n1:18白猫后白猫解除",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 15175,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余58+20s",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "エリス",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "ネネカ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118201,
+              "unitName": "ミソラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 125501,
+              "unitName": "ジータ（ウォーロック）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 119101,
+              "unitName": "クウカ（ノワール）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\nX@syumunZ\n余58+20s",
+              "link": "https://x.com/syumunZ/status/2014543753021988932",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15181,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oxxoo 余50+20s",
+          "charas": [
+            {
+              "prefabId": 118101,
+              "unitName": "ランファ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132001,
+              "unitName": "エキドナ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106001,
+              "unitName": "キャル",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 180601,
+              "unitName": "キャル（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 121401,
+              "unitName": "ミサキ（ステージ）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oxxoo 8000\nX@Bura9ma\n余50+20s",
+              "link": "https://x.com/Bura9ma/status/2014702148907626689",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15184,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oooxo 余36+20s",
+          "charas": [
+            {
+              "prefabId": 180601,
+              "unitName": "キャル（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124701,
+              "unitName": "ミツキ（ニューイヤー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129901,
+              "unitName": "エリコ（コマンダー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "グレイス",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "マコト",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oooxo 8000\nX@Bura9ma\n余36+20s",
+              "link": "https://x.com/Bura9ma/status/2014702148907626689",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15200,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余60+20s",
+          "charas": [
+            {
+              "prefabId": 121601,
+              "unitName": "イノリ（怪盗）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 125601,
+              "unitName": "ビカラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "グレイス",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 102701,
+              "unitName": "エリコ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "マコト",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n情報会 ちねれたユキ\n余60+20s",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15218,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 132001,
+              "unitName": "エキドナ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 111401,
+              "unitName": "ルナ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180601,
+              "unitName": "キャル（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106701,
+              "unitName": "ホマレ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 120901,
+              "unitName": "イリヤ（ニューイヤー）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n情報会 RYUKI\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15281,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余67+20s",
+          "charas": [
+            {
+              "prefabId": 135001,
+              "unitName": "エリス（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132001,
+              "unitName": "エキドナ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "ネネカ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180601,
+              "unitName": "キャル（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 122301,
+              "unitName": "ヴァンピィ",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\nWorryChefs C206\n余67+20s",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQbXTRid55_FUhSyyvPricvZVp7V38z8ivto6sUqmcHjMhaKv_5u7iukQVhmeY0l7BorbCnZQatb3mz/pubhtml#gid=455354528",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15312,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余65+20s",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "フィオ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 110701,
+              "unitName": "アオイ（編入生）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "ワカナ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 100301,
+              "unitName": "レイ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "シナツ",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 微課金ゲーマーch\n余65+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15313,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余63+20s",
+          "charas": [
+            {
+              "prefabId": 135001,
+              "unitName": "エリス（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131201,
+              "unitName": "ミソラ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134001,
+              "unitName": "フィオ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137601,
+              "unitName": "コッコロ（嚮導幼君）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130701,
+              "unitName": "キョウカ（スプリング）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 微課金ゲーマーch\n余63+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15314,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余63+20s",
+          "charas": [
+            {
+              "prefabId": 129901,
+              "unitName": "エリコ（コマンダー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 121601,
+              "unitName": "イノリ（怪盗）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129801,
+              "unitName": "マコト（コマンダー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "グレイス",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "マコト",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 微課金ゲーマーch\n余63+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15315,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余68+20s",
+          "charas": [
+            {
+              "prefabId": 118101,
+              "unitName": "ランファ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132001,
+              "unitName": "エキドナ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180601,
+              "unitName": "キャル（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118201,
+              "unitName": "ミソラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 125501,
+              "unitName": "ジータ（ウォーロック）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 8000\n油管 微課金ゲーマーch\n余68+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "prefabId": 304000,
+      "unitName": "ムーバ",
+      "tasks": [
+        {
+          "id": 15092,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余66+20s",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "フィオ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 103801,
+              "unitName": "シオリ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "ワカナ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135301,
+              "unitName": "クリア（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "シナツ",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n油管 クローバー【Clover】\n余66+20s",
+              "link": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15094,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余52+20s",
+          "charas": [
+            {
+              "prefabId": 129301,
+              "unitName": "ユニ（ウィンター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117201,
+              "unitName": "ノゾミ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 181201,
+              "unitName": "シェフィ（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129401,
+              "unitName": "クロエ（ウィンター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105601,
+              "unitName": "ルカ",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n油管 クローバー【Clover】\n余52+20s",
+              "link": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15120,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余59+20s",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "フィオ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 103801,
+              "unitName": "シオリ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 129601,
+              "unitName": "アネモネ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "ワカナ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "シナツ",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n油管 スギさん\n余59+20s",
+              "link": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15131,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余68+20s",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "フィオ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135201,
+              "unitName": "プレシア（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "ワカナ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135301,
+              "unitName": "クリア（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "シナツ",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n油管 スギさん\n余68+20s",
+              "link": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15144,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": 9000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "サレン（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117301,
+              "unitName": "チカ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117001,
+              "unitName": "エリコ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 120701,
+              "unitName": "シェフィ（ニューイヤー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "アヤネ（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "9000\n情報会 ふら(サブ)\n满补",
+              "link": "",
+              "remarks": "XOOXO OFF\n1:21 熊锤 XXOXO\n\n熊锤EX装备无",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 15172,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": null,
+          "halfAutoDamage": 9000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "サレン（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117301,
+              "unitName": "チカ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105701,
+              "unitName": "ジータ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "アヤネ（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "マコト",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "9000\nX@RP7z0W8Bnh8kfXu\n满补",
+              "link": "https://x.com/RP7z0W8Bnh8kfXu/status/2014538247754629517",
+              "remarks": "圣锤武器装备\n\n开始全员SET 自动OFF\n1:21水千UB→水千SET解除",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 15177,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余62+20s",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "フィオ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 103801,
+              "unitName": "シオリ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 125401,
+              "unitName": "シオリ（レンジャー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "ワカナ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 100301,
+              "unitName": "レイ",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\nX@syumunZ\n余62+20s",
+              "link": "https://x.com/syumunZ/status/2014543753021988932",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15182,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余36+20s",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "フィオ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105901,
+              "unitName": "コッコロ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 100301,
+              "unitName": "レイ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "シナツ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 116201,
+              "unitName": "クロエ（聖学祭）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\nX@Bura9ma\n余36+20s",
+              "link": "https://x.com/Bura9ma/status/2014702148907626689",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15201,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余57+20s",
+          "charas": [
+            {
+              "prefabId": 102501,
+              "unitName": "スズメ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 103801,
+              "unitName": "シオリ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 106301,
+              "unitName": "アリサ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 105301,
+              "unitName": "モニカ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 100301,
+              "unitName": "レイ",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n情報会 ちねれたユキ\n余57+20s",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15202,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            40,
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": 9000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "サレン（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117301,
+              "unitName": "チカ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 120701,
+              "unitName": "シェフィ（ニューイヤー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "アヤネ（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105601,
+              "unitName": "ルカ",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "9000\n情報会 にっちゃ\n满补",
+              "link": "",
+              "remarks": "XOXOO OFF\n1:21 熊锤 XXXOO\n\n熊锤EX装备无",
+              "damage": 0,
+              "type": 40
+            },
+            {
+              "index": 1,
+              "name": "xoooo自动off 9000\n情報会 にっちゃ\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15203,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": null,
+          "halfAutoDamage": 9000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "サレン（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180501,
+              "unitName": "コッコロ（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117301,
+              "unitName": "チカ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "アヤネ（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105601,
+              "unitName": "ルカ",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "9000\n情報会 ぼぶ\n满补",
+              "link": "",
+              "remarks": "1:30　　　　　　　　  〇－〇〇〇　自动OFF\n1:21　千歌(2次)　　　  〇－－〇〇\n1:15　熊锤(1:15第2次)  〇〇－〇〇　妈SET\n1:14　熊锤(1:14第2次)  〇〇〇〇〇　千歌SET",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 15204,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20,
+            40
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": 9000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "サレン（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117301,
+              "unitName": "チカ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105901,
+              "unitName": "コッコロ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "アヤネ（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "マコト",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n情報会 クンミー\n满补",
+              "link": "",
+              "remarks": "圣锤EX无",
+              "damage": 0,
+              "type": 20
+            },
+            {
+              "index": 1,
+              "name": "9000\n情報会 じゃっく\n满补",
+              "link": "",
+              "remarks": "全SET　自动OFF\n1:21　千歌→SET解除",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 15214,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": 9000,
+          "autoDamage": 9000,
+          "halfAutoDamage": 9000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 110701,
+              "unitName": "アオイ（編入生）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "ノゾミ（リベレイター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104901,
+              "unitName": "シズル",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 105701,
+              "unitName": "ジータ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "アヤネ（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n情報会 ブラくま\n满补",
+              "link": "",
+              "remarks": "圣锤无EX",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15219,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": 9000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "サレン（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117301,
+              "unitName": "チカ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105901,
+              "unitName": "コッコロ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 117001,
+              "unitName": "エリコ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "アヤネ（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "9000\n情報会 人リタ\n满补",
+              "link": "",
+              "remarks": "圣锤EX装备无\n全SET　自动OFF\n1:21　千歌→SET解除",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 15220,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": null,
+          "autoDamage": 8000,
+          "halfAutoDamage": 9000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "满补",
+          "charas": [
+            {
+              "prefabId": 110301,
+              "unitName": "サレン（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117301,
+              "unitName": "チカ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105901,
+              "unitName": "コッコロ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "アヤネ（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 105601,
+              "unitName": "ルカ",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "9000\n情報会 人リタ\n满补",
+              "link": "",
+              "remarks": "圣锤EX装备无\n全SET　自动OFF\n1:21　千歌→SET解除",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 15282,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余62+20s",
+          "charas": [
+            {
+              "prefabId": 135001,
+              "unitName": "エリス（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134001,
+              "unitName": "フィオ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137601,
+              "unitName": "コッコロ（嚮導幼君）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130801,
+              "unitName": "スズメ（スプリング）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 136501,
+              "unitName": "シズル（ニューイヤー）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\nWorryChefs C306\n余62+20s",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQbXTRid55_FUhSyyvPricvZVp7V38z8ivto6sUqmcHjMhaKv_5u7iukQVhmeY0l7BorbCnZQatb3mz/pubhtml#gid=455354528",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15316,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余64+20s",
+          "charas": [
+            {
+              "prefabId": 129301,
+              "unitName": "ユニ（ウィンター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 110301,
+              "unitName": "サレン（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 117001,
+              "unitName": "エリコ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 122501,
+              "unitName": "レイ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 108601,
+              "unitName": "アヤネ（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n油管 微課金ゲーマーch\n余64+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15317,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余59+20s",
+          "charas": [
+            {
+              "prefabId": 122701,
+              "unitName": "キョウカ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131701,
+              "unitName": "アメス（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 132201,
+              "unitName": "ノゾミ（アルケミスト）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133701,
+              "unitName": "ラビリスタ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126601,
+              "unitName": "ネネカ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n油管 微課金ゲーマーch\n余59+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15318,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余64+20s",
+          "charas": [
+            {
+              "prefabId": 134001,
+              "unitName": "フィオ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 110701,
+              "unitName": "アオイ（編入生）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130101,
+              "unitName": "ワカナ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 100301,
+              "unitName": "レイ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135601,
+              "unitName": "シナツ",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n油管 微課金ゲーマーch\n余64+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15319,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 9000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余62+20s",
+          "charas": [
+            {
+              "prefabId": 135001,
+              "unitName": "エリス（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131201,
+              "unitName": "ミソラ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134001,
+              "unitName": "フィオ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137601,
+              "unitName": "コッコロ（嚮導幼君）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130701,
+              "unitName": "キョウカ（スプリング）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 9000\n油管 微課金ゲーマーch\n余62+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "prefabId": 305800,
+      "unitName": "ネプテリオン",
+      "tasks": [
+        {
+          "id": 15091,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余58+20s",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "エリス",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118101,
+              "unitName": "ランファ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "ネネカ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131801,
+              "unitName": "ホマレ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "ヴァイオレット",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 クローバー【Clover】\n余58+20s",
+              "link": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15098,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余46+20s",
+          "charas": [
+            {
+              "prefabId": 131001,
+              "unitName": "マホ（ドリームパーク）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107001,
+              "unitName": "ネネカ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "アネモネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130901,
+              "unitName": "クルル",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 クローバー【Clover】\n余46+20s",
+              "link": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15101,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": 10000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 131001,
+              "unitName": "マホ（ドリームパーク）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137901,
+              "unitName": "リノ（ニューイヤー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107001,
+              "unitName": "ネネカ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "アネモネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 112401,
+              "unitName": "ウヅキ（デレマス）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 クローバー【Clover】\n满补",
+              "link": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15119,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余48+20s",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "エリス",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "ネネカ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180601,
+              "unitName": "キャル（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118201,
+              "unitName": "ミソラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 119101,
+              "unitName": "クウカ（ノワール）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 スギさん\n余48+20s",
+              "link": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15132,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 131001,
+              "unitName": "マホ（ドリームパーク）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "アネモネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113701,
+              "unitName": "アカリ（エンジェル）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 112401,
+              "unitName": "ウヅキ（デレマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130901,
+              "unitName": "クルル",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 スギさん\n满补",
+              "link": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15145,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": 10000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 126501,
+              "unitName": "ライラエル",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131001,
+              "unitName": "マホ（ドリームパーク）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "アネモネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113701,
+              "unitName": "アカリ（エンジェル）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 112401,
+              "unitName": "ウヅキ（デレマス）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n情報会 RYUKI\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15146,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": 10000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 126501,
+              "unitName": "ライラエル",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131001,
+              "unitName": "マホ（ドリームパーク）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "アネモネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 112401,
+              "unitName": "ウヅキ（デレマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130901,
+              "unitName": "クルル",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n情報会 しばいぬ\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15147,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": 10000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 131001,
+              "unitName": "マホ（ドリームパーク）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107001,
+              "unitName": "ネネカ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "アネモネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 112401,
+              "unitName": "ウヅキ（デレマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130901,
+              "unitName": "クルル",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n情報会 孝之\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15148,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": 10000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 180201,
+              "unitName": "ユイ（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107001,
+              "unitName": "ネネカ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "アネモネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 112401,
+              "unitName": "ウヅキ（デレマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130901,
+              "unitName": "クルル",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n情報会 孝之\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15176,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余57+20s",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "エリス",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "ネネカ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118201,
+              "unitName": "ミソラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 125501,
+              "unitName": "ジータ（ウォーロック）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 119101,
+              "unitName": "クウカ（ノワール）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\nX@syumunZ\n余58+20s",
+              "link": "https://x.com/syumunZ/status/2014543753021988932",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15180,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oxoxo 余23+20s",
+          "charas": [
+            {
+              "prefabId": 112201,
+              "unitName": "カスミ（マジカル）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 116001,
+              "unitName": "マホ（シンデレラ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106801,
+              "unitName": "ラビリスタ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 112401,
+              "unitName": "ウヅキ（デレマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133201,
+              "unitName": "モニカ（ニューイヤー）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oxoxo 10000\nX@Bura9ma\n余23+20s",
+              "link": "https://x.com/Bura9ma/status/2014702148907626689",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15183,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "oxoxx 余37+20s",
+          "charas": [
+            {
+              "prefabId": 112201,
+              "unitName": "カスミ（マジカル）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 116001,
+              "unitName": "マホ（シンデレラ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106801,
+              "unitName": "ラビリスタ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 112401,
+              "unitName": "ウヅキ（デレマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126401,
+              "unitName": "クローチェ",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "oxoxx 10000\nX@Bura9ma\n余37+20s",
+              "link": "https://x.com/Bura9ma/status/2014702148907626689",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15205,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余62+20s",
+          "charas": [
+            {
+              "prefabId": 118001,
+              "unitName": "クレジッタ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180701,
+              "unitName": "ハツネ＆シオリ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106801,
+              "unitName": "ラビリスタ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "ノゾミ（リベレイター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126401,
+              "unitName": "クローチェ",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n情報会 ちねれたユキ\n余62+20s",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15206,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余48+20s",
+          "charas": [
+            {
+              "prefabId": 133601,
+              "unitName": "メデューサ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "ノゾミ（リベレイター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "グレイス",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133901,
+              "unitName": "クリスティーナ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104301,
+              "unitName": "マコト",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n情報会 ちねれたユキ\n余48+20s",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15207,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 117601,
+              "unitName": "ユキ（オーエド）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180201,
+              "unitName": "ユイ（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107001,
+              "unitName": "ネネカ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "アネモネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 112401,
+              "unitName": "ウヅキ（デレマス）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n情報会 クンミー\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15215,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": 9000,
+          "autoDamage": 10000,
+          "halfAutoDamage": 9000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 133801,
+              "unitName": "ネネカ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106001,
+              "unitName": "キャル",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 118201,
+              "unitName": "ミソラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106701,
+              "unitName": "ホマレ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104401,
+              "unitName": "イリヤ",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n情報会 ブラくま\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15216,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            40
+          ],
+          "damage": 9000,
+          "autoDamage": 10000,
+          "halfAutoDamage": 10000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "满补",
+          "charas": [
+            {
+              "prefabId": 180201,
+              "unitName": "ユイ（プリンセス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 112201,
+              "unitName": "カスミ（マジカル）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131001,
+              "unitName": "マホ（ドリームパーク）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 116001,
+              "unitName": "マホ（シンデレラ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 112401,
+              "unitName": "ウヅキ（デレマス）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "10000\n情報会 ブラくま\n满补",
+              "link": "",
+              "remarks": "全SET 自动ON\n123 优衣OFF\n114 梦狐 全SET",
+              "damage": 0,
+              "type": 40
+            }
+          ]
+        },
+        {
+          "id": 15283,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余62+20s",
+          "charas": [
+            {
+              "prefabId": 129001,
+              "unitName": "エリス",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118101,
+              "unitName": "ランファ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "ネネカ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 118201,
+              "unitName": "ミソラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 125501,
+              "unitName": "ジータ（ウォーロック）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\nWorryChefs C406\n余62+20s",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQbXTRid55_FUhSyyvPricvZVp7V38z8ivto6sUqmcHjMhaKv_5u7iukQVhmeY0l7BorbCnZQatb3mz/pubhtml#gid=455354528",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15320,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余61+20s",
+          "charas": [
+            {
+              "prefabId": 180701,
+              "unitName": "ハツネ＆シオリ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106801,
+              "unitName": "ラビリスタ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134601,
+              "unitName": "アオイ（パイロット）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "ノゾミ（リベレイター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126401,
+              "unitName": "クローチェ",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 微課金ゲーマーch\n余61+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15321,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余57+20s",
+          "charas": [
+            {
+              "prefabId": 131001,
+              "unitName": "マホ（ドリームパーク）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137401,
+              "unitName": "カスミ（シスター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107001,
+              "unitName": "ネネカ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "アネモネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130901,
+              "unitName": "クルル",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 微課金ゲーマーch\n余57+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15322,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余56+20s",
+          "charas": [
+            {
+              "prefabId": 133601,
+              "unitName": "メデューサ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 136101,
+              "unitName": "サクラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133001,
+              "unitName": "グレイス",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133901,
+              "unitName": "クリスティーナ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130001,
+              "unitName": "ヤマト",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 微課金ゲーマーch\n余56+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15323,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余57+20s",
+          "charas": [
+            {
+              "prefabId": 118101,
+              "unitName": "ランファ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "ネネカ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 121401,
+              "unitName": "ミサキ（ステージ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104401,
+              "unitName": "イリヤ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 133101,
+              "unitName": "ヴァイオレット",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 微課金ゲーマーch\n余57+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15333,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 131001,
+              "unitName": "マホ（ドリームパーク）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137901,
+              "unitName": "リノ（ニューイヤー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "アネモネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 112401,
+              "unitName": "ウヅキ（デレマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130901,
+              "unitName": "クルル",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 ブイズ使い\n满补",
+              "link": "https://www.youtube.com/watch?v=COzMS0rkhEU",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15334,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 118001,
+              "unitName": "クレジッタ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180701,
+              "unitName": "ハツネ＆シオリ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "アネモネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 112401,
+              "unitName": "ウヅキ（デレマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124901,
+              "unitName": "カヤ（リベレイター）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 ブイズ使い\n满补",
+              "link": "https://www.youtube.com/watch?v=COzMS0rkhEU",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15335,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 133801,
+              "unitName": "ネネカ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106001,
+              "unitName": "キャル",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 118201,
+              "unitName": "ミソラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106901,
+              "unitName": "カイザーインサイト",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104401,
+              "unitName": "イリヤ",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n油管 ブイズ使い\n满补",
+              "link": "https://www.youtube.com/watch?v=COzMS0rkhEU",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15336,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 10000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 满补",
+          "charas": [
+            {
+              "prefabId": 132001,
+              "unitName": "エキドナ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 133801,
+              "unitName": "ネネカ（アルファ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131801,
+              "unitName": "ホマレ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 112401,
+              "unitName": "ウヅキ（デレマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104401,
+              "unitName": "イリヤ",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 10000\n情報会 カカオマス\n满补",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "prefabId": 302901,
+      "unitName": "アクアリオス",
+      "tasks": [
+        {
+          "id": 15089,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余53+20s",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "アラクネ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "ネフィ＝ネラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130201,
+              "unitName": "フブキ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "アイラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104701,
+              "unitName": "ジュン",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\n油管 クローバー【Clover】\n余53+20s",
+              "link": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15096,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余52+20s",
+          "charas": [
+            {
+              "prefabId": 135401,
+              "unitName": "アネモネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134601,
+              "unitName": "アオイ（パイロット）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134801,
+              "unitName": "ツムギ（ジオ・ゲヘナ）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126401,
+              "unitName": "クローチェ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 115801,
+              "unitName": "リマ（シンデレラ）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\n油管 クローバー【Clover】\n余52+20s",
+              "link": "https://www.youtube.com/watch?v=zVfPXRxDdD4",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15117,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余47+20s",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "アラクネ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "ネフィ＝ネラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107101,
+              "unitName": "クリスティーナ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "アイラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 104701,
+              "unitName": "ジュン",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\n油管 スギさん\n余47+20s",
+              "link": "https://www.youtube.com/watch?v=6wBzvyXbcuQ",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15174,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余44+20s",
+          "charas": [
+            {
+              "prefabId": 134701,
+              "unitName": "ホウオウ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180901,
+              "unitName": "アキノ＆サレン",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130201,
+              "unitName": "フブキ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107101,
+              "unitName": "クリスティーナ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 106101,
+              "unitName": "ムイミ",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\nX@syumunZ\n余44+20s",
+              "link": "https://x.com/syumunZ/status/2014543753021988932",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15178,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "xxoxo 余24+20s",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "アラクネ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "ネフィ＝ネラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 116701,
+              "unitName": "アオイ（作業服）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 116801,
+              "unitName": "タマキ（作業服）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "アイラ",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "xxoxo 12000\nX@Bura9ma\n余24+20s",
+              "link": "https://x.com/Bura9ma/status/2014702148907626689",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15208,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余40+20s",
+          "charas": [
+            {
+              "prefabId": 129701,
+              "unitName": "ネフィ＝ネラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 116701,
+              "unitName": "アオイ（作業服）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "ノゾミ（リベレイター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "アイラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 113601,
+              "unitName": "ジュン（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\n情報会 ちねれたユキ\n余40+20s",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15209,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余39+20s",
+          "charas": [
+            {
+              "prefabId": 118001,
+              "unitName": "クレジッタ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 180701,
+              "unitName": "ハツネ＆シオリ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 112201,
+              "unitName": "カスミ（マジカル）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106801,
+              "unitName": "ラビリスタ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126401,
+              "unitName": "クローチェ",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\n情報会 孝之\n余39+20s",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15210,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余62+20s",
+          "charas": [
+            {
+              "prefabId": 126501,
+              "unitName": "ライラエル",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131001,
+              "unitName": "マホ（ドリームパーク）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137401,
+              "unitName": "カスミ（シスター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137901,
+              "unitName": "リノ（ニューイヤー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "アネモネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\n情報会 むぅ\n余62+20s",
+              "link": "",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15227,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": 6000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余43+20s",
+          "charas": [
+            {
+              "prefabId": 106801,
+              "unitName": "ラビリスタ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134601,
+              "unitName": "アオイ（パイロット）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 112401,
+              "unitName": "ウヅキ（デレマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126401,
+              "unitName": "クローチェ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 114501,
+              "unitName": "サレン（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\nWorryChefs C504\n余43+20s",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQbXTRid55_FUhSyyvPricvZVp7V38z8ivto6sUqmcHjMhaKv_5u7iukQVhmeY0l7BorbCnZQatb3mz/pubhtml#gid=455354528",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15228,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": 6000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余38+20s",
+          "charas": [
+            {
+              "prefabId": 119301,
+              "unitName": "リノ（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106801,
+              "unitName": "ラビリスタ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134601,
+              "unitName": "アオイ（パイロット）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "ノゾミ（リベレイター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126401,
+              "unitName": "クローチェ",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\nWorryChefs C505\n余38+20s",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQbXTRid55_FUhSyyvPricvZVp7V38z8ivto6sUqmcHjMhaKv_5u7iukQVhmeY0l7BorbCnZQatb3mz/pubhtml#gid=455354528",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15229,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": 6000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余57+20s",
+          "charas": [
+            {
+              "prefabId": 131001,
+              "unitName": "マホ（ドリームパーク）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137401,
+              "unitName": "カスミ（シスター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137901,
+              "unitName": "リノ（ニューイヤー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "アネモネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130901,
+              "unitName": "クルル",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\nWorryChefs C506\n余57+20s",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQbXTRid55_FUhSyyvPricvZVp7V38z8ivto6sUqmcHjMhaKv_5u7iukQVhmeY0l7BorbCnZQatb3mz/pubhtml#gid=455354528",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15230,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": 6000,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余46+20s",
+          "charas": [
+            {
+              "prefabId": 126501,
+              "unitName": "ライラエル",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 131001,
+              "unitName": "マホ（ドリームパーク）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137401,
+              "unitName": "カスミ（シスター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "アネモネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124201,
+              "unitName": "ジュン（クリスマス）",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\nWorryChefs C507\n余46+20s",
+              "link": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQbXTRid55_FUhSyyvPricvZVp7V38z8ivto6sUqmcHjMhaKv_5u7iukQVhmeY0l7BorbCnZQatb3mz/pubhtml#gid=455354528",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15324,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余59+20s",
+          "charas": [
+            {
+              "prefabId": 136001,
+              "unitName": "アラクネ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 129701,
+              "unitName": "ネフィ＝ネラ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130201,
+              "unitName": "フブキ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 128701,
+              "unitName": "ヒヨリ（アストラル）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135501,
+              "unitName": "アイラ",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\n油管 微課金ゲーマーch\n余59+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15325,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余43+20s",
+          "charas": [
+            {
+              "prefabId": 101001,
+              "unitName": "マホ",
+              "currentRarity": 6,
+              "rank": 39
+            },
+            {
+              "prefabId": 110601,
+              "unitName": "マホ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134501,
+              "unitName": "クローチェ（エアリアル）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 112601,
+              "unitName": "ミオ（デレマス）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 102801,
+              "unitName": "サレン",
+              "currentRarity": 6,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\n油管 微課金ゲーマーch\n余43+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15326,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余47+20s",
+          "charas": [
+            {
+              "prefabId": 180701,
+              "unitName": "ハツネ＆シオリ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 106801,
+              "unitName": "ラビリスタ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 134601,
+              "unitName": "アオイ（パイロット）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 124801,
+              "unitName": "ノゾミ（リベレイター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 126401,
+              "unitName": "クローチェ",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\n油管 微課金ゲーマーch\n余47+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        },
+        {
+          "id": 15327,
+          "stage": 3,
+          "type": 2,
+          "canAuto": [
+            20
+          ],
+          "damage": null,
+          "autoDamage": 12000,
+          "halfAutoDamage": null,
+          "easyManualDamage": null,
+          "remarks": "",
+          "exRemarks": "全set 余51+20s",
+          "charas": [
+            {
+              "prefabId": 131001,
+              "unitName": "マホ（ドリームパーク）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 137401,
+              "unitName": "カスミ（シスター）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 107001,
+              "unitName": "ネネカ",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 135401,
+              "unitName": "アネモネ（サマー）",
+              "currentRarity": 5,
+              "rank": 39
+            },
+            {
+              "prefabId": 130901,
+              "unitName": "クルル",
+              "currentRarity": 5,
+              "rank": 39
+            }
+          ],
+          "links": [
+            {
+              "index": 0,
+              "name": "全set 12000\n油管 微課金ゲーマーch\n余51+20s",
+              "link": "https://www.youtube.com/watch?v=vTdUhOvH_fY",
+              "remarks": "",
+              "damage": 0,
+              "type": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "characterData": {
+    "names": {
+      "100301": [
+        "레이"
+      ],
+      "101001": [
+        "마호"
+      ],
+      "102501": [
+        "스즈메"
+      ],
+      "102701": [
+        "에리코"
+      ],
+      "102801": [
+        "사렌"
+      ],
+      "103801": [
+        "시오리"
+      ],
+      "104301": [
+        "마코토"
+      ],
+      "104401": [
+        "이리야"
+      ],
+      "104701": [
+        "쥰"
+      ],
+      "104901": [
+        "시즈루"
+      ],
+      "105301": [
+        "모니카"
+      ],
+      "105601": [
+        "루카"
+      ],
+      "105701": [
+        "지타"
+      ],
+      "105901": [
+        "콧코로"
+      ],
+      "106001": [
+        "캬루"
+      ],
+      "106101": [
+        "무이미"
+      ],
+      "106301": [
+        "아리사"
+      ],
+      "106401": [
+        "셰피"
+      ],
+      "106501": [
+        "카야"
+      ],
+      "106701": [
+        "호마레"
+      ],
+      "106801": [
+        "라비",
+        "라비리스타"
+      ],
+      "106901": [
+        "패동"
+      ],
+      "107001": [
+        "네네카"
+      ],
+      "107101": [
+        "크리스",
+        "크리스티나"
+      ],
+      "107601": [
+        "수코로"
+      ],
+      "108501": [
+        "성루미"
+      ],
+      "108601": [
+        "성야네"
+      ],
+      "109501": [
+        "오우카"
+      ],
+      "110301": [
+        "수사렌",
+        "수영복사렌"
+      ],
+      "110601": [
+        "수마호"
+      ],
+      "110701": [
+        "편오이"
+      ],
+      "111401": [
+        "루나"
+      ],
+      "112201": [
+        "마스미"
+      ],
+      "112401": [
+        "우즈키"
+      ],
+      "112601": [
+        "혼다"
+      ],
+      "113401": [
+        "수츠네"
+      ],
+      "113601": [
+        "수쥰"
+      ],
+      "113701": [
+        "앤카리"
+      ],
+      "114501": [
+        "성사렌"
+      ],
+      "115701": [
+        "수스미"
+      ],
+      "115801": [
+        "신리마"
+      ],
+      "116001": [
+        "신마호"
+      ],
+      "116201": [
+        "성로에"
+      ],
+      "116501": [
+        "타노리"
+      ],
+      "116701": [
+        "작오이"
+      ],
+      "116801": [
+        "작마키"
+      ],
+      "117001": [
+        "수리코"
+      ],
+      "117201": [
+        "수조미"
+      ],
+      "117301": [
+        "수치카"
+      ],
+      "117601": [
+        "오유키"
+      ],
+      "118001": [
+        "크레짓타"
+      ],
+      "118101": [
+        "란파"
+      ],
+      "118201": [
+        "미소라"
+      ],
+      "119101": [
+        "느우카"
+      ],
+      "119301": [
+        "성리노"
+      ],
+      "119901": [
+        "성푸딩"
+      ],
+      "120701": [
+        "뉴셰피"
+      ],
+      "120901": [
+        "뉴리야"
+      ],
+      "121401": [
+        "스사키"
+      ],
+      "121601": [
+        "괴노리"
+      ],
+      "122301": [
+        "밤피"
+      ],
+      "122401": [
+        "수요리"
+      ],
+      "122501": [
+        "수레이"
+      ],
+      "122701": [
+        "수쿄카"
+      ],
+      "123001": [
+        "아메스"
+      ],
+      "124201": [
+        "성쥰"
+      ],
+      "124601": [
+        "뉴사토"
+      ],
+      "124701": [
+        "뉴츠키"
+      ],
+      "124801": [
+        "리조미"
+      ],
+      "124901": [
+        "리카야"
+      ],
+      "125201": [
+        "카니카"
+      ],
+      "125401": [
+        "레오리"
+      ],
+      "125501": [
+        "워지타"
+      ],
+      "125601": [
+        "비카라"
+      ],
+      "126401": [
+        "클로체"
+      ],
+      "126501": [
+        "라이라엘"
+      ],
+      "126601": [
+        "수네카"
+      ],
+      "127201": [
+        "편캬루"
+      ],
+      "127501": [
+        "사사렌"
+      ],
+      "127801": [
+        "블룸"
+      ],
+      "128701": [
+        "아요리"
+      ],
+      "129001": [
+        "에리스"
+      ],
+      "129301": [
+        "윈유니"
+      ],
+      "129401": [
+        "윈로에"
+      ],
+      "129601": [
+        "아네모네"
+      ],
+      "129701": [
+        "네피",
+        "네피네라"
+      ],
+      "129801": [
+        "커코토"
+      ],
+      "129901": [
+        "커리코"
+      ],
+      "130001": [
+        "야마토"
+      ],
+      "130101": [
+        "와카나"
+      ],
+      "130201": [
+        "후부키"
+      ],
+      "130701": [
+        "봄쿄카"
+      ],
+      "130801": [
+        "봄즈메"
+      ],
+      "130901": [
+        "쿠루루"
+      ],
+      "131001": [
+        "드마호"
+      ],
+      "131201": [
+        "수소라"
+      ],
+      "131601": [
+        "수리리"
+      ],
+      "131701": [
+        "수메스"
+      ],
+      "131801": [
+        "수마레"
+      ],
+      "132001": [
+        "수키드나"
+      ],
+      "132201": [
+        "알조미"
+      ],
+      "132301": [
+        "마리"
+      ],
+      "132801": [
+        "성라엘"
+      ],
+      "133001": [
+        "그레이스"
+      ],
+      "133101": [
+        "바이올렛"
+      ],
+      "133201": [
+        "뉴니카"
+      ],
+      "133601": [
+        "메두사"
+      ],
+      "133701": [
+        "알라비"
+      ],
+      "133801": [
+        "알네카"
+      ],
+      "133901": [
+        "알리스"
+      ],
+      "134001": [
+        "피오"
+      ],
+      "134501": [
+        "에로체"
+      ],
+      "134601": [
+        "파오이"
+      ],
+      "134701": [
+        "봉황"
+      ],
+      "134801": [
+        "게무기"
+      ],
+      "134901": [
+        "카논"
+      ],
+      "135001": [
+        "수리스"
+      ],
+      "135101": [
+        "수셰피"
+      ],
+      "135201": [
+        "수레시아"
+      ],
+      "135301": [
+        "수리아",
+        "수크리아"
+      ],
+      "135401": [
+        "수네모네"
+      ],
+      "135501": [
+        "아이라"
+      ],
+      "135601": [
+        "시나츠"
+      ],
+      "136001": [
+        "아라크네"
+      ],
+      "136101": [
+        "사쿠라"
+      ],
+      "136501": [
+        "뉴즈루"
+      ],
+      "137401": [
+        "시스미"
+      ],
+      "137601": [
+        "향코로"
+      ],
+      "137901": [
+        "뉴리노"
+      ],
+      "180201": [
+        "프유이"
+      ],
+      "180501": [
+        "프코로"
+      ],
+      "180601": [
+        "프캬루"
+      ],
+      "180701": [
+        "하츠시오"
+      ],
+      "180901": [
+        "사키노"
+      ],
+      "181001": [
+        "앤글레어"
+      ],
+      "181201": [
+        "프셰피"
+      ]
+    },
+    "positionUnits": [
+      {
+        "unitId": 100301,
+        "japanese": "レイ",
+        "english": "Rei",
+        "position": 250,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 101001,
+        "japanese": "マホ",
+        "english": "Maho",
+        "position": 795,
+        "place": 3,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 102501,
+        "japanese": "スズメ",
+        "english": "Suzume",
+        "position": 720,
+        "place": 3,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 102701,
+        "japanese": "エリコ",
+        "english": "Eriko",
+        "position": 230,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 102801,
+        "japanese": "サレン",
+        "english": "Saren",
+        "position": 430,
+        "place": 2,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 103801,
+        "japanese": "シオリ",
+        "english": "Shiori",
+        "position": 710,
+        "place": 3,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 104301,
+        "japanese": "マコト",
+        "english": "Makoto",
+        "position": 165,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 104401,
+        "japanese": "イリヤ",
+        "english": "Illya",
+        "position": 425,
+        "place": 2,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 104701,
+        "japanese": "ジュン",
+        "english": "Jun",
+        "position": 135,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 104901,
+        "japanese": "シズル",
+        "english": "Shizuru",
+        "position": 285,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 105301,
+        "japanese": "モニカ",
+        "english": "Monika",
+        "position": 410,
+        "place": 2,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 105601,
+        "japanese": "ルカ",
+        "english": "Ruka",
+        "position": 158,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 105701,
+        "japanese": "ジータ",
+        "english": "Djeeta",
+        "position": 245,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 105901,
+        "japanese": "コッコロ",
+        "english": "Kokkoro",
+        "position": 500,
+        "place": 2,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 106001,
+        "japanese": "キャル",
+        "english": "Karyl",
+        "position": 750,
+        "place": 3,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 106101,
+        "japanese": "ムイミ",
+        "english": "Muimi",
+        "position": 162,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 106301,
+        "japanese": "アリサ",
+        "english": "Arisa",
+        "position": 625,
+        "place": 3,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 106401,
+        "japanese": "シェフィ",
+        "english": "",
+        "position": 368,
+        "place": 2,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 106501,
+        "japanese": "カヤ",
+        "english": "Kaya",
+        "position": 168,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 106701,
+        "japanese": "ホマレ",
+        "english": "",
+        "position": 727,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 106801,
+        "japanese": "ラビリスタ",
+        "english": "",
+        "position": 560,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 106901,
+        "japanese": "カイザーインサイト",
+        "english": "",
+        "position": 660,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 107001,
+        "japanese": "ネネカ",
+        "english": "Neneka",
+        "position": 660,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 107101,
+        "japanese": "クリスティーナ",
+        "english": "Christina",
+        "position": 290,
+        "place": 1,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 107601,
+        "japanese": "コッコロ（サマー）",
+        "english": "Kokkoro (Summer)",
+        "position": 535,
+        "place": 2,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 108501,
+        "japanese": "クルミ（クリスマス）",
+        "english": "Kurumi (Holiday)",
+        "position": 295,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 108601,
+        "japanese": "アヤネ（クリスマス）",
+        "english": "Ayane (Holiday)",
+        "position": 190,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 109501,
+        "japanese": "クウカ（オーエド）",
+        "english": "Kuka (Oedo)",
+        "position": 140,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 110301,
+        "japanese": "サレン（サマー）",
+        "english": "Saren (Summer)",
+        "position": 585,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 110601,
+        "japanese": "マホ（サマー）",
+        "english": "Maho (Summer)",
+        "position": 792,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 110701,
+        "japanese": "アオイ（編入生）",
+        "english": "Aoi (Student)",
+        "position": 680,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 111401,
+        "japanese": "ルナ",
+        "english": "Luna",
+        "position": 765,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 112201,
+        "japanese": "カスミ（マジカル）",
+        "english": "Kasumi (Magical)",
+        "position": 730,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 112401,
+        "japanese": "ウヅキ（デレマス）",
+        "english": "Uzuki (IM@S CG)",
+        "position": 453,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 112601,
+        "japanese": "ミオ（デレマス）",
+        "english": "Mio (IM@S CG)",
+        "position": 695,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 113401,
+        "japanese": "ハツネ（サマー）",
+        "english": "",
+        "position": 567,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 113601,
+        "japanese": "ジュン（サマー）",
+        "english": "",
+        "position": 182,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 113701,
+        "japanese": "アカリ（エンジェル）",
+        "english": "",
+        "position": 530,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 114501,
+        "japanese": "サレン（クリスマス）",
+        "english": "",
+        "position": 150,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 115701,
+        "japanese": "カスミ（サマー）",
+        "english": "",
+        "position": 738,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 115801,
+        "japanese": "リマ（シンデレラ）",
+        "english": "",
+        "position": 173,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 116001,
+        "japanese": "マホ（シンデレラ）",
+        "english": "",
+        "position": 645,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 116201,
+        "japanese": "クロエ（聖学祭）",
+        "english": "",
+        "position": 184,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 116501,
+        "japanese": "イノリ（タイムトラベル）",
+        "english": "",
+        "position": 252,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 116701,
+        "japanese": "アオイ（作業服）",
+        "english": "",
+        "position": 527,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 116801,
+        "japanese": "タマキ（作業服）",
+        "english": "",
+        "position": 216,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 117001,
+        "japanese": "エリコ（サマー）",
+        "english": "",
+        "position": 407,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 117201,
+        "japanese": "ノゾミ（サマー）",
+        "english": "",
+        "position": 417,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 117301,
+        "japanese": "チカ（サマー）",
+        "english": "",
+        "position": 520,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 117601,
+        "japanese": "ユキ（オーエド）",
+        "english": "",
+        "position": 798,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 118001,
+        "japanese": "クレジッタ",
+        "english": "",
+        "position": 751,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 118101,
+        "japanese": "ランファ",
+        "english": "",
+        "position": 782,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 118201,
+        "japanese": "ミソラ",
+        "english": "",
+        "position": 730,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 119101,
+        "japanese": "クウカ（ノワール）",
+        "english": "",
+        "position": 143,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 119301,
+        "japanese": "リノ（クリスマス）",
+        "english": "",
+        "position": 762,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 119901,
+        "japanese": "ミヤコ（クリスマス）",
+        "english": "",
+        "position": 302,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 120701,
+        "japanese": "シェフィ（ニューイヤー）",
+        "english": "",
+        "position": 283,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 120901,
+        "japanese": "イリヤ（ニューイヤー）",
+        "english": "",
+        "position": 424,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 121401,
+        "japanese": "ミサキ（ステージ）",
+        "english": "",
+        "position": 742,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 121601,
+        "japanese": "イノリ（怪盗）",
+        "english": "",
+        "position": 292,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 122301,
+        "japanese": "ヴァンピィ",
+        "english": "",
+        "position": 564,
+        "place": 2,
+        "maxRarity": 6
+      },
+      {
+        "unitId": 122401,
+        "japanese": "ヒヨリ（サマー）",
+        "english": "",
+        "position": 264,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 122501,
+        "japanese": "レイ（サマー）",
+        "english": "",
+        "position": 250,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 122701,
+        "japanese": "キョウカ（サマー）",
+        "english": "",
+        "position": 812,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 123001,
+        "japanese": "アメス",
+        "english": "",
+        "position": 746,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 124201,
+        "japanese": "ジュン（クリスマス）",
+        "english": "",
+        "position": 144,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 124601,
+        "japanese": "ミサト（ニューイヤー）",
+        "english": "",
+        "position": 698,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 124701,
+        "japanese": "ミツキ（ニューイヤー）",
+        "english": "",
+        "position": 590,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 124801,
+        "japanese": "ノゾミ（リベレイター）",
+        "english": "",
+        "position": 423,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 124901,
+        "japanese": "カヤ（リベレイター）",
+        "english": "",
+        "position": 170,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 125201,
+        "japanese": "モニカ（カフェ）",
+        "english": "",
+        "position": 463,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 125401,
+        "japanese": "シオリ（レンジャー）",
+        "english": "",
+        "position": 710,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 125501,
+        "japanese": "ジータ（ウォーロック）",
+        "english": "",
+        "position": 443,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 125601,
+        "japanese": "ビカラ",
+        "english": "",
+        "position": 267,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 126401,
+        "japanese": "クローチェ",
+        "english": "",
+        "position": 373,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 126501,
+        "japanese": "ライラエル",
+        "english": "",
+        "position": 740,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 126601,
+        "japanese": "ネネカ（サマー）",
+        "english": "",
+        "position": 650,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 127201,
+        "japanese": "キャル（編入生）",
+        "english": "",
+        "position": 804,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 127501,
+        "japanese": "サレン（サラサリア）",
+        "english": "",
+        "position": 304,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 127801,
+        "japanese": "ヴルム",
+        "english": "",
+        "position": 706,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 128701,
+        "japanese": "ヒヨリ（アストラル）",
+        "english": "",
+        "position": 226,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129001,
+        "japanese": "エリス",
+        "english": "",
+        "position": 800,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129301,
+        "japanese": "ユニ（ウィンター）",
+        "english": "",
+        "position": 708,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129401,
+        "japanese": "クロエ（ウィンター）",
+        "english": "",
+        "position": 188,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129601,
+        "japanese": "アネモネ",
+        "english": "",
+        "position": 550,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129701,
+        "japanese": "ネフィ＝ネラ",
+        "english": "",
+        "position": 540,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129801,
+        "japanese": "マコト（コマンダー）",
+        "english": "",
+        "position": 269,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 129901,
+        "japanese": "エリコ（コマンダー）",
+        "english": "",
+        "position": 294,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 130001,
+        "japanese": "ヤマト",
+        "english": "",
+        "position": 150,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 130101,
+        "japanese": "ワカナ",
+        "english": "",
+        "position": 535,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 130201,
+        "japanese": "フブキ",
+        "english": "",
+        "position": 371,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 130701,
+        "japanese": "キョウカ（スプリング）",
+        "english": "",
+        "position": 563,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 130801,
+        "japanese": "スズメ（スプリング）",
+        "english": "",
+        "position": 558,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 130901,
+        "japanese": "クルル",
+        "english": "",
+        "position": 440,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 131001,
+        "japanese": "マホ（ドリームパーク）",
+        "english": "",
+        "position": 702,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 131201,
+        "japanese": "ミソラ（サマー）",
+        "english": "",
+        "position": 753,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 131601,
+        "japanese": "リリ（サマー）",
+        "english": "",
+        "position": 399,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 131701,
+        "japanese": "アメス（サマー）",
+        "english": "",
+        "position": 743,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 131801,
+        "japanese": "ホマレ（サマー）",
+        "english": "",
+        "position": 709,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 132001,
+        "japanese": "エキドナ（サマー）",
+        "english": "",
+        "position": 775,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 132201,
+        "japanese": "ノゾミ（アルケミスト）",
+        "english": "",
+        "position": 721,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 132301,
+        "japanese": "ルイズマリー",
+        "english": "",
+        "position": 754,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 132801,
+        "japanese": "ライラエル（クリスマス）",
+        "english": "",
+        "position": 750,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133001,
+        "japanese": "グレイス",
+        "english": "",
+        "position": 234,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133101,
+        "japanese": "ヴァイオレット",
+        "english": "",
+        "position": 154,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133201,
+        "japanese": "モニカ（ニューイヤー）",
+        "english": "",
+        "position": 296,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133601,
+        "japanese": "メドゥーサ",
+        "english": "",
+        "position": 445,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133701,
+        "japanese": "ラビリスタ（アルファ）",
+        "english": "",
+        "position": 717,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133801,
+        "japanese": "ネネカ（アルファ）",
+        "english": "",
+        "position": 759,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 133901,
+        "japanese": "クリスティーナ（アルファ）",
+        "english": "",
+        "position": 228,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134001,
+        "japanese": "フィオ",
+        "english": "",
+        "position": 746,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134501,
+        "japanese": "クローチェ（エアリアル）",
+        "english": "",
+        "position": 719,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134601,
+        "japanese": "アオイ（パイロット）",
+        "english": "",
+        "position": 526,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134701,
+        "japanese": "ホウオウ",
+        "english": "",
+        "position": 490,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134801,
+        "japanese": "ツムギ（ジオ・ゲヘナ）",
+        "english": "",
+        "position": 485,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 134901,
+        "japanese": "カノン",
+        "english": "",
+        "position": 196,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135001,
+        "japanese": "エリス（サマー）",
+        "english": "",
+        "position": 785,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135101,
+        "japanese": "シェフィ（サマー）",
+        "english": "",
+        "position": 143,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135201,
+        "japanese": "プレシア（サマー）",
+        "english": "",
+        "position": 548,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135301,
+        "japanese": "クリア（サマー）",
+        "english": "",
+        "position": 413,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135401,
+        "japanese": "アネモネ（サマー）",
+        "english": "",
+        "position": 553,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135501,
+        "japanese": "アイラ",
+        "english": "",
+        "position": 213,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 135601,
+        "japanese": "シナツ",
+        "english": "",
+        "position": 198,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 136001,
+        "japanese": "アラクネ",
+        "english": "",
+        "position": 732,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 136101,
+        "japanese": "サクラ",
+        "english": "",
+        "position": 432,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 136501,
+        "japanese": "シズル（ニューイヤー）",
+        "english": "",
+        "position": 151,
+        "place": 1,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 137401,
+        "japanese": "カスミ（シスター）",
+        "english": "",
+        "position": 688,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 137601,
+        "japanese": "コッコロ（嚮導幼君）",
+        "english": "",
+        "position": 733,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 137901,
+        "japanese": "リノ（ニューイヤー）",
+        "english": "",
+        "position": 684,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 180201,
+        "japanese": "ユイ（プリンセス）",
+        "english": "",
+        "position": 767,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 180501,
+        "japanese": "コッコロ（プリンセス）",
+        "english": "",
+        "position": 555,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 180601,
+        "japanese": "キャル（プリンセス）",
+        "english": "",
+        "position": 747,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 180701,
+        "japanese": "ハツネ＆シオリ",
+        "english": "",
+        "position": 732,
+        "place": 3,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 180901,
+        "japanese": "アキノ＆サレン",
+        "english": "",
+        "position": 421,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 181001,
+        "japanese": "アン＆グレア",
+        "english": "",
+        "position": 577,
+        "place": 2,
+        "maxRarity": 5
+      },
+      {
+        "unitId": 181201,
+        "japanese": "シェフィ（プリンセス）",
+        "english": "",
+        "position": 368,
+        "place": 2,
+        "maxRarity": 5
+      }
+    ]
+  }
+}
